@@ -114,6 +114,22 @@ section[id]{scroll-margin-top:68px}
 .hint{font-size:var(--t4);color:var(--faint);margin:16px 0 0}
 .empty{padding:32px;text-align:center;color:var(--faint);border:1px solid var(--line);border-radius:var(--r1);margin-top:24px;background:var(--card)}
 
+
+/* ID 行（后台配置ID / 账变ID） */
+.ids{margin:0 0 18px;border:1px solid var(--line);border-radius:var(--r2);background:var(--card);padding:2px 16px}
+.ids .ir{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 12px;padding:10px 0;align-items:start}
+.ids .ir+.ir{border-top:1px solid var(--line)}
+.ids .ik{color:var(--faint);font-size:var(--t4);padding-top:5px}
+.ids ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ids li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-width:0}
+.ids .il{font-size:var(--t4);color:var(--dim)}
+.ids code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;font-weight:600;background:#f1f5fa;border-radius:6px;padding:3px 8px;word-break:break-all;user-select:all}
+.ids .none{color:var(--faint);padding-top:3px}
+.cpy{appearance:none;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--dim);background:var(--card);border:1px solid var(--line2);border-radius:6px;padding:0 10px;min-height:28px}
+.cpy:hover{color:var(--ink);border-color:var(--dim)}
+.cpy.ok{color:#fff;background:var(--long);border-color:var(--long)}
+@media(max-width:640px){.ids .ir{grid-template-columns:1fr}.ids .ik{padding-top:0}.ids .il{flex-basis:100%}}
+
 /* 明细 */
 .idet .lead{margin:6px 0 14px;color:var(--dim)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 16px}
@@ -292,11 +308,14 @@ function block(a, b, bi) {
   if (b[0] === 'text') return '<p>' + esc(b[1]) + '</p>';
   return '';
 }
+const idItem = (it) => '<li>' + (it.label ? '<span class="il">' + esc(it.label) + '</span>' : '') + '<code>' + esc(it.id) + '</code><button class="cpy" type="button" data-act="copy" data-v="' + esc(it.id) + '" aria-label="复制 ' + esc(it.id) + '">复制</button></li>';
+const idRow = (k, arr) => '<div class="ir"><div class="ik">' + k + '</div>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<div class="none">—</div>') + '</div>';
+const idBlock = a => '<div class="ids">' + idRow('后台配置ID', a.cfg) + idRow('账变ID', a.ledger) + '</div>';
 function detail(a) {
   const rel = relOf(a.id);
   let h = '';
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
-  h += facts(a.facts) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
+  h += idBlock(a) + facts(a.facts) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
   if (rel.length) h += '<div class="rel"><h3>相关修改 <span class="gc">' + rel.length + '</span></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
@@ -319,12 +338,12 @@ function renderDoors() {
 function renderTool() {
   const rows = visible();
   document.getElementById('tool').innerHTML =
-    '<label class="srch"><span>搜索</span><input id="q" type="search" placeholder="活动名或关键词" value="' + esc(S.q) + '" autocomplete="off"></label>' +
+    '<label class="srch"><span>搜索</span><input id="q" type="search" placeholder="活动名、关键词或ID" value="' + esc(S.q) + '" autocomplete="off"></label>' +
     '<div class="chips"><span>类别</span>' + ['all'].concat(D.cats).map(c => '<button class="fchip" data-act="cat" data-v="' + esc(c) + '" aria-pressed="' + (S.cat === c) + '">' + (c === 'all' ? '全部' : esc(c)) + '</button>').join('') + '</div>' +
     '<span class="cnt" id="cnt">' + rows.length + ' / ' + ACTS.length + ' 个</span>' +
     '<button class="btn" id="allbtn" data-act="all"' + (rows.length ? '' : ' disabled') + '>' + (rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开') + '</button>';
 }
-const visible = () => ACTS.filter(a => (S.st === 'all' || a.status === S.st) && (S.cat === 'all' || a.cat === S.cat) && (!S.q.trim() || (a.name + a.summary + a.cat + (a.sub || '')).toLowerCase().includes(S.q.trim().toLowerCase())));
+const visible = () => ACTS.filter(a => (S.st === 'all' || a.status === S.st) && (S.cat === 'all' || a.cat === S.cat) && (!S.q.trim() || (a.name + a.summary + a.cat + (a.sub || '') + (a.cfg || []).map(x => x.id + x.label).join('') + (a.ledger || []).map(x => x.id + x.label).join('')).toLowerCase().includes(S.q.trim().toLowerCase())));
 
 /* ---------- 目录 ---------- */
 function row(a) {
@@ -400,11 +419,17 @@ document.addEventListener('input', e => {
   if (e.target.id === 'q') { S.q = e.target.value; refresh(); }
   if (e.target.id === 'lq') { S.lq = e.target.value; renderLogBody(); }
 });
+function copyText(t, btn) {
+  const done = ok => { const o = btn.dataset.t || btn.textContent; btn.dataset.t = o; btn.textContent = ok ? '已复制' : '复制失败'; btn.classList.toggle('ok', ok); clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = o; btn.classList.remove('ok'); }, 1400); };
+  const fb = () => { const ta = document.createElement('textarea'); ta.value = t; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) { } ta.remove(); done(ok); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(() => done(true), fb); else fb();
+}
 document.addEventListener('click', e => {
   const lb = document.getElementById('lb');
   if (lb.classList.contains('on')) { lb.classList.remove('on'); return; }
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act, v = el.dataset.v;
+  if (a === 'copy') { e.preventDefault(); copyText(v, el); return; }
   if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
   if (a === 'goto') { e.preventDefault(); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }

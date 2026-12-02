@@ -1,4 +1,5 @@
 /* Betroia 活动站点数据。日常更新只需要改这个文件，详见 README.md。
+   每个活动的 cfg（后台配置ID）与 ledger（账变ID）写法见 README「后台配置ID 与 账变ID」。
    activities：活动（长期 long / 限时 limited / 已下线 ended）；log：修改记录（任意顺序，页面按时间新→旧排序）。 */
 window.BETROIA_DATA = {
  "site": {
@@ -36,6 +37,18 @@ window.BETROIA_DATA = {
    "id": "app",
    "name": "APP下载奖励",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 26）",
+     "id": "6a3e58704bcbe8a4a2f6ab3c"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "76",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "充值用户可领取",
    "period": "长期",
@@ -75,6 +88,22 @@ window.BETROIA_DATA = {
    "id": "firstdep",
    "name": "新用户首存活动",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 13）",
+     "id": "6a3e58704bcbe8a4a2f6ab33"
+    },
+    {
+     "label": "线下活动",
+     "id": "6ab50175b8c63266ea9b264f"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "12",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "注册 48 小时内的新用户",
    "period": "长期（注册 48 小时内）",
@@ -172,6 +201,22 @@ window.BETROIA_DATA = {
    "id": "signin7",
    "name": "新人七日签到",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 47）",
+     "id": "6a3e58704bcbe8a4a2f6ab47"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a4661e3dc6ea42935ddee33"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "72",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "新用户前 7 天",
    "period": "长期（新人前 7 天）",
@@ -268,6 +313,22 @@ window.BETROIA_DATA = {
    "id": "newloss",
    "name": "新用户日亏损",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 94）",
+     "id": "6a3e58714bcbe8a4a2f6ab60"
+    },
+    {
+     "label": "线下活动",
+     "id": "6afd52062e50f4d8b9f447ae"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "68",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "注册后 3 天内",
    "period": "长期（注册后 3 天内）",
@@ -307,6 +368,22 @@ window.BETROIA_DATA = {
    "id": "cycle7",
    "name": "7日循环签到",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 28）",
+     "id": "6a3e58704bcbe8a4a2f6ab3e"
+    },
+    {
+     "label": "线下活动",
+     "id": "6ae1aebd05848c5abc30545a"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "56",
+     "label": ""
+    }
+   ],
    "cat": "日常活动",
    "sub": "每 7 天一轮",
    "period": "长期（每 7 天循环）",
@@ -398,6 +475,22 @@ window.BETROIA_DATA = {
    "id": "dailyloss",
    "name": "日亏损返现",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 16）",
+     "id": "6a3e58704bcbe8a4a2f6ab34"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a4665d94215517a7d42472f"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "21",
+     "label": ""
+    }
+   ],
    "cat": "日常活动",
    "sub": "所有玩家",
    "period": "长期",
@@ -486,6 +579,22 @@ window.BETROIA_DATA = {
    "id": "wheel",
    "name": "幸运转盘",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 5）",
+     "id": "6a3e58704bcbe8a4a2f6ab31"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a550334eaba873b2a90c1a5"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "61",
+     "label": ""
+    }
+   ],
    "cat": "日常活动",
    "sub": "达到对应 VIP 等级的玩家",
    "period": "长期",
@@ -851,6 +960,26 @@ window.BETROIA_DATA = {
    "id": "gacha",
    "name": "扭蛋活动",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 20）",
+     "id": "6a3e58704bcbe8a4a2f6ab37"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a54ecbe6c283095e72fc87a"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "19",
+     "label": "扭蛋大奖"
+    },
+    {
+     "id": "20",
+     "label": "扭蛋彩金"
+    }
+   ],
    "cat": "日常活动",
    "sub": "充值 / 投注任务获得扭蛋",
    "period": "长期",
@@ -953,6 +1082,22 @@ window.BETROIA_DATA = {
    "id": "vipup",
    "name": "VIP升级奖励",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 31）",
+     "id": "6a3e58704bcbe8a4a2f6ab40"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a466648dc6ea42935ddee5e"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "36",
+     "label": ""
+    }
+   ],
    "cat": "VIP专属",
    "sub": "VIP 升级时领取",
    "period": "长期",
@@ -1053,6 +1198,22 @@ window.BETROIA_DATA = {
    "id": "vipday",
    "name": "VIP日投注返利",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 27）",
+     "id": "6a3e58704bcbe8a4a2f6ab3d"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a5508fbeaba873b2a90c1ac"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "2",
+     "label": ""
+    }
+   ],
    "cat": "VIP专属",
    "sub": "VIP2 起",
    "period": "长期",
@@ -1183,6 +1344,22 @@ window.BETROIA_DATA = {
    "id": "vipweek",
    "name": "VIP周亏损返利",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 42）",
+     "id": "6a3e58704bcbe8a4a2f6ab46"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a466598dc6ea42935ddee5b"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "67",
+     "label": ""
+    }
+   ],
    "cat": "VIP专属",
    "sub": "VIP3 起",
    "period": "长期",
@@ -1329,6 +1506,22 @@ window.BETROIA_DATA = {
    "id": "vipsport",
    "name": "VIP体育周返利",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 76）",
+     "id": "6a3e58714bcbe8a4a2f6ab5a"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a4666984215517a7d424742"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "32",
+     "label": ""
+    }
+   ],
    "cat": "VIP专属",
    "sub": "VIP4 起",
    "period": "长期",
@@ -1468,6 +1661,22 @@ window.BETROIA_DATA = {
    "id": "vipmonth",
    "name": "VIP月固定工资",
    "status": "long",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 25）",
+     "id": "6a3e58704bcbe8a4a2f6ab3b"
+    },
+    {
+     "label": "线下活动",
+     "id": "6a4664fbdc6ea42935ddee47"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "93",
+     "label": ""
+    }
+   ],
    "cat": "VIP专属",
    "sub": "VIP5 起",
    "period": "长期",
@@ -1584,6 +1793,18 @@ window.BETROIA_DATA = {
    "id": "agent",
    "name": "团队代理",
    "status": "long",
+   "cfg": [
+    {
+     "label": "代理活动配置（活动ID 603）",
+     "id": "6a3e58714bcbe8a4a2f6ab64"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "113",
+     "label": "团队代理佣金"
+    }
+   ],
    "cat": "推广活动",
    "sub": "代理",
    "period": "长期",
@@ -1680,6 +1901,18 @@ window.BETROIA_DATA = {
    "id": "invite",
    "name": "双向邀请佣金",
    "status": "long",
+   "cfg": [
+    {
+     "label": "代理活动配置（活动ID 605）",
+     "id": "6a3e58714bcbe8a4a2f6ab66"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "114",
+     "label": "邀请奖金"
+    }
+   ],
    "cat": "推广活动",
    "sub": "邀请人 / 被邀请人",
    "period": "长期",
@@ -1738,6 +1971,22 @@ window.BETROIA_DATA = {
    "id": "chest",
    "name": "代理宝箱",
    "status": "long",
+   "cfg": [
+    {
+     "label": "代理活动配置（活动ID 604）",
+     "id": "6a3e58714bcbe8a4a2f6ab65"
+    },
+    {
+     "label": "线下活动",
+     "id": "6b081ab0a512ee99673d2f8b"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "112",
+     "label": "代理宝箱"
+    }
+   ],
    "cat": "推广活动",
    "sub": "按有效邀请人数领取",
    "period": "长期（2026-11-29 上线）",
@@ -1878,6 +2127,17 @@ window.BETROIA_DATA = {
    "id": "sports",
    "name": "体育活动",
    "status": "long",
+   "cfg": [
+    {
+     "label": "线下活动（体育每日赔率）",
+     "id": "6aba4858a9f6d2fc25de57d6"
+    },
+    {
+     "label": "线下活动（体育串关活动）",
+     "id": "6aba4abaa9f6d2fc25de57de"
+    }
+   ],
+   "ledger": [],
    "cat": "体育活动",
    "sub": "体育串关 · 体育指定投注",
    "period": "长期（2026-09-28 上线）",
@@ -1931,6 +2191,22 @@ window.BETROIA_DATA = {
    "id": "jackpot",
    "name": "TaDa竞标赛 Jackpot",
    "status": "limited",
+   "cfg": [
+    {
+     "label": "竞标赛配置（活动ID 312）· TaDa竞标赛 Jackpot",
+     "id": "6afda41704a5a30170c6db1e"
+    },
+    {
+     "label": "线下活动",
+     "id": "6af6e8bc04a5a30170ba0161"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "10014",
+     "label": ""
+    }
+   ],
    "cat": "竞标赛",
    "sub": "TaDa 全部老虎机",
    "period": "2026-12-01 00:00 – 2026-12-31 23:59（墨西哥时间）",
@@ -2002,6 +2278,22 @@ window.BETROIA_DATA = {
    "id": "tadadaily",
    "name": "TADA日竞标赛",
    "status": "limited",
+   "cfg": [
+    {
+     "label": "竞标赛配置（活动ID 312）· TADA 圣诞日竞标赛",
+     "id": "6b0591e15ea376a6f833ac37"
+    },
+    {
+     "label": "线下活动",
+     "id": "6b0673be103ce42f044fd8a8"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "80",
+     "label": ""
+    }
+   ],
    "cat": "竞标赛",
    "sub": "每日独立结算 · 前 50 名",
    "period": "2026-11-26 00:00 – 2026-12-10 23:59（墨西哥时间）",
@@ -2098,6 +2390,18 @@ window.BETROIA_DATA = {
    "id": "newwheel",
    "name": "新人转盘",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 18）",
+     "id": "6a3e58704bcbe8a4a2f6ab35"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "16",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "",
    "closed": "2026-11-06 02:08",
@@ -2255,6 +2559,18 @@ window.BETROIA_DATA = {
    "id": "relief",
    "name": "救济金",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 19）",
+     "id": "6a3e58704bcbe8a4a2f6ab36"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "15",
+     "label": ""
+    }
+   ],
    "cat": "日常活动",
    "sub": "投充比救济金",
    "closed": "2026-11-02 01:20",
@@ -2326,6 +2642,18 @@ window.BETROIA_DATA = {
    "id": "task7",
    "name": "7天新人任务",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 80）",
+     "id": "6a3e58714bcbe8a4a2f6ab5c"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "99",
+     "label": ""
+    }
+   ],
    "cat": "新人活动",
    "sub": "7 天新手任务",
    "closed": "2026-11-06 02:08",
@@ -2467,6 +2795,22 @@ window.BETROIA_DATA = {
    "id": "flipcard",
    "name": "幸运翻卡",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "系统活动配置（活动ID 92）",
+     "id": "6a3e58714bcbe8a4a2f6ab5e"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "125",
+     "label": "钻石"
+    },
+    {
+     "id": "126",
+     "label": "宝箱"
+    }
+   ],
    "cat": "日常活动",
    "sub": "",
    "closed": "2026-11-06 02:08",
@@ -2643,6 +2987,18 @@ window.BETROIA_DATA = {
    "id": "slotday",
    "name": "老虎机竞标赛",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "竞标赛配置（活动ID 312）· 老虎机竞标赛",
+     "id": "6a8dcf993d9ff3fe76754b0f"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "80",
+     "label": ""
+    }
+   ],
    "cat": "竞标赛",
    "sub": "老虎机日竞标赛",
    "closed": "2026-11-02 01:20",
@@ -2739,6 +3095,18 @@ window.BETROIA_DATA = {
    "id": "slotweek",
    "name": "老虎机周竞标赛",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "竞标赛配置（活动ID 312）· 老虎机周竞标赛",
+     "id": "6a8dd1e73d9ff3fe76754b14"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "80",
+     "label": ""
+    }
+   ],
    "cat": "竞标赛",
    "sub": "",
    "closed": "2026-11-02 01:20",
@@ -2835,6 +3203,22 @@ window.BETROIA_DATA = {
    "id": "rgday",
    "name": "RG厂商日比赛",
    "status": "ended",
+   "cfg": [
+    {
+     "label": "竞标赛配置（活动ID 312）· RG厂商日比赛",
+     "id": "6a461e844215517a7d424692"
+    },
+    {
+     "label": "竞标赛配置（活动ID 312）· RG日竞标赛",
+     "id": "6a4bc5da351d32b0504397a8"
+    }
+   ],
+   "ledger": [
+    {
+     "id": "80",
+     "label": ""
+    }
+   ],
    "cat": "竞标赛",
    "sub": "RG日竞标赛",
    "closed": "2026-11-02 01:00",

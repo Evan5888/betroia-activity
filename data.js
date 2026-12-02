@@ -2201,12 +2201,7 @@ window.BETROIA_DATA = {
      "id": "6af6e8bc04a5a30170ba0161"
     }
    ],
-   "ledger": [
-    {
-     "id": "80",
-     "label": ""
-    }
-   ],
+   "ledger": [],
    "cat": "竞标赛",
    "sub": "TaDa 全部老虎机",
    "period": "2026-12-01 00:00 – 2026-12-31 23:59（墨西哥时间）",

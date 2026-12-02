@@ -1,0 +1,9 @@
+# 本地预览截图与工具输出，不进入仓库
+screenshots-review/
+betroia-activities-standalone.html
+tools/sheet_snapshot.json
+__pycache__/
+*.pyc
+.DS_Store
+.pwvenv/
+.venv/

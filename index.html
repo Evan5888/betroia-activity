@@ -84,11 +84,18 @@ section[id]{scroll-margin-top:68px}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 
 /* 目录 */
-.grp{margin:36px 0 0}
-.dh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 32px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid var(--line2)}
-.dh h2{font-size:var(--t2);display:flex;align-items:baseline;gap:10px}
-.gc{font-size:var(--t3);color:var(--faint);font-weight:500;font-variant-numeric:tabular-nums}
-.dh p{margin:0;color:var(--dim)}
+.grp{margin:64px 0 0}
+#dir .grp:first-child{margin-top:28px}
+.dh{padding:2px 0 16px 16px;border-bottom:1px solid var(--line2);border-left:4px solid var(--ink);margin:0 0 4px}
+.grp.long .dh{border-left-color:var(--long)}
+.grp.limited .dh{border-left-color:var(--lim)}
+.grp.ended .dh{border-left-color:var(--end)}
+.dh h2{font-size:28px;line-height:1.2;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.gc{font-size:var(--t4);font-weight:700;font-variant-numeric:tabular-nums;border-radius:999px;padding:2px 9px;line-height:1.5;min-width:1.6em;text-align:center}
+.grp.long .gc{color:var(--long);background:var(--long-bg)}
+.grp.limited .gc{color:var(--lim);background:var(--lim-bg)}
+.grp.ended .gc{color:var(--end);background:var(--end-bg)}
+.dh p{margin:6px 0 0;color:var(--faint);font-size:13px;font-weight:400;line-height:1.5;max-width:36em}
 .list{list-style:none;margin:0;padding:0}
 .it{border-bottom:1px solid var(--line);scroll-margin-top:68px}
 .ib{appearance:none;width:100%;cursor:pointer;background:none;border:0;text-align:left;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.3fr) minmax(0,1.05fr) 40px;gap:8px 28px;align-items:center;padding:18px 0;min-height:44px}
@@ -226,8 +233,10 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .tool{margin-top:14px;gap:10px}
   .srch>span,.cnt{display:none}
   .srch input{max-width:none}
-  .grp{margin-top:28px}
-  .dh{grid-template-columns:1fr}
+  .grp{margin-top:44px}
+  #dir .grp:first-child{margin-top:20px}
+  .dh{padding-left:12px}
+  .dh h2{font-size:22px}
   .ib{grid-template-columns:minmax(0,1fr) 44px;gap:6px 10px;padding:14px 0}
   .in,.ic,.im{grid-column:1}.im{grid-row:auto}
   .ia{grid-column:2;grid-row:1/span 3;width:44px;height:44px}
@@ -343,7 +352,7 @@ function renderTool() {
     '<span class="cnt" id="cnt">' + rows.length + ' / ' + ACTS.length + ' 个</span>' +
     '<button class="btn" id="allbtn" data-act="all"' + (rows.length ? '' : ' disabled') + '>' + (rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开') + '</button>';
 }
-const visible = () => ACTS.filter(a => (S.st === 'all' || a.status === S.st) && (S.cat === 'all' || a.cat === S.cat) && (!S.q.trim() || (a.name + a.summary + a.cat + (a.sub || '') + (a.cfg || []).map(x => x.id + x.label).join('') + (a.ledger || []).map(x => x.id + x.label).join('')).toLowerCase().includes(S.q.trim().toLowerCase())));
+const visible = () => ACTS.filter(a => (S.st === 'all' || a.status === S.st) && (S.cat === 'all' || a.cat === S.cat) && (!S.q.trim() || (a.name + a.summary + a.cat + (a.sub || '') + (a.cfg || []).map(x => x.id + (x.label || '') + (x.rec || '')).join('') + (a.ledger || []).map(x => x.id + (x.label || '')).join('')).toLowerCase().includes(S.q.trim().toLowerCase())));
 
 /* ---------- 目录 ---------- */
 function row(a) {
@@ -360,7 +369,7 @@ function renderDir() {
   const rows = visible();
   const h = rows.length ? D.statuses.map(s => {
     const rs = rows.filter(a => a.status === s.id); if (!rs.length) return '';
-    return '<section class="grp" id="grp-' + s.id + '"><div class="dh"><h2>' + esc(s.name) + '<span class="gc">' + rs.length + '</span></h2><p>' + esc(s.lead) + '</p></div><ul class="list">' + rs.map(row).join('') + '</ul></section>';
+    return '<section class="grp ' + s.id + '" id="grp-' + s.id + '"><div class="dh"><h2>' + esc(s.name) + '<span class="gc">' + rs.length + '</span></h2><p>' + esc(s.lead) + '</p></div><ul class="list">' + rs.map(row).join('') + '</ul></section>';
   }).join('') : '<div class="empty">没有符合条件的活动。</div>';
   document.getElementById('dir').innerHTML = h;
 }

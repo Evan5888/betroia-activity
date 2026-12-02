@@ -39,8 +39,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 26）",
-     "id": "6a3e58704bcbe8a4a2f6ab3c"
+     "label": "系统活动配置 · 活动ID 26",
+     "id": "26",
+     "rec": "6a3e58704bcbe8a4a2f6ab3c"
     }
    ],
    "ledger": [
@@ -90,8 +91,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 13）",
-     "id": "6a3e58704bcbe8a4a2f6ab33"
+     "label": "系统活动配置 · 活动ID 13",
+     "id": "13",
+     "rec": "6a3e58704bcbe8a4a2f6ab33"
     },
     {
      "label": "线下活动",
@@ -203,8 +205,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 47）",
-     "id": "6a3e58704bcbe8a4a2f6ab47"
+     "label": "系统活动配置 · 活动ID 47",
+     "id": "47",
+     "rec": "6a3e58704bcbe8a4a2f6ab47"
     },
     {
      "label": "线下活动",
@@ -315,8 +318,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 94）",
-     "id": "6a3e58714bcbe8a4a2f6ab60"
+     "label": "系统活动配置 · 活动ID 94",
+     "id": "94",
+     "rec": "6a3e58714bcbe8a4a2f6ab60"
     },
     {
      "label": "线下活动",
@@ -370,8 +374,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 28）",
-     "id": "6a3e58704bcbe8a4a2f6ab3e"
+     "label": "系统活动配置 · 活动ID 28",
+     "id": "28",
+     "rec": "6a3e58704bcbe8a4a2f6ab3e"
     },
     {
      "label": "线下活动",
@@ -477,8 +482,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 16）",
-     "id": "6a3e58704bcbe8a4a2f6ab34"
+     "label": "系统活动配置 · 活动ID 16",
+     "id": "16",
+     "rec": "6a3e58704bcbe8a4a2f6ab34"
     },
     {
      "label": "线下活动",
@@ -581,8 +587,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 5）",
-     "id": "6a3e58704bcbe8a4a2f6ab31"
+     "label": "系统活动配置 · 活动ID 5",
+     "id": "5",
+     "rec": "6a3e58704bcbe8a4a2f6ab31"
     },
     {
      "label": "线下活动",
@@ -962,8 +969,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 20）",
-     "id": "6a3e58704bcbe8a4a2f6ab37"
+     "label": "系统活动配置 · 活动ID 20",
+     "id": "20",
+     "rec": "6a3e58704bcbe8a4a2f6ab37"
     },
     {
      "label": "线下活动",
@@ -1084,8 +1092,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 31）",
-     "id": "6a3e58704bcbe8a4a2f6ab40"
+     "label": "系统活动配置 · 活动ID 31",
+     "id": "31",
+     "rec": "6a3e58704bcbe8a4a2f6ab40"
     },
     {
      "label": "线下活动",
@@ -1200,8 +1209,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 27）",
-     "id": "6a3e58704bcbe8a4a2f6ab3d"
+     "label": "系统活动配置 · 活动ID 27",
+     "id": "27",
+     "rec": "6a3e58704bcbe8a4a2f6ab3d"
     },
     {
      "label": "线下活动",
@@ -1346,8 +1356,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 42）",
-     "id": "6a3e58704bcbe8a4a2f6ab46"
+     "label": "系统活动配置 · 活动ID 42",
+     "id": "42",
+     "rec": "6a3e58704bcbe8a4a2f6ab46"
     },
     {
      "label": "线下活动",
@@ -1508,8 +1519,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 76）",
-     "id": "6a3e58714bcbe8a4a2f6ab5a"
+     "label": "系统活动配置 · 活动ID 76",
+     "id": "76",
+     "rec": "6a3e58714bcbe8a4a2f6ab5a"
     },
     {
      "label": "线下活动",
@@ -1663,8 +1675,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 25）",
-     "id": "6a3e58704bcbe8a4a2f6ab3b"
+     "label": "系统活动配置 · 活动ID 25",
+     "id": "25",
+     "rec": "6a3e58704bcbe8a4a2f6ab3b"
     },
     {
      "label": "线下活动",
@@ -1795,8 +1808,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "代理活动配置（活动ID 603）",
-     "id": "6a3e58714bcbe8a4a2f6ab64"
+     "label": "代理活动配置 · 活动ID 603",
+     "id": "603",
+     "rec": "6a3e58714bcbe8a4a2f6ab64"
     }
    ],
    "ledger": [
@@ -1903,8 +1917,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "代理活动配置（活动ID 605）",
-     "id": "6a3e58714bcbe8a4a2f6ab66"
+     "label": "代理活动配置 · 活动ID 605",
+     "id": "605",
+     "rec": "6a3e58714bcbe8a4a2f6ab66"
     }
    ],
    "ledger": [
@@ -1973,8 +1988,9 @@ window.BETROIA_DATA = {
    "status": "long",
    "cfg": [
     {
-     "label": "代理活动配置（活动ID 604）",
-     "id": "6a3e58714bcbe8a4a2f6ab65"
+     "label": "代理活动配置 · 活动ID 604",
+     "id": "604",
+     "rec": "6a3e58714bcbe8a4a2f6ab65"
     },
     {
      "label": "线下活动",
@@ -2193,7 +2209,11 @@ window.BETROIA_DATA = {
    "status": "limited",
    "cfg": [
     {
-     "label": "竞标赛配置（活动ID 312）· TaDa竞标赛 Jackpot",
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · TaDa竞标赛 Jackpot",
      "id": "6afda41704a5a30170c6db1e"
     },
     {
@@ -2275,7 +2295,11 @@ window.BETROIA_DATA = {
    "status": "limited",
    "cfg": [
     {
-     "label": "竞标赛配置（活动ID 312）· TADA 圣诞日竞标赛",
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · TADA 圣诞日竞标赛",
      "id": "6b0591e15ea376a6f833ac37"
     },
     {
@@ -2387,8 +2411,9 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 18）",
-     "id": "6a3e58704bcbe8a4a2f6ab35"
+     "label": "系统活动配置 · 活动ID 18",
+     "id": "18",
+     "rec": "6a3e58704bcbe8a4a2f6ab35"
     }
    ],
    "ledger": [
@@ -2556,8 +2581,9 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 19）",
-     "id": "6a3e58704bcbe8a4a2f6ab36"
+     "label": "系统活动配置 · 活动ID 19",
+     "id": "19",
+     "rec": "6a3e58704bcbe8a4a2f6ab36"
     }
    ],
    "ledger": [
@@ -2639,8 +2665,9 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 80）",
-     "id": "6a3e58714bcbe8a4a2f6ab5c"
+     "label": "系统活动配置 · 活动ID 80",
+     "id": "80",
+     "rec": "6a3e58714bcbe8a4a2f6ab5c"
     }
    ],
    "ledger": [
@@ -2792,8 +2819,9 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "系统活动配置（活动ID 92）",
-     "id": "6a3e58714bcbe8a4a2f6ab5e"
+     "label": "系统活动配置 · 活动ID 92",
+     "id": "92",
+     "rec": "6a3e58714bcbe8a4a2f6ab5e"
     }
    ],
    "ledger": [
@@ -2984,7 +3012,11 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "竞标赛配置（活动ID 312）· 老虎机竞标赛",
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · 老虎机竞标赛",
      "id": "6a8dcf993d9ff3fe76754b0f"
     }
    ],
@@ -3092,7 +3124,11 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "竞标赛配置（活动ID 312）· 老虎机周竞标赛",
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · 老虎机周竞标赛",
      "id": "6a8dd1e73d9ff3fe76754b14"
     }
    ],
@@ -3200,11 +3236,15 @@ window.BETROIA_DATA = {
    "status": "ended",
    "cfg": [
     {
-     "label": "竞标赛配置（活动ID 312）· RG厂商日比赛",
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · RG厂商日比赛",
      "id": "6a461e844215517a7d424692"
     },
     {
-     "label": "竞标赛配置（活动ID 312）· RG日竞标赛",
+     "label": "配置记录ID · RG日竞标赛",
      "id": "6a4bc5da351d32b0504397a8"
     }
    ],

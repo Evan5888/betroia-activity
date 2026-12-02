@@ -181,6 +181,9 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lgt li{position:relative;padding:1px 0 1px 16px}
 .lgt li::before{content:"";position:absolute;left:3px;top:.85em;width:6px;height:1px;background:var(--faint)}
 .lgt .nt{margin:6px 0 0;color:var(--dim);font-size:14px}
+.lgt .label{margin:12px 0 4px;font-size:13px}
+.lgt .tw{margin:6px 0 8px;min-width:0}
+.lgt th,.lgt td{white-space:nowrap}
 .tg{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap;line-height:1.6}
 .tg.on{color:var(--long);background:var(--long-bg)}
 .tg.up{color:var(--blue);background:#e7f0ff}
@@ -275,7 +278,7 @@ const isNum = v => /^[-+]?[\d.,]+(%|\s?倍|人|次)?$/.test(String(v).trim());
 function table(t) {
   const numc = t.cols.map((_, j) => t.rows.length && t.rows.every(r => isNum(r[j]) || r[j] === '—'));
   return '<div class="tw"><table><thead><tr>' + t.cols.map((c, j) => '<th' + (numc[j] ? ' class="r"' : '') + '>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
-    t.rows.map(r => '<tr' + (/合计/.test(r[0]) ? ' class="sum"' : '') + '>' + r.map((c, j) => '<td' + (numc[j] ? ' class="r"' : '') + '>' + esc(numc[j] && /^\d{4,}$/.test(c) ? Number(c).toLocaleString('en-US') : c) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+    t.rows.map(r => '<tr' + (/合计/.test(r[0]) ? ' class="sum"' : '') + '>' + r.map((c, j) => '<td' + (numc[j] ? ' class="r"' : '') + '>' + esc(numc[j] && /^\d{4,}$/.test(c) ? Number(c).toLocaleString('en-US') : c).replace(/\n/g,'<br>') + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
 }
 function facts(fs) { return fs && fs.length ? '<div class="facts">' + fs.map(f => '<div class="fact"><div class="v">' + esc(f.v) + '</div><div class="l">' + esc(f.l) + '</div>' + (f.d ? '<div class="d">' + esc(f.d) + '</div>' : '') + '</div>').join('') + '</div>' : ''; }
 function props(ps) { return ps && ps.length ? '<dl class="props">' + ps.map(p => '<dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd>').join('') + '</dl>' : ''; }
@@ -354,13 +357,15 @@ const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
 const mname = m => parseInt(m.slice(5), 10) + '月';
 function logRows() {
   const q = S.lq.trim().toLowerCase();
-  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + e.note).toLowerCase().includes(q)));
+  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
 }
 function logEntry(e) {
   const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('');
   const [d, tm] = [e.d, e.tm];
   return '<div class="lg" id="e-' + e.id + '"><div class="lgd">' + esc(d) + '<small>' + (tm ? esc(tm) + MX : MX) + '</small></div><div class="lga">' + names + '</div><div class="lgt"><ul>' + e.lines.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul>' +
-    (e.note ? '<p class="nt">' + esc(e.note) + '</p>' : '') + '</div><span class="tg ' + tgc(e.tag) + '">' + esc(e.tag) + '</span></div>';
+    (e.note ? '<p class="nt">' + esc(e.note) + '</p>' : '') +
+    ((e.tables || []).map((t, i) => (t.caption ? '<div class="label">' + esc(t.caption) + '</div>' : '') + table(t)).join('')) +
+    '</div><span class="tg ' + tgc(e.tag) + '">' + esc(e.tag) + '</span></div>';
 }
 function renderLogBody() {
   const rs = logRows();

@@ -35,7 +35,7 @@ window.BETROIA_DATA = {
  "activities": [
   {
    "id": "app",
-   "name": "APP下载奖励",
+   "name": "APP下载登录奖励",
    "status": "long",
    "cfg": [
     {
@@ -87,7 +87,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "firstdep",
-   "name": "新用户首存活动",
+   "name": "新首充活动",
    "status": "long",
    "cfg": [
     {
@@ -314,7 +314,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "newloss",
-   "name": "新用户日亏损",
+   "name": "新用户日亏损返现",
    "status": "long",
    "cfg": [
     {
@@ -370,7 +370,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "cycle7",
-   "name": "7日循环签到",
+   "name": "循环七日签到",
    "status": "long",
    "cfg": [
     {
@@ -1088,7 +1088,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "vipup",
-   "name": "VIP升级奖励",
+   "name": "VIP-升级奖励",
    "status": "long",
    "cfg": [
     {
@@ -1205,7 +1205,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "vipday",
-   "name": "VIP日投注返利",
+   "name": "VIP-日投注返利",
    "status": "long",
    "cfg": [
     {
@@ -1352,7 +1352,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "vipweek",
-   "name": "VIP周亏损返利",
+   "name": "VIP-周亏损返利",
    "status": "long",
    "cfg": [
     {
@@ -1515,7 +1515,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "vipsport",
-   "name": "VIP体育周返利",
+   "name": "VIP活动-体育周返利",
    "status": "long",
    "cfg": [
     {
@@ -1671,7 +1671,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "vipmonth",
-   "name": "VIP月固定工资",
+   "name": "VIP-月固定工资",
    "status": "long",
    "cfg": [
     {
@@ -2323,7 +2323,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "tadadaily",
-   "name": "TADA日竞标赛",
+   "name": "TADA 圣诞日竞标赛",
    "status": "limited",
    "cfg": [
     {
@@ -2609,7 +2609,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "relief",
-   "name": "救济金",
+   "name": "救济金-投充比救济",
    "status": "ended",
    "cfg": [
     {
@@ -2693,7 +2693,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "task7",
-   "name": "7天新人任务",
+   "name": "7天新手任务",
    "status": "ended",
    "cfg": [
     {

@@ -254,7 +254,15 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .tag{display:none}
   .bar-in{gap:10px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 回到顶部 */
+.topbtn{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:20;width:44px;height:44px;padding:0;border:1px solid var(--line2);border-radius:50%;background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(16,24,40,.12);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s,background .15s,border-color .15s,color .15s}
+.topbtn.on{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.topbtn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.topbtn svg{display:block;width:20px;height:20px}
+.foot{padding-bottom:80px}
+@media(max-width:720px){.topbtn{right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom))}.foot{padding-bottom:88px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.topbtn{transition:none;transform:none}}
 </style>
 </head>
 <body>
@@ -280,6 +288,9 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   <footer class="foot" id="foot"></footer>
 </main>
 <div class="lb" id="lb" role="dialog" aria-label="图片预览"><img alt=""></div>
+<button type="button" class="topbtn" id="topbtn" data-act="top" aria-label="回到顶部" aria-hidden="true" title="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 5.5l7 7-1.4 1.4L13 9.3V19h-2V9.3L6.4 13.9 5 12.5z"/></svg>
+</button>
 
 <script src="data.js"></script>
 <script>
@@ -439,6 +450,12 @@ document.addEventListener('click', e => {
   if (lb.classList.contains('on')) { lb.classList.remove('on'); return; }
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act, v = el.dataset.v;
+  if (a === 'top') {
+    e.preventDefault();
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    return;
+  }
   if (a === 'copy') { e.preventDefault(); copyText(v, el); return; }
   if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
   if (a === 'goto') { e.preventDefault(); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
@@ -467,7 +484,16 @@ function spy() {
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'notes';
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.s === cur));
 }
-window.addEventListener('scroll', spy, { passive: true });
+function syncTopBtn() {
+  const btn = document.getElementById('topbtn');
+  if (!btn) return;
+  const show = window.scrollY >= window.innerHeight;
+  btn.classList.toggle('on', show);
+  btn.setAttribute('aria-hidden', show ? 'false' : 'true');
+}
+function onScroll() { spy(); syncTopBtn(); }
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', syncTopBtn, { passive: true });
 
 function route() {
   const h = decodeURIComponent(location.hash || '');
@@ -479,9 +505,10 @@ function route() {
   else if (h === '#ended') { S.st = 'ended'; refresh(); document.getElementById('activities').scrollIntoView(); }
   spy();
 }
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => { route(); requestAnimationFrame(syncTopBtn); });
 renderStage(); renderDoors(); renderTool(); renderDir(); renderNotes(); renderLog(); renderFoot();
 route();
+syncTopBtn();
 })();
 </script>
 </body>

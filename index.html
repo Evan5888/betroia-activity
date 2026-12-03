@@ -318,8 +318,9 @@ function block(a, b, bi) {
   return '';
 }
 const idItem = (it) => '<li>' + (it.label ? '<span class="il">' + esc(it.label) + '</span>' : '') + '<code>' + esc(it.id) + '</code><button class="cpy" type="button" data-act="copy" data-v="' + esc(it.id) + '" aria-label="复制 ' + esc(it.id) + '">复制</button></li>';
+const isActId = it => /^\d+$/.test(String(it && it.id || '').trim());
 const idRow = (k, arr) => '<div class="ir"><div class="ik">' + k + '</div>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<div class="none">—</div>') + '</div>';
-const idBlock = a => '<div class="ids">' + idRow('后台配置ID', a.cfg) + idRow('账变ID', a.ledger) + '</div>';
+const idBlock = a => '<div class="ids">' + idRow('后台配置ID', (a.cfg || []).filter(isActId)) + idRow('账变ID', a.ledger) + '</div>';
 function detail(a) {
   const rel = relOf(a.id);
   let h = '';

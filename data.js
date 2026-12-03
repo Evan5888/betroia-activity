@@ -1,5 +1,5 @@
 /* Betroia 活动站点数据。日常更新只需要改这个文件，详见 README.md。
-   每个活动的 cfg（后台配置ID）与 ledger（账变ID）写法见 README「后台配置ID 与 账变ID」。
+   每个活动的 cfg（活动ID）与 ledger（账变ID）写法见 README「活动ID 与 账变ID」。
    activities：活动（长期 long / 限时 limited / 已下线 ended）；log：修改记录（任意顺序，页面按时间新→旧排序）。 */
 window.BETROIA_DATA = {
  "site": {

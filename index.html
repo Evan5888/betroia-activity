@@ -122,7 +122,7 @@ section[id]{scroll-margin-top:68px}
 .empty{padding:32px;text-align:center;color:var(--faint);border:1px solid var(--line);border-radius:var(--r1);margin-top:24px;background:var(--card)}
 
 
-/* ID 行（后台配置ID / 账变ID） */
+/* ID 行（活动ID / 账变ID） */
 .ids{margin:0 0 18px;border:1px solid var(--line);border-radius:var(--r2);background:var(--card);padding:2px 16px}
 .ids .ir{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 12px;padding:10px 0;align-items:start}
 .ids .ir+.ir{border-top:1px solid var(--line)}
@@ -320,7 +320,7 @@ function block(a, b, bi) {
 const idItem = (it) => '<li>' + (it.label ? '<span class="il">' + esc(it.label) + '</span>' : '') + '<code>' + esc(it.id) + '</code><button class="cpy" type="button" data-act="copy" data-v="' + esc(it.id) + '" aria-label="复制 ' + esc(it.id) + '">复制</button></li>';
 const isActId = it => /^\d+$/.test(String(it && it.id || '').trim());
 const idRow = (k, arr) => '<div class="ir"><div class="ik">' + k + '</div>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<div class="none">—</div>') + '</div>';
-const idBlock = a => '<div class="ids">' + idRow('后台配置ID', (a.cfg || []).filter(isActId)) + idRow('账变ID', a.ledger) + '</div>';
+const idBlock = a => '<div class="ids">' + idRow('活动ID', (a.cfg || []).filter(isActId).map(x => ({id: x.id}))) + idRow('账变ID', a.ledger) + '</div>';
 function detail(a) {
   const rel = relOf(a.id);
   let h = '';

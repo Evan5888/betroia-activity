@@ -2140,40 +2140,28 @@ window.BETROIA_DATA = {
    ]
   },
   {
-   "id": "sports",
-   "name": "体育活动",
+   "id": "sportsdaily",
+   "name": "体育每日赔率",
    "status": "long",
    "cfg": [
     {
-     "label": "线下活动（体育每日赔率）",
+     "label": "线下活动",
      "id": "6aba4858a9f6d2fc25de57d6"
-    },
-    {
-     "label": "线下活动（体育串关活动）",
-     "id": "6aba4abaa9f6d2fc25de57de"
     }
    ],
    "ledger": [],
    "cat": "体育活动",
-   "sub": "体育串关 · 体育指定投注",
+   "sub": "体育指定投注",
    "period": "长期（2026-09-28 上线）",
-   "summary": "串关投注提升 50% 赔率；指定投注提升 5% 赔率",
+   "summary": "指定投注提升 5% 赔率",
    "wager": "—",
    "facts": [
-    {
-     "v": "+50%",
-     "l": "体育串关投注赔率提升"
-    },
     {
      "v": "+5%",
      "l": "体育指定投注赔率提升"
     }
    ],
    "props": [
-    [
-     "体育串关投注",
-     "提升 50% 赔率"
-    ],
     [
      "体育指定投注",
      "提升 5% 赔率"
@@ -2192,12 +2180,56 @@ window.BETROIA_DATA = {
      "images",
      [
       {
-       "src": "assets/act/sports-combo.jpg",
-       "cap": "体育串关投注"
-      },
-      {
        "src": "assets/act/sports-daily.jpg",
        "cap": "体育指定投注"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sportscombo",
+   "name": "体育串关活动",
+   "status": "long",
+   "cfg": [
+    {
+     "label": "线下活动",
+     "id": "6aba4abaa9f6d2fc25de57de"
+    }
+   ],
+   "ledger": [],
+   "cat": "体育活动",
+   "sub": "体育串关投注",
+   "period": "长期（2026-09-28 上线）",
+   "summary": "串关投注提升 50% 赔率",
+   "wager": "—",
+   "facts": [
+    {
+     "v": "+50%",
+     "l": "体育串关投注赔率提升"
+    }
+   ],
+   "props": [
+    [
+     "体育串关投注",
+     "提升 50% 赔率"
+    ],
+    [
+     "活动位置",
+     "线下活动、首页 banner"
+    ],
+    [
+     "上线时间",
+     "2026-09-28（墨西哥时间）"
+    ]
+   ],
+   "blocks": [
+    [
+     "images",
+     [
+      {
+       "src": "assets/act/sports-combo.jpg",
+       "cap": "体育串关投注"
       }
      ]
     ]
@@ -4264,7 +4296,8 @@ window.BETROIA_DATA = {
    "tm": "",
    "tag": "上线",
    "acts": [
-    "sports"
+    "sportsdaily",
+    "sportscombo"
    ],
    "extra": [],
    "lines": [

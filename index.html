@@ -48,6 +48,7 @@ section[id]{scroll-margin-top:68px}
 .stage h1{font-size:var(--t1);line-height:1.1;letter-spacing:-.02em}
 .stage h1 em{font-style:normal;color:var(--blue)}
 .meta{margin:14px 0 0;color:var(--dim);max-width:640px}
+.meta-links{display:block;margin-top:8px}
 .meta a{text-decoration-color:var(--line2);text-underline-offset:4px}
 .stat{display:flex;gap:32px;margin:0;flex-wrap:wrap}
 .stat>div,.stat>a{display:flex;flex-direction:column-reverse;gap:2px;text-decoration:none;min-height:44px;justify-content:flex-end}
@@ -56,12 +57,12 @@ section[id]{scroll-margin-top:68px}
 .stat .v{font-weight:900;font-size:var(--t2);line-height:1;font-variant-numeric:tabular-nums}
 
 /* 状态卡 */
-.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.door{appearance:none;cursor:pointer;text-align:left;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;align-items:center;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;min-height:76px;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:border-color .15s,background .15s}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:stretch}
+.door{appearance:none;cursor:pointer;text-align:left;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;align-items:start;height:100%;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;min-height:76px;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:border-color .15s,background .15s}
 .door:hover{border-color:var(--line2)}
-.door .dc{grid-row:1/span 2;font-weight:900;font-size:44px;line-height:1;color:var(--faint);font-variant-numeric:tabular-nums}
+.door .dc{grid-row:1/span 2;font-weight:900;font-size:44px;line-height:1;color:var(--faint);font-variant-numeric:tabular-nums;padding-top:1px}
 .door .dn{font-weight:700;font-size:19px;line-height:1.2}
-.door .dl{font-size:var(--t4);color:var(--faint);line-height:1.4}
+.door .dl{font-size:var(--t4);color:var(--faint);line-height:1.45;margin-top:2px;white-space:normal;overflow:visible;text-overflow:clip}
 .door[aria-pressed=true]{border-color:var(--blue);background:#fff}
 .door[aria-pressed=true]::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--blue)}
 .door[aria-pressed=true] .dc{color:var(--ink)}
@@ -228,8 +229,8 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .stage{padding:28px 0 18px;gap:14px}
   .stat{gap:10px 22px}
   .doors{gap:8px}
-  .door{padding:12px 14px;grid-template-columns:auto minmax(0,1fr);gap:0 10px;min-height:64px}
-  .door .dc{font-size:32px}.door .dn{font-size:16px}.door .dl{display:none}
+  .door{padding:12px 14px;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;min-height:0}
+  .door .dc{font-size:32px}.door .dn{font-size:16px}.door .dl{font-size:12px;line-height:1.45}
   .tool{margin-top:14px;gap:10px}
   .srch>span,.cnt{display:none}
   .srch input{max-width:none}
@@ -348,13 +349,19 @@ function renderStage() {
   const last = LOG[0], nLast = LOG.filter(e => e.d === last.d).length;
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
-    '<div><h1>Betroia <em>活动配置</em>与更新记录</h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN · 时间均为墨西哥时间 · <a href="#notes">说明</a> · <a href="#log">修改记录</a></p></div>' +
+    '<div><h1>Betroia <em>活动配置</em>与更新记录</h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#notes">说明</a> · <a href="#log">修改记录</a></span></p></div>' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
 }
+const DOOR_SUB = {
+  all: '长期、限时和已下线的全部活动',
+  long: '常驻上线，无固定结束日期',
+  limited: '有明确的开始和结束日期',
+  ended: '已关闭或下架，保留配置和修改记录'
+};
 function renderDoors() {
-  const ds = [{ id: 'all', name: '全部', n: ACTS.length, sub: '长期 → 限时 → 已下线' }].concat(D.statuses.map(s => ({ id: s.id, name: s.name, n: N[s.id], sub: ACTS.filter(a => a.status === s.id).slice(0, 4).map(a => a.name).join(' / ') + '…' })));
-  document.getElementById('doors').innerHTML = ds.map(x => '<button class="door d-' + x.id + '" data-act="st" data-v="' + x.id + '" aria-pressed="' + (x.id === S.st) + '"><span class="dc">' + x.n + '</span><span class="dn">' + esc(x.name) + '</span><span class="dl">' + esc(x.sub) + '</span></button>').join('');
+  const ds = [{ id: 'all', name: '全部', n: ACTS.length }].concat(D.statuses.map(s => ({ id: s.id, name: s.name, n: N[s.id] })));
+  document.getElementById('doors').innerHTML = ds.map(x => '<button class="door d-' + x.id + '" data-act="st" data-v="' + x.id + '" aria-pressed="' + (x.id === S.st) + '"><span class="dc">' + x.n + '</span><span class="dn">' + esc(x.name) + '</span><span class="dl">' + esc(DOOR_SUB[x.id] || '') + '</span></button>').join('');
 }
 function renderTool() {
   const rows = visible();

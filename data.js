@@ -55,6 +55,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "充值用户可领取 5 MXN 现金",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "5",
@@ -226,6 +227,7 @@ window.BETROIA_DATA = {
    "period": "长期（新人前 7 天）",
    "summary": "每日投注流水 10 MXN，第 1/3/5/7 天需充值 10 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "7 天",
@@ -339,6 +341,7 @@ window.BETROIA_DATA = {
    "period": "长期（注册后 3 天内）",
    "summary": "最低亏损 10 MXN 返 10%，最低发放 1 MXN，上限 50 MXN",
    "wager": "5 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "10",
@@ -395,6 +398,7 @@ window.BETROIA_DATA = {
    "period": "长期（每 7 天循环）",
    "summary": "每日免费旋转 0.5 × 5",
    "wager": "—",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "7 天",
@@ -503,6 +507,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "前一日亏损 50–10,000 MXN，返固定 3–250 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "0 时",
@@ -608,6 +613,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "每日 1 次免费，Lucky VIP2 / Super VIP8 / Mega VIP12",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "1 次",
@@ -994,6 +1000,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "充值 / 投注任务获得扭蛋，集齐 5 张不同卡片兑换 50 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "50",
@@ -1113,6 +1120,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "VIP2–VIP15 升级领取固定奖励，1–100,000 MXN",
    "wager": "5 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "VIP2",
@@ -1230,6 +1238,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "老虎机返利 0.20%–1.00%，昨日有效投注 ≥ 50 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "VIP2",
@@ -1377,6 +1386,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "周一 0 时结算，上周亏损按 1%–20% 返利",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "VIP3",
@@ -1540,6 +1550,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "体育上周投注流水 ≥ 10 MXN，按 1.00%–2.00% 返利",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "VIP4",
@@ -1696,6 +1707,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "每月 1 日 0 时发放，7.7–7,777.7 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "VIP5",
@@ -1825,6 +1837,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "团队等级 0–5，一至三级代理返佣",
    "wager": "5 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "0–5",
@@ -1934,6 +1947,7 @@ window.BETROIA_DATA = {
    "period": "长期",
    "summary": "邀请人 100 MXN（8 倍打码），被邀请人 50 MXN（10 倍打码）",
    "wager": "邀请人 8 倍 · 被邀请人 10 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "100",
@@ -2009,6 +2023,7 @@ window.BETROIA_DATA = {
    "period": "长期（2026-11-29 上线）",
    "summary": "有效邀请 1–25,000 人，宝箱奖励 50–300,000 MXN",
    "wager": "—",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "23 档",
@@ -2353,6 +2368,7 @@ window.BETROIA_DATA = {
    "end": "2026-12-10 23:59",
    "summary": "每日前 50 名，第 1 名 3,000 MXN，每日合计 20,000 MXN",
    "wager": "—",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "20,000",
@@ -2461,6 +2477,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "新用户转盘，幸运值换转盘次数",
    "wager": "8 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "8 倍",
@@ -2631,6 +2648,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "按投注充值比发放随机比例救济金",
    "wager": "8 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "8 倍",
@@ -2715,6 +2733,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "7 天，每天基础任务 + 进阶任务",
    "wager": "8 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "7 天",
@@ -2873,6 +2892,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "翻卡获得钥匙 / 钻石，兑换奖金与奖池比例",
    "wager": "—",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "100,000~120,000",
@@ -3065,6 +3085,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "按排名发放固定奖金，第 1 名 1,777 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "1 倍",
@@ -3177,6 +3198,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "按排名发放固定奖金，第 1 名 4,777 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "1 倍",
@@ -3293,6 +3315,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "summary": "按排名发放固定奖金，第 1 名 977 MXN",
    "wager": "1 倍",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "1 倍",

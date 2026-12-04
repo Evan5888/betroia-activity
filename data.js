@@ -111,6 +111,7 @@ window.BETROIA_DATA = {
    "period": "长期（注册 48 小时内）",
    "summary": "首存 100–10,000 MXN，奖励 10%–50%，共 7 档",
    "wager": "20–30 倍（按档位）",
+   "wagerType": "奖励打码",
    "facts": [
     {
      "v": "100",

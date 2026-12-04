@@ -276,7 +276,6 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   <nav class="nav" id="nav" aria-label="页面导航">
     <a href="#activities" data-s="activities">活动</a>
     <a href="#log" data-s="log">修改记录</a>
-    <a href="#notes" data-s="notes">说明</a>
   </nav>
   <span class="tag" id="bartag"></span>
 </div></header>
@@ -289,7 +288,6 @@ tr.sum td{font-weight:700;background:var(--sunk)}
     <p class="hint">点一行展开该活动的完整档位、打码和门槛；「—」表示这一项没有数据。</p>
   </section>
   <section class="card" id="log"></section>
-  <section class="card" id="notes"></section>
   <footer class="foot" id="foot"></footer>
 </main>
 <div class="lb" id="lb" role="dialog" aria-label="图片预览"><img alt=""></div>
@@ -321,7 +319,15 @@ function table(t) {
   return '<div class="tw"><table><thead><tr>' + t.cols.map((c, j) => '<th' + (numc[j] ? ' class="r"' : '') + '>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
     t.rows.map(r => '<tr' + (/合计/.test(r[0]) ? ' class="sum"' : '') + '>' + r.map((c, j) => '<td' + (numc[j] ? ' class="r"' : '') + '>' + esc(numc[j] && /^\d{4,}$/.test(c) ? Number(c).toLocaleString('en-US') : c).replace(/\n/g,'<br>') + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
 }
-function facts(fs) { return fs && fs.length ? '<div class="facts">' + fs.map(f => '<div class="fact"><div class="v">' + esc(f.v) + '</div><div class="l">' + esc(f.l) + '</div>' + (f.d ? '<div class="d">' + esc(f.d) + '</div>' : '') + '</div>').join('') + '</div>' : ''; }
+function facts(fs, a) {
+  const list = (fs || []).slice();
+  if (a && a.wagerType && !list.some(f => f.l === '打码类型')) {
+    const item = { v: a.wagerType, l: '打码类型' };
+    const i = list.findIndex(f => f.l === '打码');
+    if (i >= 0) list.splice(i + 1, 0, item); else list.push(item);
+  }
+  return list.length ? '<div class="facts">' + list.map(f => '<div class="fact"><div class="v">' + esc(f.v) + '</div><div class="l">' + esc(f.l) + '</div>' + (f.d ? '<div class="d">' + esc(f.d) + '</div>' : '') + '</div>').join('') + '</div>' : '';
+}
 function props(ps) { return ps && ps.length ? '<dl class="props">' + ps.map(p => '<dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd>').join('') + '</dl>' : ''; }
 function block(a, b, bi) {
   if (b[0] === 'table') return (b[1].caption ? '<div class="label">' + esc(b[1].caption) + '</div>' : '') + table(b[1]);
@@ -341,7 +347,7 @@ function detail(a) {
   const rel = relOf(a.id);
   let h = '';
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
-  h += idBlock(a) + facts(a.facts) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
+  h += idBlock(a) + facts(a.facts, a) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
   if (rel.length) h += '<div class="rel"><h3>相关修改 <span class="gc">' + rel.length + '</span></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
@@ -353,7 +359,7 @@ function renderStage() {
   const last = LOG[0], nLast = LOG.filter(e => e.d === last.d).length;
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
-    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#notes">说明</a> · <a href="#log">修改记录</a></span></p></div>' +
+    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">修改记录</a></span></p></div>' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
 }
@@ -380,9 +386,10 @@ const visible = () => ACTS.filter(a => (S.st === 'all' || a.status === S.st) && 
 /* ---------- 目录 ---------- */
 function row(a) {
   const op = S.open.has(a.id), lu = latest(a.id);
+  const wager = '<span><i>打码</i>' + esc(a.wager) + '</span>' + (a.wagerType ? '<span><i>打码类型</i>' + esc(a.wagerType) + '</span>' : '');
   const meta = a.status === 'ended'
-    ? '<span><i>关闭时间</i>' + esc(a.closed) + MX + '</span><span><i>打码</i>' + esc(a.wager) + '</span>'
-    : '<span><i>打码</i>' + esc(a.wager) + '</span><span><i>活动时间</i>' + esc(a.period) + '</span><span><i>最近更新</i>' + (lu ? esc(lu.d + (lu.tm ? ' ' + lu.tm : '') + MX) : '—') + '</span>';
+    ? '<span><i>关闭时间</i>' + esc(a.closed) + MX + '</span>' + wager
+    : wager + '<span><i>活动时间</i>' + esc(a.period) + '</span><span><i>最近更新</i>' + (lu ? esc(lu.d + (lu.tm ? ' ' + lu.tm : '') + MX) : '—') + '</span>';
   return '<li class="it ' + a.status + (op ? ' on' : '') + '" id="a-' + a.id + '"><button class="ib" data-act="open" data-v="' + a.id + '" aria-expanded="' + op + '" aria-controls="d-' + a.id + '">' +
     '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + (a.status === 'ended' ? '下线' : a.status === 'long' ? '长期' : '限时') + '</span><span class="cat">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
     '<span class="ic">' + esc(a.summary) + '</span><span class="im">' + meta + '</span><span class="ia" aria-hidden="true">' + (op ? '−' : '+') + '</span></button>' +
@@ -397,11 +404,6 @@ function renderDir() {
   document.getElementById('dir').innerHTML = h;
 }
 function refresh() { renderDoors(); renderDir(); const rows = visible(); const c = document.getElementById('cnt'); if (c) c.textContent = rows.length + ' / ' + ACTS.length + ' 个'; const b = document.getElementById('allbtn'); if (b) { b.disabled = !rows.length; b.textContent = rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开'; } document.querySelectorAll('.fchip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.cat)); }
-
-/* ---------- 说明 ---------- */
-function renderNotes() {
-  document.getElementById('notes').innerHTML = '<div class="ch"><h2>说明</h2></div><div class="chips2">' + D.notes.chips.map(c => '<span class="chip">' + esc(c) + '</span>').join('') + '</div><p class="rgline">' + esc(D.notes.text) + '</p>';
-}
 
 /* ---------- 修改记录 ---------- */
 const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
@@ -488,11 +490,9 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') document.get
 /* 导航高亮 */
 function spy() {
   const y = window.scrollY + 120; let cur = 'activities';
-  ['activities', 'log', 'notes'].forEach(id => { const el = document.getElementById(id); if (el && el.offsetTop <= y) cur = id; });
-  // 说明在记录之前（页面上先出现）
-  const order = ['activities', 'log', 'notes']; cur = 'activities';
+  const order = ['activities', 'log'];
   order.forEach(id => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top + window.scrollY <= y) cur = id; });
-  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'notes';
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'log';
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.s === cur));
 }
 function syncTopBtn() {
@@ -512,12 +512,12 @@ function route() {
   if ((m = h.match(/^#a-(.+)$/)) && BY[m[1]]) openAct(m[1]);
   else if ((m = h.match(/^#e-(.+)$/)) && LOG.some(e => e.id === m[1])) toLog(m[1]);
   else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { const t = document.getElementById('m-' + m[1]); if (t) t.scrollIntoView(); }
-  else if (['#log', '#notes', '#activities'].includes(h)) document.getElementById(h.slice(1)).scrollIntoView();
+  else if (['#log', '#activities'].includes(h)) document.getElementById(h.slice(1)).scrollIntoView();
   else if (h === '#ended') { S.st = 'ended'; refresh(); document.getElementById('activities').scrollIntoView(); }
   spy();
 }
 window.addEventListener('hashchange', () => { route(); requestAnimationFrame(syncTopBtn); });
-renderStage(); renderDoors(); renderTool(); renderDir(); renderNotes(); renderLog(); renderFoot();
+renderStage(); renderDoors(); renderTool(); renderDir(); renderLog(); renderFoot();
 route();
 syncTopBtn();
 })();

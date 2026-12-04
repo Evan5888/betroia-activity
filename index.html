@@ -474,8 +474,8 @@ document.addEventListener('click', e => {
   if (a === 'goto-month') { e.preventDefault(); history.replaceState(null, '', '#m-' + v); const t = document.getElementById('m-' + v); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
   if (a === 'goto-log') { return; }
   const y = window.scrollY;
-  if (a === 'st') { S.st = v; }
-  else if (a === 'cat') { S.cat = v; }
+  if (a === 'st') { if (S.st !== v) S.open.clear(); S.st = v; }
+  else if (a === 'cat') { if (S.cat !== v) S.open.clear(); S.cat = v; }
   else if (a === 'open') { S.open.has(v) ? S.open.delete(v) : S.open.add(v); }
   else if (a === 'all') { const rs = visible(), all = rs.every(x => S.open.has(x.id)); rs.forEach(x => all ? S.open.delete(x.id) : S.open.add(x.id)); }
   else if (a === 'tab') { S.tab[el.dataset.k] = +v; }

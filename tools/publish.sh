@@ -23,7 +23,7 @@ code="$(curl -sS -o "$TMP" -w "%{http_code}" "${AUTH[@]}" "${API}/repos/${REPO}"
 if [[ "$code" == "404" ]]; then
   create="$(curl -sS -o "$TMP" -w "%{http_code}" -X POST "${AUTH[@]}" -H "Content-Type: application/json" \
     "${API}/user/repos" \
-    -d '{"name":"betroia-activity","private":false,"description":"Betroia 活动配置与更新记录","has_issues":false,"has_projects":false,"has_wiki":false,"auto_init":false}')"
+    -d '{"name":"betroia-activity","private":false,"description":"Betroia活动汇总","has_issues":false,"has_projects":false,"has_wiki":false,"auto_init":false}')"
   if [[ "$create" != "201" ]]; then
     echo "创建仓库失败：HTTP ${create}" >&2
     cat "$TMP" >&2

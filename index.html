@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Betroia 活动配置与更新记录</title>
+<title>Betroia活动汇总</title>
 <meta name="description" content="Betroia 现行活动的核心数值、打码与档位明细，以及按时间排列的修改记录。">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -353,7 +353,7 @@ function renderStage() {
   const last = LOG[0], nLast = LOG.filter(e => e.d === last.d).length;
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
-    '<div><h1>Betroia <em>活动配置</em>与更新记录</h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#notes">说明</a> · <a href="#log">修改记录</a></span></p></div>' +
+    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#notes">说明</a> · <a href="#log">修改记录</a></span></p></div>' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
 }
@@ -434,7 +434,7 @@ function renderLog() {
     '<div class="chips"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div><span class="cnt" id="lcnt"></span></div><div id="logbody"></div>';
   renderLogBody();
 }
-function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia 活动配置与更新记录</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
+function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
 
 /* ---------- 交互 ---------- */
 function openAct(id) {

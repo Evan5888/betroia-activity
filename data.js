@@ -3,7 +3,7 @@
    activities：活动（长期 long / 限时 limited / 已下线 ended）；log：修改记录（任意顺序，页面按时间新→旧排序）。 */
 window.BETROIA_DATA = {
  "site": {
-  "title": "Betroia 活动配置与更新记录",
+  "title": "Betroia活动汇总",
   "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的修改记录。",
   "updated": "2026-12-02"
  },

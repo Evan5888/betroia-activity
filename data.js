@@ -4679,7 +4679,7 @@ window.BETROIA_DATA = {
    "id": "L03",
    "d": "2026-08-31",
    "tm": "",
-   "tag": "调整",
+   "tag": "更新",
    "acts": [
     "relief"
    ],

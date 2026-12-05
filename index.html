@@ -361,7 +361,7 @@ function detail(a) {
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
 }
-function tgc(t) { return t.includes('+') ? 'mix' : /上线|开启/.test(t) ? 'on' : t === '关闭' ? 'off' : 'up'; }
+function tgc(t) { return t.includes('+') ? 'mix' : /上线/.test(t) ? 'on' : t === '下线' ? 'off' : 'up'; }
 
 /* ---------- 头部 / 状态卡 / 工具条 ---------- */
 function renderStage() {
@@ -439,7 +439,7 @@ function renderLogBody() {
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
 function renderLog() {
-  const types = ['上线', '开启', '更新', '关闭'];
+  const types = ['上线', '更新', '下线'];
   document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="mnav"><span>按月跳转</span>' + months.map(m => '<a href="#m-' + m + '" data-act="goto-month" data-v="' + m + '">' + mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b></a>').join('') + '</div>' +
     '<div class="lgtool"><label class="srch"><span>搜索</span><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.lq) + '" autocomplete="off"></label>' +

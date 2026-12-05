@@ -1,10 +1,10 @@
 /* Betroia 活动站点数据。日常更新只需要改这个文件，详见 README.md。
    每个活动的 cfg（活动ID）与 ledger（账变ID）写法见 README「活动ID 与 账变ID」。
-   activities：活动（长期 long / 限时 limited / 已下线 ended）；log：修改记录（任意顺序，页面按时间新→旧排序）。 */
+   activities：活动（长期 long / 限时 limited / 已下线 ended）；log：变更记录（只记录后台现有活动的改动，不记录活动汇总网站本身的改动）（任意顺序，页面按时间新→旧排序）。 */
 window.BETROIA_DATA = {
  "site": {
   "title": "Betroia活动汇总",
-  "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的修改记录。",
+  "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。",
   "updated": "2026-12-05"
  },
  "statuses": [
@@ -3658,22 +3658,6 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
-  {
-   "id": "L47",
-   "d": "2026-12-05",
-   "tm": "",
-   "tag": "待上线",
-   "acts": [
-    "ppxmas"
-   ],
-   "extra": [],
-   "lines": [
-    "新增待上线活动：圣诞嘉年华竞标赛（Pragmatic Play 厂商竞标赛）",
-    "活动时间：2026-12-17 00:00–12-30 23:59，分 2 期，每期前 200 名",
-    "现金总奖池 80,000 MXN：第 1 周 30,000 MXN，第 2 周 50,000 MXN"
-   ],
-   "note": "依据 PP 厂商方案录入，原文自带中文版"
-  },
   {
    "id": "L46",
    "d": "2026-12-03",

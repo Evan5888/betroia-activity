@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Betroia活动汇总</title>
-<meta name="description" content="Betroia 现行活动的核心数值、打码与档位明细，以及按时间排列的修改记录。">
+<meta name="description" content="Betroia 现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -190,7 +190,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .chip{font-size:var(--t4);color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:3px 12px;white-space:nowrap;background:var(--sunk)}
 .rgline{margin:14px 0 0;color:var(--dim)}
 
-/* 修改记录 */
+/* 变更记录 */
 .mnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
 .mnav>span{font-size:var(--t4);color:var(--faint)}
 .mnav a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:5px 14px;font-weight:700;font-size:14px;background:var(--card)}
@@ -219,7 +219,6 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lgt th,.lgt td{white-space:nowrap}
 .tg{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap;line-height:1.6}
 .tg.on{color:var(--ok);background:var(--ok-bg)}
-.tg.pend{color:var(--pend);background:var(--pend-bg)}
 .tg.up{color:var(--blue);background:#e7f0ff}
 .tg.off{color:var(--end);background:var(--end-bg)}
 .tg.mix{color:#7a3fd0;background:#f1eaff}
@@ -283,7 +282,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   <img src="assets/logo.png" alt="Betroia">
   <nav class="nav" id="nav" aria-label="页面切换">
     <a href="#activities" data-s="act">活动</a>
-    <a href="#log" data-s="log">修改记录</a>
+    <a href="#log" data-s="log">变更记录</a>
   </nav>
   <span class="tag" id="bartag"></span>
 </div></header>
@@ -311,7 +310,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp
 const ACTS = D.activities, BY = Object.fromEntries(ACTS.map(a => [a.id, a]));
 const MX = '（墨西哥时间）';
 const fmtT = e => e.d + (e.tm ? ' ' + e.tm : '') + MX;
-// 修改记录：按时间新→旧；同一时间保持 data.js 里的先后顺序
+// 变更记录：按时间新→旧；同一时间保持 data.js 里的先后顺序
 const LOG = D.log.map((e, i) => ({...e, _i: i})).sort((a, b) => ((b.d + ' ' + (b.tm || '00:00')).localeCompare(a.d + ' ' + (a.tm || '00:00'))) || (a._i - b._i));
 const latest = id => LOG.find(e => (e.acts || []).includes(id));
 const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
@@ -358,26 +357,26 @@ function detail(a) {
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
   if (a.status === 'upcoming') h += '<p class="lead">待上线 · 计划活动时间：' + esc(a.period) + '</p>';
   h += idBlock(a) + facts(a.facts, a) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
-  if (rel.length) h += '<div class="rel"><h3>相关修改 <span class="gc">' + rel.length + '</span></h3><ul>' +
+  if (rel.length) h += '<div class="rel"><h3>相关变更 <span class="gc">' + rel.length + '</span></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
 }
-function tgc(t) { return t === '待上线' ? 'pend' : t.includes('+') ? 'mix' : /上线|开启/.test(t) ? 'on' : t === '关闭' ? 'off' : 'up'; }
+function tgc(t) { return t.includes('+') ? 'mix' : /上线|开启/.test(t) ? 'on' : t === '关闭' ? 'off' : 'up'; }
 
 /* ---------- 头部 / 状态卡 / 工具条 ---------- */
 function renderStage() {
   const last = LOG[0], nLast = LOG.filter(e => e.d === last.d).length;
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
-    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">修改记录</a></span></p></div>' +
+    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">变更记录</a></span></p></div>' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
-    '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
+    '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 变更项</span><span class="v">' + nLast + '</span></a></div>';
 }
 const DOOR_SUB = {
   all: '长期、限时、待上线和已下线的全部活动',
   long: '常驻上线，无固定结束日期',
   limited: '有明确的开始和结束日期',
-  ended: '已关闭或下架，保留配置和修改记录',
+  ended: '已关闭或下架，保留配置和变更记录',
   upcoming: '已确定方案，尚未上线'
 };
 function renderDoors() {
@@ -416,7 +415,7 @@ function renderDir() {
 }
 function refresh() { renderDoors(); renderDir(); const rows = visible(); const c = document.getElementById('cnt'); if (c) c.textContent = rows.length + ' / ' + ACTS.length + ' 个'; const b = document.getElementById('allbtn'); if (b) { b.disabled = !rows.length; b.textContent = rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开'; } document.querySelectorAll('.fchip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.cat)); }
 
-/* ---------- 修改记录 ---------- */
+/* ---------- 变更记录 ---------- */
 const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
 const mname = m => parseInt(m.slice(5), 10) + '月';
 function logRows() {
@@ -440,8 +439,8 @@ function renderLogBody() {
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
 function renderLog() {
-  const types = ['上线', '开启', '更新', '关闭', '调整', '待上线'];
-  document.getElementById('log').innerHTML = '<div class="ch"><h2>修改记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
+  const types = ['上线', '开启', '更新', '关闭', '调整'];
+  document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="mnav"><span>按月跳转</span>' + months.map(m => '<a href="#m-' + m + '" data-act="goto-month" data-v="' + m + '">' + mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b></a>').join('') + '</div>' +
     '<div class="lgtool"><label class="srch"><span>搜索</span><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.lq) + '" autocomplete="off"></label>' +
     '<div class="chips"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div><span class="cnt" id="lcnt"></span></div><div id="logbody"></div>';

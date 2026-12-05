@@ -35,26 +35,31 @@ a{color:inherit}
 button{font:inherit;color:inherit}
 h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.01em}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.bar{position:sticky;top:0;z-index:30;background:#0f141b;background-image:linear-gradient(120deg,#0f141b 40%,#12233d);color:#fff}
-.bar-in{max-width:var(--max);margin:0 auto;padding:14px var(--gut);display:flex;align-items:center;gap:20px}
-.bar img{height:30px;display:block}
-.nav{display:inline-flex;gap:2px;padding:3px;border-radius:9px;background:rgba(255,255,255,.12);flex:none}
-.nav a{white-space:nowrap;text-decoration:none;color:#c9d3e0;font-weight:600;padding:7px 22px;border-radius:7px;font-size:14.5px;line-height:1.4}
-.nav a:hover{color:#fff}
-.nav a.on{background:#2563eb;color:#fff}
-.tag{margin-left:auto;font-size:12px;color:#c9d3e0;background:rgba(255,255,255,.09);border-radius:999px;padding:2px 11px;white-space:nowrap}
-body[data-view=log] #top,body[data-view=log] #activities{display:none}
+.hero{background:#0f141b;background-image:linear-gradient(120deg,#0f141b 40%,#12233d);color:#fff}
+.hero-in{max-width:var(--max);margin:0 auto;padding:26px var(--gut) 24px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 48px}
+.hero img{height:30px;display:block;margin:0 0 14px}
+.hero h1{font-size:38px;line-height:1.1;letter-spacing:-.02em;color:#fff}
+.hero h1 em{font-style:normal;color:#5b9bff}
+.hero .meta{margin:10px 0 0;color:#aebbd0;max-width:640px;font-size:14px}
+.hr{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.hero .stat .k{color:#93a3ba}
+.hero .stat .v{color:#fff}
+.hero .stat a:hover .v{color:#7fb0ff}
+.hero .stat a:hover .k{color:#c9d3e0}
+.tag{font-size:12px;color:#aebbd0;background:rgba(255,255,255,.09);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.tabbar{position:sticky;top:0;z-index:30;background:rgba(243,246,250,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.tabbar-in{max-width:var(--max);margin:0 auto;padding:10px var(--gut)}
+.nav{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#e2e8f0;flex:none}
+.nav a{white-space:nowrap;text-decoration:none;color:#475467;font-weight:700;padding:9px 34px;border-radius:999px;font-size:16px;line-height:1.4;min-width:120px;text-align:center}
+.nav a:hover{color:var(--ink)}
+.nav a.on{background:#0f141b;color:#fff;box-shadow:0 2px 6px rgba(16,24,40,.2)}
+#activities{padding-top:28px}
+body[data-view=log] #activities{display:none}
 body[data-view=act] #log{display:none}
 main{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-section[id]{scroll-margin-top:76px}
+section[id]{scroll-margin-top:80px}
 
 /* 舞台 */
-.stage{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px;padding:56px 0 32px}
-.stage h1{font-size:var(--t1);line-height:1.1;letter-spacing:-.02em}
-.stage h1 em{font-style:normal;color:var(--blue)}
-.meta{margin:14px 0 0;color:var(--dim);max-width:640px}
-.meta-links{display:block;margin-top:8px}
-.meta a{text-decoration-color:var(--line2);text-underline-offset:4px}
 .stat{display:flex;gap:32px;margin:0;flex-wrap:wrap}
 .stat>div,.stat>a{display:flex;flex-direction:column-reverse;gap:2px;text-decoration:none;min-height:44px;justify-content:flex-end}
 .stat a:hover .v{color:var(--blue)}
@@ -121,7 +126,7 @@ section[id]{scroll-margin-top:76px}
 .grp.upcoming .gc{color:var(--pend);background:var(--pend-bg)}
 .dh p{margin:6px 0 0;color:var(--faint);font-size:13px;font-weight:400;line-height:1.5;max-width:36em}
 .list{list-style:none;margin:0;padding:0}
-.it{border-bottom:1px solid var(--line);scroll-margin-top:76px}
+.it{border-bottom:1px solid var(--line);scroll-margin-top:80px}
 .ib{appearance:none;width:100%;cursor:pointer;background:none;border:0;text-align:left;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.3fr) minmax(0,1.05fr) 40px;gap:8px 28px;align-items:center;padding:18px 0;min-height:44px}
 .ib:hover{background:var(--hover)}
 .in{display:flex;flex-direction:column;gap:3px;min-width:0}
@@ -216,7 +221,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lgtool .fchip{padding:4px 13px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:5px;min-height:30px}
 .lgtool .fchip b{font-weight:500;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
 .lgtool .fchip[aria-pressed=true] b{color:#c9d3e0}
-.mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px;padding:8px 0;border-bottom:2px solid var(--ink);scroll-margin-top:76px;position:relative}
+.mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px;padding:8px 0;border-bottom:2px solid var(--ink);scroll-margin-top:80px;position:relative}
 .mh h3{font-size:19px}
 .mh span{font-size:var(--t4);color:var(--faint)}
 .mh a{margin-left:auto;font-size:var(--t4);color:var(--faint)}
@@ -254,7 +259,13 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .lg{grid-template-columns:130px 160px minmax(0,1fr) auto}
 }
 @media (max-width:720px){
-  .stage{padding:28px 0 18px;gap:14px}
+  .hero-in{padding:18px var(--gut) 18px;gap:16px}
+  .hero h1{font-size:28px}
+  .hero img{height:24px;margin-bottom:10px}
+  .hr{align-items:flex-start;gap:10px}
+  .hero .stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;width:100%}
+  .hr{width:100%}
+  #activities{padding-top:18px}
   .stat{gap:10px 22px}
   .doors{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .door{padding:12px 14px;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;min-height:0}
@@ -285,10 +296,9 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .lga{grid-column:1/-1}.lgt{grid-column:1/-1}
   .lgd small{display:inline;margin-left:6px}
   .rel li{grid-template-columns:1fr auto}.rel .rt{grid-column:1/-1}
-  .tag{display:none}
-  .bar-in{gap:12px;padding:12px var(--gut)}
-  .bar img{height:26px}
-  .nav a{padding:7px 16px;font-size:14px}
+  .tabbar-in{padding:8px var(--gut)}
+  .nav{display:flex}
+  .nav a{flex:1;min-width:0;padding:8px 12px;font-size:15px}
 }
 
 /* 回到顶部 */
@@ -302,16 +312,14 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 </style>
 </head>
 <body data-view="act">
-<header class="bar"><div class="bar-in">
-  <img src="assets/logo.png" alt="Betroia">
+<header class="hero" id="top"></header>
+<div class="tabbar"><div class="tabbar-in">
   <nav class="nav" id="nav" aria-label="页面切换">
     <a href="#activities" data-s="act">活动</a>
     <a href="#log" data-s="log">变更记录</a>
   </nav>
-  <span class="tag" id="bartag"></span>
-</div></header>
+</div></div>
 <main>
-  <section class="stage" id="top"></section>
   <section id="activities" aria-label="活动列表">
     <nav class="doors" id="doors" aria-label="按状态浏览"></nav>
     <div class="tool" id="tool"></div>
@@ -390,11 +398,12 @@ function tgc(t) { return t.includes('+') ? 'mix' : /上线/.test(t) ? 'on' : t =
 /* ---------- 头部 / 状态卡 / 工具条 ---------- */
 function renderStage() {
   const last = LOG[0], nLast = LOG.filter(e => e.d === last.d).length;
-  document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
-  document.getElementById('top').innerHTML =
-    '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">变更记录</a></span></p></div>' +
+  document.getElementById('top').innerHTML = '<div class="hero-in">' +
+    '<div><img src="assets/logo.png" alt="Betroia"><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN</p></div>' +
+    '<div class="hr">' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
-    '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 变更项</span><span class="v">' + nLast + '</span></a></div>';
+    '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 变更项</span><span class="v">' + nLast + '</span></a></div>' +
+    '<span class="tag">数据截至 ' + esc(D.site.updated) + MX + '</span></div></div>';
 }
 const DOOR_SUB = {
   all: '长期、限时、待上线和已下线的全部活动',

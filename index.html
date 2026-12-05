@@ -368,6 +368,18 @@ dl.props dd{color:#1e293b;font-weight:500}
   dl.props dt{padding-right:10px}
   .rel h3,.rel li{padding-left:12px;padding-right:12px}
 }
+
+/* 类别颜色（筛选按钮与卡片标签同一套） */
+.cat[data-c="新人活动"],#tool .fchip[data-act=cat][data-v="新人活动"]{--cc:#15803d;--cb:#e7f6ec;--cl:#a7dcb8}
+.cat[data-c="日常活动"],#tool .fchip[data-act=cat][data-v="日常活动"]{--cc:#0369a1;--cb:#e5f3fb;--cl:#a5d3ee}
+.cat[data-c="VIP专属"],#tool .fchip[data-act=cat][data-v="VIP专属"]{--cc:#a16207;--cb:#fdf5d6;--cl:#ecd283}
+.cat[data-c="代理推广"],#tool .fchip[data-act=cat][data-v="代理推广"]{--cc:#a21caf;--cb:#fbeafc;--cl:#e6b0ec}
+.cat[data-c="体育活动"],#tool .fchip[data-act=cat][data-v="体育活动"]{--cc:#0f766e;--cb:#e2f5f2;--cl:#9fd8cf}
+.cat[data-c="竞标赛"],#tool .fchip[data-act=cat][data-v="竞标赛"]{--cc:#be123c;--cb:#ffe8ed;--cl:#f5b0c0}
+.cat[data-c]{color:var(--cc);background:var(--cb);border-color:var(--cl);font-weight:700}
+#tool .fchip[data-act=cat][data-v]:not([data-v=all]){color:var(--cc);background:var(--cb);border-color:var(--cl);font-weight:700}
+#tool .fchip[data-act=cat][data-v]:not([data-v=all]):hover{border-color:var(--cc)}
+#tool .fchip[data-act=cat][data-v]:not([data-v=all])[aria-pressed=true]{color:#fff;background:var(--cc);border-color:var(--cc)}
 </style>
 </head>
 <body data-view="act">
@@ -493,7 +505,7 @@ function row(a) {
     ? '<span><i>关闭时间</i>' + esc(a.closed) + MX + '</span>' + wager
     : wager + '<span><i>活动时间</i>' + esc(a.period) + '</span><span><i>最近更新</i>' + (lu ? esc(lu.d + (lu.tm ? ' ' + lu.tm : '') + MX) : '—') + '</span>';
   return '<li class="it ' + a.status + (op ? ' on' : '') + '" id="a-' + a.id + '"><button class="ib" data-act="open" data-v="' + a.id + '" aria-expanded="' + op + '" aria-controls="d-' + a.id + '">' +
-    '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + PILL[a.status] + '</span><span class="cat">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
+    '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + PILL[a.status] + '</span><span class="cat" data-c="' + esc(a.cat) + '">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
     '<span class="ic">' + esc(a.summary) + '</span><span class="im">' + meta + '</span><span class="ia" aria-hidden="true">' + (op ? '−' : '+') + '</span></button>' +
     (op ? '<div class="idet" id="d-' + a.id + '">' + detail(a) + '</div>' : '') + '</li>';
 }

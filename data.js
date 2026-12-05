@@ -37,6 +37,128 @@ window.BETROIA_DATA = {
   "体育活动",
   "竞标赛"
  ],
+ "itemIds": {
+  "wheel": {
+   "Lucky · VIP2": {
+    "cell": {
+     "Free Sports Bet $10": "72221",
+     "Free Sports Bet $5": "72220",
+     "Free Spins $0.5×10": "71877",
+     "Free Spins $0.5×5": "71876",
+     "Deposit +10%": "71872",
+     "Deposit +20%": "71873",
+     "Evento Gacha*1": "71899",
+     "Evento Gacha*2": "71900"
+    }
+   },
+   "Super · VIP8": {
+    "cell": {
+     "Free Sports Bet $20": "72222",
+     "Free Sports Bet $10": "72221",
+     "Free Spins $1×10": "71880",
+     "Free Spins $1×5": "71879",
+     "Deposit +10%": "71872",
+     "Deposit +20%": "71873",
+     "Evento Gacha*1": "71899",
+     "Evento Gacha*2": "71900"
+    }
+   },
+   "Mega · VIP12": {
+    "cell": {
+     "Free Sports Bet $40": "72223",
+     "Free Sports Bet $20": "72222",
+     "Free Spins $2×10": "71883",
+     "Free Spins $2×5": "71882",
+     "Deposit +10%": "71872",
+     "Deposit +20%": "71873",
+     "Evento Gacha*1": "71899",
+     "Evento Gacha*2": "71900"
+    }
+   }
+  },
+  "signin7": {
+   "每日奖励": {
+    "row": {
+     "1": {
+      "Free Spins $0.5×5": "71843",
+      "Gacha ×1": "71857",
+      "Lucky Wheel ×1": "71885",
+      "Deposit +20%": "71871"
+     },
+     "2": {
+      "Free Spins $0.5×5": "71844",
+      "Gacha ×1": "71857",
+      "Deposit +20%": "71871",
+      "$5 Free Sports Bet": "72231"
+     },
+     "3": {
+      "Free Spins $0.5×5": "72302",
+      "Gacha ×1": "71857",
+      "Lucky Wheel ×1": "71885",
+      "Deposit +20%": "71871"
+     },
+     "4": {
+      "Free Spins $0.5×5": "72305",
+      "Gacha ×1": "71857",
+      "Lucky Wheel ×1": "71885",
+      "$20 Free Sports Bet": "72307"
+     },
+     "5": {
+      "Free Spins $0.5×5": "72306",
+      "Gacha ×1": "71857",
+      "50 VIP Points": "71856",
+      "Deposit +20%": "71871"
+     },
+     "6": {
+      "Free Spins $0.5×5": "72308",
+      "Gacha ×1": "71857",
+      "Lucky Wheel ×1": "71885",
+      "$20 Free Sports Bet": "72307"
+     },
+     "7": {
+      "Free Spins $0.6×10": "72309",
+      "Gacha ×2": "71858",
+      "Deposit +25%": "72310",
+      "$20 Free Sports Bet": "72307"
+     }
+    }
+   }
+  },
+  "cycle7": {
+   "": {
+    "row": {
+     "1": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "2": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "3": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "4": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "5": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "6": {
+      "免费旋转0.5 × 5": "72243"
+     },
+     "7": {
+      "免费旋转0.5 × 5": "72243"
+     }
+    }
+   }
+  },
+  "gacha": {
+   "单次扭蛋奖励权重": {
+    "cell": {
+     "Lucky Wheel × 1 道具": "71885"
+    }
+   }
+  }
+ },
  "activities": [
   {
    "id": "app",

@@ -414,6 +414,47 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 }
 @media (max-width:720px){.ic2.s2{grid-column:1/-1}}
 @media (max-width:340px){dl.info{grid-template-columns:1fr}}
+
+/* ---------- 档位卡 / 表格 / 道具ID v14 ---------- */
+.idet .tw{width:100%;min-width:0;border-radius:12px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.idet table{font-size:14px}
+.idet th{background:#f1f5f9;color:#334155;font-weight:700;font-size:12.5px;text-align:center;padding:10px 12px;border-bottom:1px solid #e2e8f0}
+.idet td{text-align:center;padding:9px 12px;border-top:1px solid #edf1f6;color:#1e293b;vertical-align:middle}
+.idet tbody tr:nth-child(even) td{background:#fafbfd}
+.idet tbody tr:hover td{background:#f1f6ff}
+.idet tr.sum td{background:#f1f5f9;font-weight:800}
+.idet .label{margin:20px 0 8px}
+.wt{display:inline-flex;align-items:center;gap:8px;min-width:120px;justify-content:center}
+.wb{flex:0 0 72px;height:6px;border-radius:99px;background:#e2e8f0;overflow:hidden}
+.wb i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#60a5fa,#1d4ed8)}
+.wv{min-width:2.2em;text-align:right;font-weight:700}
+.pz{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center}
+.pn{font-weight:600}
+.pid{font-size:11.5px;font-weight:600;color:#64748b;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:6px;padding:0 6px;line-height:1.6;font-variant-numeric:tabular-nums;white-space:nowrap;user-select:all}
+.pzs{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center}
+.pzs .pz{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:3px 4px 3px 9px}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 14px}
+.tier{appearance:none;cursor:pointer;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px rgba(15,23,42,.04);transition:border-color .15s,box-shadow .15s,background .15s}
+.tier:hover{border-color:#93c5fd}
+.tier[aria-selected=true]{border-color:#1d4ed8;background:#eff6ff;box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.tn{font-size:20px;font-weight:900;color:#0f172a;letter-spacing:-.01em}
+.tier[aria-selected=true] .tn{color:#1d4ed8}
+.tk{display:flex;flex-direction:column;gap:5px}
+.tk span{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.tk i{font-style:normal;color:#64748b}
+.tk b{font-weight:700;color:#1e293b;text-align:right}
+.idc.lbd ul{flex-direction:column;gap:6px}
+.idc li.lbl{display:flex;align-items:center;gap:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:3px 4px 3px 10px;width:fit-content}
+.idc li.lbl .il{font-size:13px;color:#334155;font-weight:600;margin:0}
+@media (max-width:720px){
+  .tiers{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}
+  .tk span{font-size:12px}
+  .tier{padding:10px 12px}
+  .tn{font-size:17px}
+  .tk span{flex-direction:column;gap:0}.tk b{text-align:left}
+  .idet th,.idet td{padding:8px 8px}
+  .wt{min-width:0;gap:6px}.wb{flex-basis:40px}
+}
 </style>
 </head>
 <body data-view="act">
@@ -459,10 +500,36 @@ const NLIVE = N.long + N.limited;
 
 /* ---------- 明细块 ---------- */
 const isNum = v => /^[-+]?[\d.,]+(%|\s?倍|人|次)?$/.test(String(v).trim());
-function table(t) {
+const PIDS = D.itemIds || {};
+const pidTag = id => '<span class="pid">ID ' + esc(id) + '</span>';
+function prizeCell(c, r, pm) {
+  if (!pm) return null;
+  if (pm.cell && pm.cell[c]) return '<span class="pz"><span class="pn">' + esc(c) + '</span>' + pidTag(pm.cell[c]) + '</span>';
+  const m = pm.row && pm.row[r[0]];
+  if (!m) return null;
+  const parts = String(c).split(' · ');
+  if (!parts.some(x => m[x])) return null;
+  return '<span class="pzs">' + parts.map(x => '<span class="pz"><span class="pn">' + esc(x) + '</span>' + (m[x] ? pidTag(m[x]) : '') + '</span>').join('') + '</span>';
+}
+function table(t, pm) {
   const numc = t.cols.map((_, j) => t.rows.length && t.rows.every(r => isNum(r[j]) || r[j] === '—'));
+  const wj = t.cols.findIndex((c, j) => c === '权重' && numc[j]);
+  const wmax = wj < 0 ? 0 : Math.max(0, ...t.rows.map(r => parseFloat(String(r[wj]).replace(/,/g, '')) || 0));
+  const cell = (c, j, r) => {
+    if (j === wj && wmax > 0) { const w = (parseFloat(String(c).replace(/,/g, '')) || 0) / wmax * 100; return '<span class="wt"><span class="wb"><i style="width:' + w.toFixed(1) + '%"></i></span><span class="wv">' + esc(c) + '</span></span>'; }
+    const pz = numc[j] ? null : prizeCell(c, r, pm);
+    return pz || esc(numc[j] && /^\d{4,}$/.test(c) ? Number(c).toLocaleString('en-US') : c).replace(/\n/g,'<br>');
+  };
   return '<div class="tw"><table><thead><tr>' + t.cols.map((c, j) => '<th' + (numc[j] ? ' class="r"' : '') + '>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
-    t.rows.map(r => '<tr' + (/合计/.test(r[0]) ? ' class="sum"' : '') + '>' + r.map((c, j) => '<td' + (numc[j] ? ' class="r"' : '') + '>' + esc(numc[j] && /^\d{4,}$/.test(c) ? Number(c).toLocaleString('en-US') : c).replace(/\n/g,'<br>') + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+    t.rows.map(r => '<tr' + (/合计/.test(r[0]) ? ' class="sum"' : '') + '>' + r.map((c, j) => '<td' + (numc[j] ? ' class="r"' : '') + (j === wj ? ' data-w="1"' : '') + '>' + cell(c, j, r) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+}
+const isTier = (b, nb) => b && nb && b[0] === 'table' && nb[0] === 'tabs' && b[1].rows.length === nb[1].length && b[1].rows.every((r, i) => String(nb[1][i].label).startsWith(String(r[0])));
+function tiers(a, tb, tabs, bi) {
+  const k = a.id + ':' + bi, cur = S.tab[k] || 0, pm = PIDS[a.id] || {};
+  return (tb.caption ? '<div class="label">' + esc(tb.caption) + '</div>' : '') +
+    '<div class="tiers" role="tablist">' + tb.rows.map((r, i) => '<button class="tier" type="button" role="tab" aria-selected="' + (i === cur) + '" data-act="tab" data-k="' + k + '" data-v="' + i + '">' +
+      '<span class="tn">' + esc(r[0]) + '</span><span class="tk">' + tb.cols.slice(1).map((c, j) => '<span><i>' + esc(c) + '</i><b>' + esc(r[j + 1]) + '</b></span>').join('') + '</span></button>').join('') + '</div>' +
+    table(tabs[cur], pm[tabs[cur].label]);
 }
 function facts(fs, a) {
   const list = (fs || []).slice();
@@ -480,18 +547,18 @@ function info(a) {
     ps.map(p => '<div class="ic2' + spanOf(p[1]) + '"><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>';
 }
 function block(a, b, bi) {
-  if (b[0] === 'table') return (b[1].caption ? '<div class="label">' + esc(b[1].caption) + '</div>' : '') + table(b[1]);
+  if (b[0] === 'table') return (b[1].caption ? '<div class="label">' + esc(b[1].caption) + '</div>' : '') + table(b[1], (PIDS[a.id] || {})[b[1].caption || '']);
   if (b[0] === 'tabs') {
     const k = a.id + ':' + bi, cur = S.tab[k] || 0;
-    return '<div class="tabs" role="tablist">' + b[1].map((t, i) => '<button class="tab" role="tab" aria-selected="' + (i === cur) + '" data-act="tab" data-k="' + k + '" data-v="' + i + '">' + esc(t.label) + '</button>').join('') + '</div>' + table(b[1][cur]);
+    return '<div class="tabs" role="tablist">' + b[1].map((t, i) => '<button class="tab" role="tab" aria-selected="' + (i === cur) + '" data-act="tab" data-k="' + k + '" data-v="' + i + '">' + esc(t.label) + '</button>').join('') + '</div>' + table(b[1][cur], (PIDS[a.id] || {})[b[1][cur].label]);
   }
   if (b[0] === 'images') return '<div class="gal">' + b[1].map(im => '<figure><img src="' + esc(im.src) + '" alt="' + esc(im.cap) + '" data-act="zoom" loading="lazy"><figcaption>' + esc(im.cap) + '</figcaption></figure>').join('') + '</div>';
   if (b[0] === 'text') return '<p>' + esc(b[1]) + '</p>';
   return '';
 }
 const CPI = '<svg class="i-cp" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.8"/><path d="M10.5 3.2V2.8A1.3 1.3 0 0 0 9.2 1.5H3.3A1.8 1.8 0 0 0 1.5 3.3v5.9a1.3 1.3 0 0 0 1.3 1.3h.4"/></svg><svg class="i-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>';
-const idItem = (it) => '<li><code>' + esc(it.id) + '</code><button class="cpi" type="button" data-act="copy" data-v="' + esc(it.id) + '" aria-label="复制 ' + esc(it.id) + '" title="复制">' + CPI + '</button>' + (it.label ? '<span class="il">' + esc(it.label) + '</span>' : '') + '</li>';
-const idCell = (k, arr) => '<div class="ic2 idc' + (arr && arr.length > 1 && arr.some(x => x.label) ? ' s2' : '') + '"><dt>' + k + '</dt><dd>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<span class="none">—</span>') + '</dd></div>';
+const idItem = (it) => '<li' + (it.label ? ' class="lbl"' : '') + '>' + (it.label ? '<span class="il">' + esc(it.label) + '</span>' : '') + '<code>' + esc(it.id) + '</code><button class="cpi" type="button" data-act="copy" data-v="' + esc(it.id) + '" aria-label="复制 ' + (it.label ? esc(it.label) + ' ' : '') + esc(it.id) + '" title="复制">' + CPI + '</button></li>';
+const idCell = (k, arr) => '<div class="ic2 idc' + (arr && arr.some(x => x.label) ? ' lbd' : '') + '"><dt>' + k + '</dt><dd>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<span class="none">—</span>') + '</dd></div>';
 const isActId = it => /^\d+$/.test(String(it && it.id || '').trim());
 const idRow = (k, arr) => '<div class="ir"><div class="ik">' + k + '</div>' + (arr && arr.length ? '<ul>' + arr.map(idItem).join('') + '</ul>' : '<div class="none">—</div>') + '</div>';
 const idBlock = a => '<div class="ids">' + idRow('活动ID', (a.cfg || []).filter(isActId).map(x => ({id: x.id}))) + idRow('账变ID', a.ledger) + '</div>';
@@ -500,7 +567,7 @@ function detail(a) {
   let h = '';
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
   if (a.status === 'upcoming') h += '<p class="lead">待上线 · 计划活动时间：' + esc(a.period) + '</p>';
-  h += facts(a.facts, a) + info(a) + a.blocks.map((b, i) => block(a, b, i)).join('');
+  h += facts(a.facts, a) + info(a) + a.blocks.map((b, i) => isTier(a.blocks[i - 1], b) ? '' : isTier(b, a.blocks[i + 1]) ? tiers(a, b[1], a.blocks[i + 1][1], i + 1) : block(a, b, i)).join('');
   if (rel.length) h += '<div class="rel"><h3>相关变更 <span class="gc">' + rel.length + '</span></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 || (e.after || []).length ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;

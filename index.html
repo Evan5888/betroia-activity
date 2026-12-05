@@ -43,11 +43,13 @@ h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.01em}
 .hero .meta{margin:10px 0 0;color:#aebbd0;max-width:640px;font-size:14px}
 .hr{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
 .hero .stat .k{color:#d5dde8;font-size:13px;font-weight:500;margin-top:4px}
-.hero .stat .v{color:#fff}
-.hero .stat>:nth-child(2) .v{color:#60a5fa}.hero .stat>:nth-child(3) .v{color:#fb923c}.hero .stat>:nth-child(4) .v{color:#a78bfa}.hero .stat>:nth-child(5) .v{color:#cbd5e1}.hero .stat>:nth-child(6) .v{color:#2dd4bf}
-.hero .stat a:hover .v{color:#5eead4}
+.hero .stat .v{color:#4ade80}
+.hero .stat>:nth-child(2) .v{color:#60a5fa}.hero .stat>:nth-child(3) .v{color:#fb923c}.hero .stat>:nth-child(4) .v{color:#a78bfa}.hero .stat>:nth-child(5) .v{color:#cbd5e1}.hero .stat>:nth-child(6) .v{color:#f472b6}
+.hero .stat a:hover .v{color:#f9a8d4}
 .hero .stat a:hover .k{color:#fff}
-.tag{font-size:12.5px;color:#e2e8f0;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#c9d3e0;background:rgba(255,255,255,.09);border-radius:999px;padding:2px 11px;white-space:nowrap}
+.tag.live{color:#9be8c4;background:rgba(19,184,120,.16)}
+.tag.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#2ee59d}
 .tabbar{position:sticky;top:0;z-index:30;background:rgba(243,246,250,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
 .tabbar-in{max-width:var(--max);margin:0 auto;padding:10px var(--gut)}
 .nav{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#e2e8f0;flex:none}
@@ -404,7 +406,7 @@ function renderStage() {
     '<div class="hr">' +
     '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 变更项</span><span class="v">' + nLast + '</span></a></div>' +
-    '<span class="tag">数据截至 ' + esc(D.site.updated) + MX + '</span></div></div>';
+    '<span class="tag live">内容更新至 ' + esc(D.site.updated) + '</span></div></div>';
 }
 const DOOR_SUB = {
   all: '长期、限时、待上线和已下线的全部活动',

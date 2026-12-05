@@ -206,13 +206,16 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .rgline{margin:14px 0 0;color:var(--dim)}
 
 /* 变更记录 */
-.mnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
-.mnav>span{font-size:var(--t4);color:var(--faint)}
-.mnav a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:5px 14px;font-weight:700;font-size:14px;background:var(--card)}
-.mnav a:hover{border-color:var(--blue);color:var(--blue)}
-.mnav a b{font-weight:500;color:var(--faint);font-size:var(--t4)}
-.lgtool{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 6px}
+.lgtool{display:flex;flex-direction:column;gap:12px;margin:0 0 6px}
+.lgrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+.lgrow1 .srch{flex:1 1 360px}
+.lgrow1 .sbox{max-width:520px}
+.lgrow1 .cnt{margin-left:auto}
+.lgrow2{justify-content:space-between}
 .lgtool .srch input{height:40px}
+.lgtool .fchip{padding:4px 13px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:5px;min-height:30px}
+.lgtool .fchip b{font-weight:500;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+.lgtool .fchip[aria-pressed=true] b{color:#c9d3e0}
 .mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px;padding:8px 0;border-bottom:2px solid var(--ink);scroll-margin-top:76px;position:relative}
 .mh h3{font-size:19px}
 .mh span{font-size:var(--t4);color:var(--faint)}
@@ -258,6 +261,9 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .door .dc{font-size:32px}.door .dn{font-size:16px}.door .dl{font-size:12px;line-height:1.45}
   .tool{margin-top:14px;gap:10px}
   .srch>span,.cnt{display:none}
+  .lgrow1 .cnt{display:inline}
+  .lgrow2{flex-direction:column;align-items:flex-start;gap:10px}
+  .lgrow1 .sbox{max-width:none}
   .srch input{max-width:none}
   .sbox{max-width:none}
   .dd{min-width:0;max-height:60vh}
@@ -332,7 +338,7 @@ const fmtT = e => e.d + (e.tm ? ' ' + e.tm : '') + MX;
 const LOG = D.log.map((e, i) => ({...e, _i: i})).sort((a, b) => ((b.d + ' ' + (b.tm || '00:00')).localeCompare(a.d + ' ' + (a.tm || '00:00'))) || (a._i - b._i));
 const latest = id => LOG.find(e => (e.acts || []).includes(id));
 const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
-const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all', la: '' };
+const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all', la: '', lm: 'all' };
 const ST = Object.fromEntries(D.statuses.map(s => [s.id, s]));
 const N = { long: 0, limited: 0, ended: 0, upcoming: 0 }; ACTS.forEach(a => N[a.status]++);
 const PILL = { long: '长期', limited: '限时', ended: '下线', upcoming: '待上线' };
@@ -431,14 +437,14 @@ function renderDir() {
   }).join('') : '<div class="empty">没有符合条件的活动。</div>';
   document.getElementById('dir').innerHTML = h;
 }
-function refresh() { renderDoors(); renderDir(); const rows = visible(); const c = document.getElementById('cnt'); if (c) c.textContent = rows.length + ' / ' + ACTS.length + ' 个'; const b = document.getElementById('allbtn'); if (b) { b.disabled = !rows.length; b.textContent = rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开'; } document.querySelectorAll('.fchip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.cat)); }
+function refresh() { renderDoors(); renderDir(); const rows = visible(); const c = document.getElementById('cnt'); if (c) c.textContent = rows.length + ' / ' + ACTS.length + ' 个'; const b = document.getElementById('allbtn'); if (b) { b.disabled = !rows.length; b.textContent = rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开'; } document.querySelectorAll('#tool .fchip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.cat)); }
 
 /* ---------- 变更记录 ---------- */
 const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
 const mname = m => parseInt(m.slice(5), 10) + '月';
 function logRows() {
   const q = S.lq.trim().toLowerCase();
-  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!S.la || (e.acts || []).includes(S.la)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
+  return LOG.filter(e => (S.lm === 'all' || e.d.startsWith(S.lm)) && (S.lt === 'all' || e.tag.includes(S.lt)) && (!S.la || (e.acts || []).includes(S.la)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
 }
 function logEntry(e) {
   const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('');
@@ -461,9 +467,9 @@ function renderLogBody() {
 function renderLog() {
   const types = ['上线', '更新', '下线'];
   document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
-    '<div class="mnav"><span>按月跳转</span>' + months.map(m => '<a href="#m-' + m + '" data-act="goto-month" data-v="' + m + '">' + mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b></a>').join('') + '</div>' +
-    '<div class="lgtool"><div class="srch"><span>搜索</span><div class="sbox"><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.la && BY[S.la] ? BY[S.la].name : S.lq) + '" autocomplete="off" aria-label="搜索变更记录" role="combobox" aria-controls="lqdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="lqdd" role="listbox" hidden></div></div></div>' +
-    '<div class="chips"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div><span class="cnt" id="lcnt"></span></div><div id="logbody"></div>';
+    '<div class="lgtool"><div class="lgrow lgrow1"><div class="srch"><span>搜索</span><div class="sbox"><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.la && BY[S.la] ? BY[S.la].name : S.lq) + '" autocomplete="off" aria-label="搜索变更记录" role="combobox" aria-controls="lqdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="lqdd" role="listbox" hidden></div></div></div><span class="cnt" id="lcnt"></span></div>' +
+    '<div class="lgrow lgrow2"><div class="chips" role="group" aria-label="月份"><span>月份</span>' + ['all'].concat(months).map(m => '<button class="fchip" data-act="lm" data-v="' + m + '" aria-pressed="' + (S.lm === m) + '">' + (m === 'all' ? '全部' : mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b>') + '</button>').join('') + '</div>' +
+    '<div class="chips" role="group" aria-label="类型"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div></div></div><div id="logbody"></div>';
   renderLogBody();
 }
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
@@ -485,7 +491,7 @@ function openAct(id) {
 }
 function toLog(id) {
   setView('log');
-  S.lq = ''; S.la = ''; S.lt = 'all'; renderLog();
+  S.lq = ''; S.la = ''; S.lt = 'all'; S.lm = 'all'; renderLog();
   const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.style.background = '#fff8dc'; setTimeout(() => el.style.background = '', 1800); }
 }
 document.addEventListener('input', e => {
@@ -500,7 +506,7 @@ const DD = {
   cur: '', items: [], idx: -1,
   list(k) {
     if (k === 'q') return visible();
-    const has = new Set(); LOG.filter(e => S.lt === 'all' || e.tag.includes(S.lt)).forEach(e => (e.acts || []).forEach(i => { if (BY[i]) has.add(i); }));
+    const has = new Set(); LOG.filter(e => (S.lm === 'all' || e.d.startsWith(S.lm)) && (S.lt === 'all' || e.tag.includes(S.lt))).forEach(e => (e.acts || []).forEach(i => { if (BY[i]) has.add(i); }));
     const q = (S.la ? '' : S.lq).trim().toLowerCase();
     return ACTS.filter(a => has.has(a.id) && (!q || (a.name + ' ' + (actId(a) || '') + ' ' + a.cat).toLowerCase().includes(q)));
   },
@@ -508,7 +514,7 @@ const DD = {
     const box = document.getElementById(k + 'dd'), inp = document.getElementById(k); if (!box || !inp) return;
     if (this.cur && this.cur !== k) this.close();
     this.cur = k; const rows = this.list(k); this.items = []; this.idx = -1;
-    const cnt = id => LOG.filter(e => (e.acts || []).includes(id) && (S.lt === 'all' || e.tag.includes(S.lt))).length;
+    const cnt = id => LOG.filter(e => (e.acts || []).includes(id) && (S.lm === 'all' || e.d.startsWith(S.lm)) && (S.lt === 'all' || e.tag.includes(S.lt))).length;
     let h = '';
     D.statuses.forEach(s => {
       const rs = rows.filter(a => a.status === s.id); if (!rs.length) return;
@@ -577,7 +583,7 @@ document.addEventListener('click', e => {
   if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
   if (a === 'goto') { e.preventDefault(); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
-  if (a === 'goto-month') { e.preventDefault(); setView('log'); history.replaceState(null, '', '#m-' + v); const t = document.getElementById('m-' + v); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+  if (a === 'lm') { S.lm = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lm)); return; }
   if (a === 'goto-log') { return; }
   const y = window.scrollY;
   if (a === 'st') { if (S.st !== v) S.open.clear(); S.st = v; }
@@ -585,7 +591,7 @@ document.addEventListener('click', e => {
   else if (a === 'open') { S.open.has(v) ? S.open.delete(v) : S.open.add(v); }
   else if (a === 'all') { const rs = visible(), all = rs.every(x => S.open.has(x.id)); rs.forEach(x => all ? S.open.delete(x.id) : S.open.add(x.id)); }
   else if (a === 'tab') { S.tab[el.dataset.k] = +v; }
-  else if (a === 'lt') { S.lt = v; renderLogBody(); document.querySelectorAll('#log .fchip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lt)); return; }
+  else if (a === 'lt') { S.lt = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lt]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lt)); return; }
   else return;
   refresh(); window.scrollTo(0, y);
 });
@@ -607,7 +613,7 @@ function route() {
   let m;
   if ((m = h.match(/^#a-(.+)$/)) && BY[m[1]]) openAct(m[1]);
   else if ((m = h.match(/^#e-(.+)$/)) && LOG.some(e => e.id === m[1])) toLog(m[1]);
-  else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { setView('log'); const t = document.getElementById('m-' + m[1]); if (t) t.scrollIntoView(); }
+  else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { setView('log'); if (months.includes(m[1])) { S.lm = m[1]; renderLog(); } window.scrollTo(0, 0); }
   else if (h === '#log') { setView('log'); window.scrollTo(0, 0); }
   else if (h === '#ended' || h === '#upcoming') { setView('act'); S.open.clear(); S.st = h.slice(1); refresh(); document.getElementById('activities').scrollIntoView(); }
   else { const was = VIEW; setView('act'); if (h === '#activities' && was !== 'act') window.scrollTo(0, 0); else if (h === '#activities') document.getElementById('activities').scrollIntoView(); }

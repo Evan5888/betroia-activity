@@ -80,6 +80,21 @@ section[id]{scroll-margin-top:76px}
 .srch>span{font-size:var(--t4);color:var(--faint)}
 .srch input,.srch select{width:100%;max-width:340px;height:44px;padding:0 14px;background:var(--card);border:1px solid var(--line2);border-radius:var(--r3);outline:none;font-size:var(--t3);color:var(--ink)}
 .srch input:focus{border-color:var(--blue)}
+.sbox{position:relative;flex:1 1 auto;min-width:0;max-width:340px}
+.sbox input{max-width:none}
+.dd{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;background:var(--card);border:1px solid var(--line2);border-radius:var(--r2);box-shadow:0 12px 32px rgba(16,24,40,.16);max-height:380px;overflow-y:auto;padding:6px 0;min-width:280px}
+.dd[hidden]{display:none}
+.dd-h{display:flex;align-items:center;gap:8px;padding:8px 14px 4px;font-size:12px;font-weight:700;color:var(--faint)}
+.dd-h b{font-weight:700;color:var(--sc,var(--faint))}
+.dd-h.long{--sc:var(--long)}.dd-h.limited{--sc:var(--lim)}.dd-h.upcoming{--sc:var(--pend)}.dd-h.ended{--sc:var(--end)}
+.dd-i{appearance:none;display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;text-align:left;cursor:pointer;padding:8px 14px;font-size:14px;color:var(--ink);min-height:38px}
+.dd-i:hover,.dd-i.on{background:var(--hover)}
+.dd-i.on{box-shadow:inset 3px 0 0 var(--blue)}
+.dd-n{font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-m{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.dd-e{padding:12px 14px;color:var(--faint);font-size:13px}
+.it.flash>.ib{animation:flash 1.8s ease-out}
+@keyframes flash{0%,35%{background:#fff3c4}100%{background:transparent}}
 .chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .chips>span{font-size:var(--t4);color:var(--faint);margin-right:2px}
 .fchip{appearance:none;cursor:pointer;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:3px 12px;font-size:var(--t4);color:var(--dim)}
@@ -244,6 +259,8 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .tool{margin-top:14px;gap:10px}
   .srch>span,.cnt{display:none}
   .srch input{max-width:none}
+  .sbox{max-width:none}
+  .dd{min-width:0;max-height:60vh}
   .grp{margin-top:44px}
   #dir .grp:first-child{margin-top:20px}
   .dh{padding-left:12px}
@@ -315,7 +332,7 @@ const fmtT = e => e.d + (e.tm ? ' ' + e.tm : '') + MX;
 const LOG = D.log.map((e, i) => ({...e, _i: i})).sort((a, b) => ((b.d + ' ' + (b.tm || '00:00')).localeCompare(a.d + ' ' + (a.tm || '00:00'))) || (a._i - b._i));
 const latest = id => LOG.find(e => (e.acts || []).includes(id));
 const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
-const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all' };
+const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all', la: '' };
 const ST = Object.fromEntries(D.statuses.map(s => [s.id, s]));
 const N = { long: 0, limited: 0, ended: 0, upcoming: 0 }; ACTS.forEach(a => N[a.status]++);
 const PILL = { long: '长期', limited: '限时', ended: '下线', upcoming: '待上线' };
@@ -387,7 +404,7 @@ function renderDoors() {
 function renderTool() {
   const rows = visible();
   document.getElementById('tool').innerHTML =
-    '<label class="srch"><span>搜索</span><input id="q" type="search" placeholder="活动名、关键词或ID" value="' + esc(S.q) + '" autocomplete="off"></label>' +
+    '<div class="srch"><span>搜索</span><div class="sbox"><input id="q" type="search" placeholder="活动名、关键词或ID" value="' + esc(S.q) + '" autocomplete="off" aria-label="搜索活动" role="combobox" aria-controls="qdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="qdd" role="listbox" hidden></div></div></div>' +
     '<div class="chips"><span>类别</span>' + ['all'].concat(D.cats).map(c => '<button class="fchip" data-act="cat" data-v="' + esc(c) + '" aria-pressed="' + (S.cat === c) + '">' + (c === 'all' ? '全部' : esc(c)) + '</button>').join('') + '</div>' +
     '<span class="cnt" id="cnt">' + rows.length + ' / ' + ACTS.length + ' 个</span>' +
     '<button class="btn" id="allbtn" data-act="all"' + (rows.length ? '' : ' disabled') + '>' + (rows.length && rows.every(a => S.open.has(a.id)) ? '全部收起' : '全部展开') + '</button>';
@@ -421,7 +438,7 @@ const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
 const mname = m => parseInt(m.slice(5), 10) + '月';
 function logRows() {
   const q = S.lq.trim().toLowerCase();
-  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
+  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!S.la || (e.acts || []).includes(S.la)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
 }
 function logEntry(e) {
   const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('');
@@ -445,7 +462,7 @@ function renderLog() {
   const types = ['上线', '更新', '下线'];
   document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="mnav"><span>按月跳转</span>' + months.map(m => '<a href="#m-' + m + '" data-act="goto-month" data-v="' + m + '">' + mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b></a>').join('') + '</div>' +
-    '<div class="lgtool"><label class="srch"><span>搜索</span><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.lq) + '" autocomplete="off"></label>' +
+    '<div class="lgtool"><div class="srch"><span>搜索</span><div class="sbox"><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.la && BY[S.la] ? BY[S.la].name : S.lq) + '" autocomplete="off" aria-label="搜索变更记录" role="combobox" aria-controls="lqdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="lqdd" role="listbox" hidden></div></div></div>' +
     '<div class="chips"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div><span class="cnt" id="lcnt"></span></div><div id="logbody"></div>';
   renderLogBody();
 }
@@ -454,7 +471,7 @@ function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betro
 /* ---------- 页面切换 ---------- */
 let VIEW = 'act';
 function setView(v) {
-  VIEW = v; document.body.dataset.view = v;
+  VIEW = v; document.body.dataset.view = v; if (typeof DD !== 'undefined') DD.close();
   document.querySelectorAll('#nav a').forEach(a => { const on = a.dataset.s === v; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
 }
 
@@ -468,12 +485,77 @@ function openAct(id) {
 }
 function toLog(id) {
   setView('log');
-  S.lq = ''; S.lt = 'all'; renderLog();
+  S.lq = ''; S.la = ''; S.lt = 'all'; renderLog();
   const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.style.background = '#fff8dc'; setTimeout(() => el.style.background = '', 1800); }
 }
 document.addEventListener('input', e => {
-  if (e.target.id === 'q') { S.q = e.target.value; refresh(); }
-  if (e.target.id === 'lq') { S.lq = e.target.value; renderLogBody(); }
+  if (e.target.id === 'q') { S.q = e.target.value; refresh(); DD.open('q'); }
+  if (e.target.id === 'lq') { S.la = ''; S.lq = e.target.value; renderLogBody(); DD.open('lq'); }
+});
+
+/* ---------- 搜索下拉 ---------- */
+const PILLC = a => '<span class="pill ' + a.status + '">' + PILL[a.status] + '</span>';
+const actId = a => ((a.cfg || []).find(isActId) || {}).id;
+const DD = {
+  cur: '', items: [], idx: -1,
+  list(k) {
+    if (k === 'q') return visible();
+    const has = new Set(); LOG.filter(e => S.lt === 'all' || e.tag.includes(S.lt)).forEach(e => (e.acts || []).forEach(i => { if (BY[i]) has.add(i); }));
+    const q = (S.la ? '' : S.lq).trim().toLowerCase();
+    return ACTS.filter(a => has.has(a.id) && (!q || (a.name + ' ' + (actId(a) || '') + ' ' + a.cat).toLowerCase().includes(q)));
+  },
+  open(k) {
+    const box = document.getElementById(k + 'dd'), inp = document.getElementById(k); if (!box || !inp) return;
+    if (this.cur && this.cur !== k) this.close();
+    this.cur = k; const rows = this.list(k); this.items = []; this.idx = -1;
+    const cnt = id => LOG.filter(e => (e.acts || []).includes(id) && (S.lt === 'all' || e.tag.includes(S.lt))).length;
+    let h = '';
+    D.statuses.forEach(s => {
+      const rs = rows.filter(a => a.status === s.id); if (!rs.length) return;
+      h += '<div class="dd-h ' + s.id + '"><b>' + esc(s.name) + '</b><span>' + rs.length + '</span></div>';
+      rs.forEach(a => { const n = this.items.length; this.items.push(a.id); const id = actId(a);
+        h += '<button type="button" class="dd-i" role="option" id="' + k + 'dd-' + n + '" data-k="' + k + '" data-pick="' + a.id + '"><span class="dd-n">' + esc(a.name) + '</span>' + PILLC(a) + '<span class="dd-m">' + (k === 'lq' ? cnt(a.id) + ' 条' : (id ? 'ID ' + esc(id) : '')) + '</span></button>'; });
+    });
+    box.innerHTML = h || '<div class="dd-e">' + (k === 'q' ? '没有符合条件的活动' : '没有符合条件的活动记录') + '</div>';
+    box.hidden = false; inp.setAttribute('aria-expanded', 'true');
+  },
+  close() {
+    if (!this.cur) return; const box = document.getElementById(this.cur + 'dd'), inp = document.getElementById(this.cur);
+    if (box) box.hidden = true; if (inp) { inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); }
+    this.cur = ''; this.items = []; this.idx = -1;
+  },
+  move(d) {
+    if (!this.items.length) return; const box = document.getElementById(this.cur + 'dd');
+    this.idx = (this.idx + d + this.items.length) % this.items.length;
+    box.querySelectorAll('.dd-i').forEach((b, i) => b.classList.toggle('on', i === this.idx));
+    const el = document.getElementById(this.cur + 'dd-' + this.idx); if (el) { el.scrollIntoView({ block: 'nearest' }); document.getElementById(this.cur).setAttribute('aria-activedescendant', el.id); }
+  },
+  pick(k, id) {
+    const a = BY[id]; if (!a) return; this.close();
+    if (k === 'q') {
+      S.q = ''; const inp = document.getElementById('q'); inp.value = ''; inp.blur();
+      if (!visible().some(x => x.id === id)) { S.st = 'all'; S.cat = 'all'; }
+      S.open.add(id); refresh();
+      const el = document.getElementById('a-' + id);
+      if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1900); }
+    } else {
+      S.la = id; S.lq = ''; const inp = document.getElementById('lq'); inp.value = a.name; inp.blur(); renderLogBody();
+    }
+  }
+};
+document.addEventListener('focusin', e => { if (e.target.id === 'q' || e.target.id === 'lq') DD.open(e.target.id); });
+document.addEventListener('mousedown', e => { if (DD.cur && !e.target.closest('.sbox')) DD.close(); });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-pick]');
+  if (b) { e.preventDefault(); e.stopPropagation(); DD.pick(b.dataset.k, b.dataset.pick); return; }
+  if ((e.target.id === 'q' || e.target.id === 'lq') && DD.cur !== e.target.id) DD.open(e.target.id);
+}, true);
+document.addEventListener('keydown', e => {
+  if (e.target.id !== 'q' && e.target.id !== 'lq') return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (DD.cur !== e.target.id) DD.open(e.target.id); DD.move(e.key === 'ArrowDown' ? 1 : -1); }
+  else if (e.key === 'Enter') { if (DD.cur && DD.idx >= 0) { e.preventDefault(); DD.pick(DD.cur, DD.items[DD.idx]); } else if (DD.cur) { DD.close(); } }
+  else if (e.key === 'Escape') { if (DD.cur) { e.preventDefault(); e.stopPropagation(); DD.close(); } }
+  else if (e.key === 'Tab') DD.close();
 });
 function copyText(t, btn) {
   const done = ok => { const o = btn.dataset.t || btn.textContent; btn.dataset.t = o; btn.textContent = ok ? '已复制' : '复制失败'; btn.classList.toggle('ok', ok); clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = o; btn.classList.remove('ok'); }, 1400); };

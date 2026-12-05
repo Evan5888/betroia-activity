@@ -21,7 +21,7 @@
 :root{
   --bg:#f3f6fa;--card:#fff;--ink:#12171f;--dim:#4a5465;--faint:#6b7587;--line:#e3e8ef;--line2:#cdd5e0;
   --sunk:#f7f9fc;--hover:#f4f8fd;--blue:#1f6feb;--cyan:#00bcf9;
-  --long:#12805c;--long-bg:#e6f6ef;--lim:#b45309;--lim-bg:#fff3e0;--end:#667085;--end-bg:#eceff3;
+  --all:#12171f;--long:#1d5fd6;--long-bg:#e7f0ff;--lim:#c2410c;--lim-bg:#fff1e6;--end:#667085;--end-bg:#eceff3;--pend:#7c3aed;--pend-bg:#f1eaff;--ok:#12805c;--ok-bg:#e6f6ef;
   --font:"Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
   --gut:32px;--max:1240px;--r1:16px;--r2:12px;--r3:8px;
   --t1:52px;--t2:22px;--t3:15px;--t4:12.5px;
@@ -35,17 +35,18 @@ a{color:inherit}
 button{font:inherit;color:inherit}
 h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.01em}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.bar{position:sticky;top:0;z-index:30;background:rgba(243,246,250,.96);backdrop-filter:blur(6px);border-top:3px solid var(--cyan);border-bottom:1px solid var(--line)}
-.bar-in{max-width:var(--max);margin:0 auto;padding:10px var(--gut);display:flex;align-items:center;gap:24px}
-.bar img{height:24px;display:block;background:#14181f;padding:4px 10px;border-radius:6px;box-sizing:content-box}
-.nav{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
-.nav a{white-space:nowrap;text-decoration:none;color:var(--dim);font-weight:500;padding:6px 14px;border-radius:999px;font-size:14px}
-.nav a:hover{color:var(--ink);background:#e9eef5}
-.nav a.on{background:var(--ink);color:#fff}
-.tag{font-size:var(--t4);color:var(--faint);white-space:nowrap}
+.bar{position:sticky;top:0;z-index:30;background:#0f141b;background-image:linear-gradient(120deg,#0f141b 40%,#12233d);color:#fff}
+.bar-in{max-width:var(--max);margin:0 auto;padding:14px var(--gut);display:flex;align-items:center;gap:20px}
+.bar img{height:30px;display:block}
+.nav{display:inline-flex;gap:2px;padding:3px;border-radius:9px;background:rgba(255,255,255,.12);flex:none}
+.nav a{white-space:nowrap;text-decoration:none;color:#c9d3e0;font-weight:600;padding:7px 22px;border-radius:7px;font-size:14.5px;line-height:1.4}
+.nav a:hover{color:#fff}
+.nav a.on{background:#2563eb;color:#fff}
+.tag{margin-left:auto;font-size:12px;color:#c9d3e0;background:rgba(255,255,255,.09);border-radius:999px;padding:2px 11px;white-space:nowrap}
+body[data-view=log] #top,body[data-view=log] #activities{display:none}
+body[data-view=act] #log{display:none}
 main{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-section[id]{scroll-margin-top:68px}
+section[id]{scroll-margin-top:76px}
 
 /* 舞台 */
 .stage{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px;padding:56px 0 32px}
@@ -61,16 +62,17 @@ section[id]{scroll-margin-top:68px}
 .stat .v{font-weight:900;font-size:var(--t2);line-height:1;font-variant-numeric:tabular-nums}
 
 /* 状态卡 */
-.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:stretch}
+.doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}
 .door{appearance:none;cursor:pointer;text-align:left;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;align-items:start;height:100%;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;min-height:76px;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:border-color .15s,background .15s}
 .door:hover{border-color:var(--line2)}
 .door .dc{grid-row:1/span 2;font-weight:900;font-size:44px;line-height:1;color:var(--faint);font-variant-numeric:tabular-nums;padding-top:1px}
 .door .dn{font-weight:700;font-size:19px;line-height:1.2}
 .door .dl{font-size:var(--t4);color:var(--faint);line-height:1.45;margin-top:2px;white-space:normal;overflow:visible;text-overflow:clip}
-.door[aria-pressed=true]{border-color:var(--blue);background:#fff}
-.door[aria-pressed=true]::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--blue)}
-.door[aria-pressed=true] .dc{color:var(--ink)}
-.door.d-ended .dn{color:var(--end)}
+.door{--sc:var(--all)}
+.door.d-long{--sc:var(--long)}.door.d-limited{--sc:var(--lim)}.door.d-ended{--sc:var(--end)}.door.d-upcoming{--sc:var(--pend)}
+.door .dc,.door .dn{color:var(--sc)}
+.door[aria-pressed=true]{border-color:var(--sc);background:#fff}
+.door[aria-pressed=true]::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--sc)}
 
 /* 工具条 */
 .tool{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;margin:22px 0 0;padding:14px 0;border-bottom:1px solid var(--line2)}
@@ -95,14 +97,16 @@ section[id]{scroll-margin-top:68px}
 .grp.long .dh{border-left-color:var(--long)}
 .grp.limited .dh{border-left-color:var(--lim)}
 .grp.ended .dh{border-left-color:var(--end)}
+.grp.upcoming .dh{border-left-color:var(--pend)}
 .dh h2{font-size:28px;line-height:1.2;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
 .gc{font-size:var(--t4);font-weight:700;font-variant-numeric:tabular-nums;border-radius:999px;padding:2px 9px;line-height:1.5;min-width:1.6em;text-align:center}
 .grp.long .gc{color:var(--long);background:var(--long-bg)}
 .grp.limited .gc{color:var(--lim);background:var(--lim-bg)}
 .grp.ended .gc{color:var(--end);background:var(--end-bg)}
+.grp.upcoming .gc{color:var(--pend);background:var(--pend-bg)}
 .dh p{margin:6px 0 0;color:var(--faint);font-size:13px;font-weight:400;line-height:1.5;max-width:36em}
 .list{list-style:none;margin:0;padding:0}
-.it{border-bottom:1px solid var(--line);scroll-margin-top:68px}
+.it{border-bottom:1px solid var(--line);scroll-margin-top:76px}
 .ib{appearance:none;width:100%;cursor:pointer;background:none;border:0;text-align:left;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.3fr) minmax(0,1.05fr) 40px;gap:8px 28px;align-items:center;padding:18px 0;min-height:44px}
 .ib:hover{background:var(--hover)}
 .in{display:flex;flex-direction:column;gap:3px;min-width:0}
@@ -112,6 +116,7 @@ section[id]{scroll-margin-top:68px}
 .pill.long{color:var(--long);background:var(--long-bg)}
 .pill.limited{color:var(--lim);background:var(--lim-bg)}
 .pill.ended{color:var(--end);background:var(--end-bg)}
+.pill.upcoming{color:var(--pend);background:var(--pend-bg)}
 .cat{font-size:11.5px;color:var(--faint);border:1px solid var(--line2);border-radius:999px;padding:0 8px;line-height:1.6}
 .tgt{font-size:var(--t4);color:var(--faint)}
 .ic{font-weight:700}
@@ -139,7 +144,7 @@ section[id]{scroll-margin-top:68px}
 .ids .none{color:var(--faint);padding-top:3px}
 .cpy{appearance:none;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--dim);background:var(--card);border:1px solid var(--line2);border-radius:6px;padding:0 10px;min-height:28px}
 .cpy:hover{color:var(--ink);border-color:var(--dim)}
-.cpy.ok{color:#fff;background:var(--long);border-color:var(--long)}
+.cpy.ok{color:#fff;background:var(--ok);border-color:var(--ok)}
 @media(max-width:640px){.ids .ir{grid-template-columns:1fr}.ids .ik{padding-top:0}.ids .il{flex-basis:100%}}
 
 /* 明细 */
@@ -193,7 +198,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .mnav a b{font-weight:500;color:var(--faint);font-size:var(--t4)}
 .lgtool{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 6px}
 .lgtool .srch input{height:40px}
-.mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px;padding:8px 0;border-bottom:2px solid var(--ink);scroll-margin-top:68px;position:relative}
+.mh{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px;padding:8px 0;border-bottom:2px solid var(--ink);scroll-margin-top:76px;position:relative}
 .mh h3{font-size:19px}
 .mh span{font-size:var(--t4);color:var(--faint)}
 .mh a{margin-left:auto;font-size:var(--t4);color:var(--faint)}
@@ -213,7 +218,8 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lgt .tw{margin:6px 0 8px;min-width:0}
 .lgt th,.lgt td{white-space:nowrap}
 .tg{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap;line-height:1.6}
-.tg.on{color:var(--long);background:var(--long-bg)}
+.tg.on{color:var(--ok);background:var(--ok-bg)}
+.tg.pend{color:var(--pend);background:var(--pend-bg)}
 .tg.up{color:var(--blue);background:#e7f0ff}
 .tg.off{color:var(--end);background:var(--end-bg)}
 .tg.mix{color:#7a3fd0;background:#f1eaff}
@@ -223,7 +229,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lb img{max-width:100%;max-height:100%;border-radius:10px;background:#fff}
 
 @media (max-width:1100px){
-  .doors{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .doors{grid-template-columns:repeat(3,minmax(0,1fr))}
   .ib{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px}
   .im{grid-column:2;grid-row:2}
   .ia{grid-column:3;grid-row:1/span 2}
@@ -232,7 +238,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 @media (max-width:720px){
   .stage{padding:28px 0 18px;gap:14px}
   .stat{gap:10px 22px}
-  .doors{gap:8px}
+  .doors{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .door{padding:12px 14px;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;min-height:0}
   .door .dc{font-size:32px}.door .dn{font-size:16px}.door .dl{font-size:12px;line-height:1.45}
   .tool{margin-top:14px;gap:10px}
@@ -257,7 +263,9 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .lgd small{display:inline;margin-left:6px}
   .rel li{grid-template-columns:1fr auto}.rel .rt{grid-column:1/-1}
   .tag{display:none}
-  .bar-in{gap:10px}
+  .bar-in{gap:12px;padding:12px var(--gut)}
+  .bar img{height:26px}
+  .nav a{padding:7px 16px;font-size:14px}
 }
 
 /* 回到顶部 */
@@ -270,11 +278,11 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.topbtn{transition:none;transform:none}}
 </style>
 </head>
-<body>
+<body data-view="act">
 <header class="bar"><div class="bar-in">
   <img src="assets/logo.png" alt="Betroia">
-  <nav class="nav" id="nav" aria-label="页面导航">
-    <a href="#activities" data-s="activities">活动</a>
+  <nav class="nav" id="nav" aria-label="页面切换">
+    <a href="#activities" data-s="act">活动</a>
     <a href="#log" data-s="log">修改记录</a>
   </nav>
   <span class="tag" id="bartag"></span>
@@ -309,7 +317,8 @@ const latest = id => LOG.find(e => (e.acts || []).includes(id));
 const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
 const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all' };
 const ST = Object.fromEntries(D.statuses.map(s => [s.id, s]));
-const N = { long: 0, limited: 0, ended: 0 }; ACTS.forEach(a => N[a.status]++);
+const N = { long: 0, limited: 0, ended: 0, upcoming: 0 }; ACTS.forEach(a => N[a.status]++);
+const PILL = { long: '长期', limited: '限时', ended: '下线', upcoming: '待上线' };
 const NLIVE = N.long + N.limited;
 
 /* ---------- 明细块 ---------- */
@@ -347,12 +356,13 @@ function detail(a) {
   const rel = relOf(a.id);
   let h = '';
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
+  if (a.status === 'upcoming') h += '<p class="lead">待上线 · 计划活动时间：' + esc(a.period) + '</p>';
   h += idBlock(a) + facts(a.facts, a) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
   if (rel.length) h += '<div class="rel"><h3>相关修改 <span class="gc">' + rel.length + '</span></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
 }
-function tgc(t) { return t.includes('+') ? 'mix' : /上线|开启/.test(t) ? 'on' : t === '关闭' ? 'off' : 'up'; }
+function tgc(t) { return t === '待上线' ? 'pend' : t.includes('+') ? 'mix' : /上线|开启/.test(t) ? 'on' : t === '关闭' ? 'off' : 'up'; }
 
 /* ---------- 头部 / 状态卡 / 工具条 ---------- */
 function renderStage() {
@@ -360,14 +370,15 @@ function renderStage() {
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
     '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">修改记录</a></span></p></div>' +
-    '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
+    '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
 }
 const DOOR_SUB = {
-  all: '长期、限时和已下线的全部活动',
+  all: '长期、限时、已下线和待上线的全部活动',
   long: '常驻上线，无固定结束日期',
   limited: '有明确的开始和结束日期',
-  ended: '已关闭或下架，保留配置和修改记录'
+  ended: '已关闭或下架，保留配置和修改记录',
+  upcoming: '已确定方案，尚未上线'
 };
 function renderDoors() {
   const ds = [{ id: 'all', name: '全部', n: ACTS.length }].concat(D.statuses.map(s => ({ id: s.id, name: s.name, n: N[s.id] })));
@@ -391,7 +402,7 @@ function row(a) {
     ? '<span><i>关闭时间</i>' + esc(a.closed) + MX + '</span>' + wager
     : wager + '<span><i>活动时间</i>' + esc(a.period) + '</span><span><i>最近更新</i>' + (lu ? esc(lu.d + (lu.tm ? ' ' + lu.tm : '') + MX) : '—') + '</span>';
   return '<li class="it ' + a.status + (op ? ' on' : '') + '" id="a-' + a.id + '"><button class="ib" data-act="open" data-v="' + a.id + '" aria-expanded="' + op + '" aria-controls="d-' + a.id + '">' +
-    '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + (a.status === 'ended' ? '下线' : a.status === 'long' ? '长期' : '限时') + '</span><span class="cat">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
+    '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + PILL[a.status] + '</span><span class="cat">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
     '<span class="ic">' + esc(a.summary) + '</span><span class="im">' + meta + '</span><span class="ia" aria-hidden="true">' + (op ? '−' : '+') + '</span></button>' +
     (op ? '<div class="idet" id="d-' + a.id + '">' + detail(a) + '</div>' : '') + '</li>';
 }
@@ -429,7 +440,7 @@ function renderLogBody() {
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
 function renderLog() {
-  const types = ['上线', '开启', '更新', '关闭', '调整'];
+  const types = ['上线', '开启', '更新', '关闭', '调整', '待上线'];
   document.getElementById('log').innerHTML = '<div class="ch"><h2>修改记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="mnav"><span>按月跳转</span>' + months.map(m => '<a href="#m-' + m + '" data-act="goto-month" data-v="' + m + '">' + mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b></a>').join('') + '</div>' +
     '<div class="lgtool"><label class="srch"><span>搜索</span><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.lq) + '" autocomplete="off"></label>' +
@@ -438,14 +449,23 @@ function renderLog() {
 }
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
 
+/* ---------- 页面切换 ---------- */
+let VIEW = 'act';
+function setView(v) {
+  VIEW = v; document.body.dataset.view = v;
+  document.querySelectorAll('#nav a').forEach(a => { const on = a.dataset.s === v; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+}
+
 /* ---------- 交互 ---------- */
 function openAct(id) {
   const a = BY[id]; if (!a) return;
+  setView('act');
   S.q = ''; S.cat = 'all'; if (S.st !== 'all' && S.st !== a.status) S.st = a.status; S.open.add(id);
   renderTool(); refresh();
   const el = document.getElementById('a-' + id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function toLog(id) {
+  setView('log');
   S.lq = ''; S.lt = 'all'; renderLog();
   const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.style.background = '#fff8dc'; setTimeout(() => el.style.background = '', 1800); }
 }
@@ -473,7 +493,7 @@ document.addEventListener('click', e => {
   if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
   if (a === 'goto') { e.preventDefault(); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
-  if (a === 'goto-month') { e.preventDefault(); history.replaceState(null, '', '#m-' + v); const t = document.getElementById('m-' + v); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+  if (a === 'goto-month') { e.preventDefault(); setView('log'); history.replaceState(null, '', '#m-' + v); const t = document.getElementById('m-' + v); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
   if (a === 'goto-log') { return; }
   const y = window.scrollY;
   if (a === 'st') { if (S.st !== v) S.open.clear(); S.st = v; }
@@ -487,14 +507,6 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lb').classList.remove('on'); });
 
-/* 导航高亮 */
-function spy() {
-  const y = window.scrollY + 120; let cur = 'activities';
-  const order = ['activities', 'log'];
-  order.forEach(id => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top + window.scrollY <= y) cur = id; });
-  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'log';
-  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.s === cur));
-}
 function syncTopBtn() {
   const btn = document.getElementById('topbtn');
   if (!btn) return;
@@ -502,7 +514,7 @@ function syncTopBtn() {
   btn.classList.toggle('on', show);
   btn.setAttribute('aria-hidden', show ? 'false' : 'true');
 }
-function onScroll() { spy(); syncTopBtn(); }
+function onScroll() { syncTopBtn(); }
 window.addEventListener('scroll', onScroll, { passive: true });
 window.addEventListener('resize', syncTopBtn, { passive: true });
 
@@ -511,10 +523,10 @@ function route() {
   let m;
   if ((m = h.match(/^#a-(.+)$/)) && BY[m[1]]) openAct(m[1]);
   else if ((m = h.match(/^#e-(.+)$/)) && LOG.some(e => e.id === m[1])) toLog(m[1]);
-  else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { const t = document.getElementById('m-' + m[1]); if (t) t.scrollIntoView(); }
-  else if (['#log', '#activities'].includes(h)) document.getElementById(h.slice(1)).scrollIntoView();
-  else if (h === '#ended') { S.st = 'ended'; refresh(); document.getElementById('activities').scrollIntoView(); }
-  spy();
+  else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { setView('log'); const t = document.getElementById('m-' + m[1]); if (t) t.scrollIntoView(); }
+  else if (h === '#log') { setView('log'); window.scrollTo(0, 0); }
+  else if (h === '#ended' || h === '#upcoming') { setView('act'); S.open.clear(); S.st = h.slice(1); refresh(); document.getElementById('activities').scrollIntoView(); }
+  else { const was = VIEW; setView('act'); if (h === '#activities' && was !== 'act') window.scrollTo(0, 0); else if (h === '#activities') document.getElementById('activities').scrollIntoView(); }
 }
 window.addEventListener('hashchange', () => { route(); requestAnimationFrame(syncTopBtn); });
 renderStage(); renderDoors(); renderTool(); renderDir(); renderLog(); renderFoot();

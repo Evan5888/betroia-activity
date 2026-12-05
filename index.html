@@ -214,6 +214,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lgt li{position:relative;padding:1px 0 1px 16px}
 .lgt li::before{content:"";position:absolute;left:3px;top:.85em;width:6px;height:1px;background:var(--faint)}
 .lgt .nt{margin:6px 0 0;color:var(--dim);font-size:14px}
+.lgt ul.aft{margin-top:10px}
 .lgt .label{margin:12px 0 4px;font-size:13px}
 .lgt .tw{margin:6px 0 8px;min-width:0}
 .lgt th,.lgt td{white-space:nowrap}
@@ -358,7 +359,7 @@ function detail(a) {
   if (a.status === 'upcoming') h += '<p class="lead">待上线 · 计划活动时间：' + esc(a.period) + '</p>';
   h += idBlock(a) + facts(a.facts, a) + props(a.props) + a.blocks.map((b, i) => block(a, b, i)).join('');
   if (rel.length) h += '<div class="rel"><h3>相关变更 <span class="gc">' + rel.length + '</span></h3><ul>' +
-    rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
+    rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 || (e.after || []).length ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
 }
 function tgc(t) { return t.includes('+') ? 'mix' : /上线/.test(t) ? 'on' : t === '下线' ? 'off' : 'up'; }
@@ -420,7 +421,7 @@ const months = [...new Set(LOG.map(e => e.d.slice(0, 7)))];
 const mname = m => parseInt(m.slice(5), 10) + '月';
 function logRows() {
   const q = S.lq.trim().toLowerCase();
-  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
+  return LOG.filter(e => (S.lt === 'all' || e.tag.includes(S.lt)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
 }
 function logEntry(e) {
   const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('');
@@ -428,6 +429,8 @@ function logEntry(e) {
   return '<div class="lg" id="e-' + e.id + '"><div class="lgd">' + esc(d) + '<small>' + (tm ? esc(tm) + MX : MX) + '</small></div><div class="lga">' + names + '</div><div class="lgt"><ul>' + e.lines.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul>' +
     (e.note ? '<p class="nt">' + esc(e.note) + '</p>' : '') +
     ((e.tables || []).map((t, i) => (t.caption ? '<div class="label">' + esc(t.caption) + '</div>' : '') + table(t)).join('')) +
+    ((e.after || []).length ? '<ul class="aft">' + e.after.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul>' : '') +
+    (e.afterNote ? '<p class="nt">' + esc(e.afterNote) + '</p>' : '') +
     '</div><span class="tg ' + tgc(e.tag) + '">' + esc(e.tag) + '</span></div>';
 }
 function renderLogBody() {

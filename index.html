@@ -370,11 +370,11 @@ function renderStage() {
   document.getElementById('bartag').textContent = '数据截至 ' + D.site.updated + MX;
   document.getElementById('top').innerHTML =
     '<div><h1>Betroia<em>活动汇总</em></h1><p class="meta">' + esc(D.site.subtitle) + ' 金额单位 MXN<span class="meta-links"><a href="#log">修改记录</a></span></p></div>' +
-    '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div>' +
+    '<div class="stat"><div><span class="k">进行中活动</span><span class="v">' + NLIVE + '</span></div><div><span class="k">长期</span><span class="v">' + N.long + '</span></div><div><span class="k">限时</span><span class="v">' + N.limited + '</span></div><div><span class="k">待上线</span><span class="v">' + N.upcoming + '</span></div><div><span class="k">已下线</span><span class="v">' + N.ended + '</span></div>' +
     '<a href="#log" data-act="goto-log"><span class="k">' + esc(last.d.slice(5)) + ' 修改项</span><span class="v">' + nLast + '</span></a></div>';
 }
 const DOOR_SUB = {
-  all: '长期、限时、已下线和待上线的全部活动',
+  all: '长期、限时、待上线和已下线的全部活动',
   long: '常驻上线，无固定结束日期',
   limited: '有明确的开始和结束日期',
   ended: '已关闭或下架，保留配置和修改记录',

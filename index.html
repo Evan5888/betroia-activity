@@ -312,6 +312,62 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .foot{padding-bottom:80px}
 @media(max-width:720px){.topbtn{right:max(12px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));padding:9px 12px 9px 10px;font-size:12.5px}.foot{padding-bottom:88px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.topbtn{transition:none;transform:none}}
+
+/* ---------- 活动卡片（v11：边界与层级） ---------- */
+.list{display:flex;flex-direction:column;gap:14px;margin:18px 0 0}
+.dh{margin-bottom:0}
+.it{position:relative;background:#fff;border:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.05);overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.it::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:transparent}
+.it:hover{border-color:#cbd5e1;box-shadow:0 4px 14px rgba(15,23,42,.08)}
+.it .ib{padding:18px 22px 18px 24px;border-radius:14px 14px 0 0}
+.it .ib:hover{background:transparent}
+.it.on{border-color:#94a3b8;box-shadow:0 10px 28px rgba(15,23,42,.12)}
+.it.on::before{background:var(--sc,var(--ink))}
+.it.long{--sc:var(--long)}.it.limited{--sc:var(--lim)}.it.upcoming{--sc:var(--pend)}.it.ended{--sc:var(--end)}
+.it.on>.ib{background:#fff;border-bottom:1px solid #e2e8f0}
+.nmA{color:#0f172a;font-size:20px;font-weight:900;letter-spacing:-.01em}
+.tgt{color:#64748b}
+.ic{font-weight:700;font-size:15px;color:#1d4ed8;line-height:1.5}
+.it.ended .ic{color:#475569}
+.im{gap:4px}
+.im span{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;color:#1e293b;font-weight:500;font-size:13.5px}
+.im i{color:#64748b;font-weight:400;margin:0}
+.idet{max-width:none;background:#f8fafc;padding:22px 24px 26px}
+.idet>*:last-child{margin-bottom:0}
+.idet .lead{margin:0 0 14px;color:#475569;font-weight:500}
+.ids{background:#fff;border-color:#e2e8f0;border-radius:10px}
+.ids .ik,.ids .il{color:#64748b}
+.ids code{background:#eef2f7;color:#0f172a}
+.facts{gap:10px;margin:0 0 18px}
+.fact{border-color:#e2e8f0;border-radius:10px;padding:14px 16px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.fact .v{font-size:24px;color:#0f172a}
+.fact .l{color:#64748b;font-size:12.5px;margin-top:4px}
+.fact .d{color:#94a3b8}
+dl.props{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:0 16px;margin:0 0 18px}
+dl.props dt,dl.props dd{border-top:1px solid #edf1f6;padding:11px 0}
+dl.props dt:first-of-type,dl.props dd:first-of-type{border-top:0}
+dl.props dt{color:#64748b;font-size:13px}
+dl.props dd{color:#1e293b;font-weight:500}
+.idet .label{color:#0f172a;font-size:15px}
+.idet .tw{border-color:#e2e8f0}
+.rel{margin:18px 0 0;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden}
+.rel h3{font-size:14px;color:#334155;padding:11px 16px;background:#f1f5f9;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;gap:8px}
+.rel h3 .gc{background:#e2e8f0;color:#334155}
+.rel ul{margin:0}
+.rel li{padding:10px 16px;border-top:1px solid #edf1f6}
+.rel li:first-child{border-top:0}
+.rel .rd{color:#0f172a}
+.rel .rt{color:#475569}
+@media (max-width:720px){
+  .list{gap:10px;margin-top:12px}
+  .it,.it .ib{border-radius:12px}
+  .it .ib{padding:14px 14px 14px 16px}
+  .nmA{font-size:18px}
+  .idet{padding:16px 14px 20px}
+  dl.props{padding:0 12px;grid-template-columns:118px 1fr}
+  dl.props dt{padding-right:10px}
+  .rel h3,.rel li{padding-left:12px;padding-right:12px}
+}
 </style>
 </head>
 <body data-view="act">

@@ -56,9 +56,10 @@ h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.01em}
 .nav a{white-space:nowrap;text-decoration:none;color:#475467;font-weight:700;padding:9px 34px;border-radius:999px;font-size:16px;line-height:1.4;min-width:120px;text-align:center}
 .nav a:hover{color:var(--ink)}
 .nav a.on{background:#0f141b;color:#fff;box-shadow:0 2px 6px rgba(16,24,40,.2)}
-#activities{padding-top:28px}
+#activities,#overview{padding-top:28px}
 body[data-view=log] #activities{display:none}
 body[data-view=act] #log{display:none}
+body[data-view=sum] #activities,body[data-view=sum] #log,body[data-view=act] #overview,body[data-view=log] #overview{display:none}
 main{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
 section[id]{scroll-margin-top:80px}
 
@@ -270,7 +271,7 @@ tr.sum td{font-weight:700;background:var(--sunk)}
   .hr{align-items:flex-start;gap:10px}
   .hero .stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;width:100%}
   .hr{width:100%}
-  #activities{padding-top:18px}
+  #activities,#overview{padding-top:18px}
   .stat{gap:10px 22px}
   .doors{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .door{padding:12px 14px;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;min-height:0}
@@ -457,18 +458,57 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
   .idet th,.idet td{padding:8px 8px}
   .wt{min-width:0;gap:6px}.wb{flex-basis:40px}
 }
+/* 进行中活动汇总 */
+.ov{background:var(--card);border:1px solid var(--line);border-radius:var(--r1);box-shadow:0 1px 2px rgba(16,24,40,.05);margin:0;overflow:hidden}
+.ov-h{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.ov-h h2{font-size:18px;line-height:1.3;margin:0;display:flex;align-items:center;gap:8px}
+.ov-h .gc{font-size:13px;font-weight:800;color:var(--ok);background:var(--ok-bg);border-radius:999px;padding:1px 10px;font-variant-numeric:tabular-nums}
+.ovt{width:100%;border-collapse:collapse;font-size:13.5px}
+.ovt th{font-size:12px;font-weight:700;color:var(--faint);text-align:left;padding:8px 12px;background:var(--sunk);border-bottom:1px solid var(--line);white-space:nowrap}
+.ovt td{padding:7px 12px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle;color:var(--dim)}
+.ovt tr:last-child td{border-bottom:0}
+.ovt th:first-child,.ovt td:first-child{padding-left:20px}.ovt th:last-child,.ovt td:last-child{padding-right:20px}
+.ovt tbody tr{cursor:pointer;transition:background .12s}
+.ovt tbody tr:hover{background:var(--hover)}
+.ovt tbody tr:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.ovt .on{font-weight:700;color:var(--ink)}
+.ovt .ty{display:inline-flex;align-items:center;gap:6px}
+.ovt .ty small{font-size:12px;color:var(--lim);font-variant-numeric:tabular-nums}
+.ovt .ou{font-variant-numeric:tabular-nums;color:var(--faint)}
+.ovt .ox{color:var(--dim)}
+.ovt .oe{display:none}
+@media (max-width:900px){
+  .ov-h{padding:12px 14px}
+  .ovt thead{display:none}
+  .ovt,.ovt tbody{display:block}
+  .ovt tbody tr{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:3px 6px;padding:9px 14px;border-bottom:1px solid var(--line)}
+  .ovt tbody tr:last-child{border-bottom:0}
+  .ovt td{display:block;padding:0!important;border:0;white-space:normal}
+  .ovt td.c-n{grid-column:1;grid-row:1;font-size:14px;white-space:nowrap}
+  .ovt .ty small{display:none}
+  .ovt .oe{display:inline;color:var(--lim);margin-left:10px}
+  .ovt td.c-t{grid-column:2;grid-row:1}
+  .ovt td.c-c{grid-column:4;grid-row:1;justify-self:end}
+  .ovt td.c-s{grid-column:1/-1;grid-row:2;font-size:13px;line-height:1.5}
+  .ovt td.c-u{grid-column:1/-1;grid-row:3;font-size:12px}
+  .ovt td.c-u::before{content:"最近更新 "}
+}
 </style>
 </head>
-<body data-view="act">
+<body data-view="sum">
 <header class="hero" id="top"></header>
 <div class="tabbar"><div class="tabbar-in">
   <nav class="nav" id="nav" aria-label="页面切换">
-    <a href="#activities" data-s="act">活动</a>
+    <a href="#overview" data-s="sum">活动汇总</a>
+    <a href="#activities" data-s="act">活动明细</a>
     <a href="#log" data-s="log">变更记录</a>
   </nav>
 </div></div>
 <main>
-  <section id="activities" aria-label="活动列表">
+  <section id="overview" aria-label="活动汇总">
+    <section class="ov" id="ov" aria-label="进行中活动"></section>
+  </section>
+  <section id="activities" aria-label="活动明细">
     <nav class="doors" id="doors" aria-label="按状态浏览"></nav>
     <div class="tool" id="tool"></div>
     <div id="dir"></div>
@@ -593,6 +633,20 @@ const DOOR_SUB = {
   ended: '已关闭或下架，保留配置和变更记录',
   upcoming: '已确定方案，尚未上线'
 };
+function renderOverview() {
+  const live = D.statuses.filter(s => s.id === 'long' || s.id === 'limited').flatMap(s => ACTS.filter(a => a.status === s.id));
+  const endOf = a => { const m = String(a.period || '').match(/[–-]\s*\d{4}-(\d{2}-\d{2}(?: \d{2}:\d{2})?)/); return m ? '至 ' + m[1] : ''; };
+  document.getElementById('ov').innerHTML = '<div class="ov-h"><h2>进行中活动<span class="gc">' + live.length + '</span></h2></div>' +
+    '<table class="ovt"><thead><tr><th>活动</th><th>类别</th><th>类型</th><th>核心内容</th><th>最近更新（墨西哥时间）</th></tr></thead><tbody>' +
+    live.map(a => { const lu = latest(a.id), e = a.status === 'limited' ? endOf(a) : '';
+      return '<tr data-act="goto" data-v="' + a.id + '" tabindex="0" title="查看' + esc(a.name) + '">' +
+        '<td class="c-n on">' + esc(a.name) + '</td>' +
+        '<td class="c-c"><span class="cat" data-c="' + esc(a.cat) + '">' + esc(a.cat) + '</span></td>' +
+        '<td class="c-t"><span class="ty"><span class="pill ' + a.status + '">' + PILL[a.status] + '</span>' + (e ? '<small>' + esc(e) + '</small>' : '') + '</span></td>' +
+        '<td class="c-s ox">' + esc(a.summary) + '</td>' +
+        '<td class="c-u ou">' + (lu ? esc(lu.d.slice(5) + (lu.tm ? ' ' + lu.tm : '')) : '—') + (e ? '<span class="oe">' + esc(e) + '</span>' : '') + '</td></tr>'; }).join('') +
+    '</tbody></table>';
+}
 function renderDoors() {
   const ds = [{ id: 'all', name: '全部', n: ACTS.length }].concat(D.statuses.map(s => ({ id: s.id, name: s.name, n: N[s.id] })));
   document.getElementById('doors').innerHTML = ds.map(x => '<button class="door d-' + x.id + '" data-act="st" data-v="' + x.id + '" aria-pressed="' + (x.id === S.st) + '"><span class="dc">' + x.n + '</span><span class="dn">' + esc(x.name) + '</span><span class="dl">' + esc(DOOR_SUB[x.id] || '') + '</span></button>').join('');
@@ -665,7 +719,7 @@ function renderLog() {
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
 
 /* ---------- 页面切换 ---------- */
-let VIEW = 'act';
+let VIEW = 'sum';
 function setView(v) {
   VIEW = v; document.body.dataset.view = v; if (typeof DD !== 'undefined') DD.close();
   document.querySelectorAll('#nav a').forEach(a => { const on = a.dataset.s === v; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -785,6 +839,7 @@ document.addEventListener('click', e => {
   else return;
   refresh(); window.scrollTo(0, y);
 });
+document.addEventListener('keydown', e => { const r = e.target.closest && e.target.closest('#ov tr[data-act]'); if (r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); r.click(); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lb').classList.remove('on'); });
 
 function syncTopBtn() {
@@ -806,10 +861,11 @@ function route() {
   else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { setView('log'); if (months.includes(m[1])) { S.lm = m[1]; renderLog(); } window.scrollTo(0, 0); }
   else if (h === '#log') { setView('log'); window.scrollTo(0, 0); }
   else if (h === '#ended' || h === '#upcoming') { setView('act'); S.open.clear(); S.st = h.slice(1); refresh(); document.getElementById('activities').scrollIntoView(); }
+  else if (h === '' || h === '#' || h === '#overview') { setView('sum'); window.scrollTo(0, 0); }
   else { const was = VIEW; setView('act'); if (h === '#activities' && was !== 'act') window.scrollTo(0, 0); else if (h === '#activities') document.getElementById('activities').scrollIntoView(); }
 }
 window.addEventListener('hashchange', () => { route(); requestAnimationFrame(syncTopBtn); });
-renderStage(); renderDoors(); renderTool(); renderDir(); renderLog(); renderFoot();
+renderStage(); renderOverview(); renderDoors(); renderTool(); renderDir(); renderLog(); renderFoot();
 route();
 syncTopBtn();
 })();

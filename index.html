@@ -146,6 +146,10 @@ section[id]{scroll-margin-top:80px}
 .ic{font-weight:700}
 .im{display:flex;flex-direction:column;gap:3px;font-variant-numeric:tabular-nums;font-size:14px}
 .im i{font-style:normal;font-size:var(--t4);color:var(--faint);margin-right:6px}
+.ib{-webkit-user-select:text;user-select:text}
+.ib .ia{appearance:none;cursor:pointer;font:inherit;color:inherit;padding:0;-webkit-user-select:none;user-select:none}
+.ib:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.ovt tbody tr{-webkit-user-select:text;user-select:text}
 .ia{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--line2);border-radius:50%;font-weight:700;justify-self:end;background:var(--card)}
 .it.on .ia{background:var(--ink);color:#fff;border-color:var(--ink)}
 .it.on>.ib{background:#fafcff}
@@ -639,7 +643,7 @@ function renderOverview() {
   document.getElementById('ov').innerHTML = '<div class="ov-h"><h2>进行中活动<span class="gc">' + live.length + '</span></h2></div>' +
     '<table class="ovt"><thead><tr><th>活动</th><th>类别</th><th>类型</th><th>核心内容</th><th>最近更新（墨西哥时间）</th></tr></thead><tbody>' +
     live.map(a => { const lu = latest(a.id), e = a.status === 'limited' ? endOf(a) : '';
-      return '<tr data-act="goto" data-v="' + a.id + '" tabindex="0" title="查看' + esc(a.name) + '">' +
+      return '<tr data-act="goto" data-sel="1" data-v="' + a.id + '" tabindex="0" title="查看' + esc(a.name) + '">' +
         '<td class="c-n on">' + esc(a.name) + '</td>' +
         '<td class="c-c"><span class="cat" data-c="' + esc(a.cat) + '">' + esc(a.cat) + '</span></td>' +
         '<td class="c-t"><span class="ty"><span class="pill ' + a.status + '">' + PILL[a.status] + '</span>' + (e ? '<small>' + esc(e) + '</small>' : '') + '</span></td>' +
@@ -668,9 +672,9 @@ function row(a) {
   const meta = a.status === 'ended'
     ? '<span><i>关闭时间</i>' + esc(a.closed) + MX + '</span>' + wager
     : wager + '<span><i>活动时间</i>' + esc(a.period) + '</span><span><i>最近更新</i>' + (lu ? esc(lu.d + (lu.tm ? ' ' + lu.tm : '') + MX) : '—') + '</span>';
-  return '<li class="it ' + a.status + (op ? ' on' : '') + '" id="a-' + a.id + '"><button class="ib" data-act="open" data-v="' + a.id + '" aria-expanded="' + op + '" aria-controls="d-' + a.id + '">' +
+  return '<li class="it ' + a.status + (op ? ' on' : '') + '" id="a-' + a.id + '"><div class="ib" role="button" tabindex="0" data-act="open" data-sel="1" data-v="' + a.id + '" aria-expanded="' + op + '" aria-controls="d-' + a.id + '">' +
     '<span class="in"><span class="nh"><span class="nmA">' + esc(a.name) + '</span><span class="pill ' + a.status + '">' + PILL[a.status] + '</span><span class="cat" data-c="' + esc(a.cat) + '">' + esc(a.cat) + '</span></span>' + (a.sub ? '<span class="tgt">' + esc(a.sub) + '</span>' : '') + '</span>' +
-    '<span class="ic">' + esc(a.summary) + '</span><span class="im">' + meta + '</span><span class="ia" aria-hidden="true">' + (op ? '−' : '+') + '</span></button>' +
+    '<span class="ic">' + esc(a.summary) + '</span><span class="im">' + meta + '</span><button type="button" class="ia" data-act="open" data-v="' + a.id + '" aria-label="' + (op ? '收起' : '展开') + '" tabindex="-1">' + (op ? '−' : '+') + '</button></div>' +
     (op ? '<div class="idet" id="d-' + a.id + '">' + detail(a) + '</div>' : '') + '</li>';
 }
 function renderDir() {
@@ -812,10 +816,29 @@ function copyText(t, btn) {
   const fb = () => { const ta = document.createElement('textarea'); ta.value = t; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) { } ta.remove(); done(ok); };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(() => done(true), fb); else fb();
 }
+/* 拖选/双击选字时不触发展开或跳转 */
+let DN = null, KB = false, PT = 0;
+document.addEventListener('dblclick', () => clearTimeout(PT), true);
+document.addEventListener('mousedown', e => { DN = { x: e.clientX, y: e.clientY }; }, true);
+function selGuard(e, el) {
+  if (e.detail > 1) return true;
+  if (DN && e.clientX != null && (Math.abs(e.clientX - DN.x) > 5 || Math.abs(e.clientY - DN.y) > 5)) return true;
+  const sel = window.getSelection && window.getSelection();
+  if (sel && !sel.isCollapsed && sel.toString().trim()) {
+    for (let i = 0; i < sel.rangeCount; i++) { if (sel.getRangeAt(i).intersectsNode(el)) return true; }
+  }
+  return false;
+}
 document.addEventListener('click', e => {
   const lb = document.getElementById('lb');
   if (lb.classList.contains('on')) { lb.classList.remove('on'); return; }
   const el = e.target.closest('[data-act]'); if (!el) return;
+  if (el.dataset.sel && !KB) {
+    if (selGuard(e, el)) return;
+    // 单击稍后执行：若成为双击选字则取消
+    clearTimeout(PT); PT = setTimeout(() => { const s = window.getSelection(); if (s && !s.isCollapsed && s.toString().trim()) return; KB = true; el.click(); KB = false; }, 230);
+    return;
+  }
   const a = el.dataset.act, v = el.dataset.v;
   if (a === 'top') {
     e.preventDefault();
@@ -839,7 +862,7 @@ document.addEventListener('click', e => {
   else return;
   refresh(); window.scrollTo(0, y);
 });
-document.addEventListener('keydown', e => { const r = e.target.closest && e.target.closest('#ov tr[data-act]'); if (r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); r.click(); } });
+document.addEventListener('keydown', e => { const r = e.target.closest && e.target.closest('#ov tr[data-act], .ib[role=button][data-act]'); if (r && r !== e.target) return; if (r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); KB = true; r.click(); KB = false; } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lb').classList.remove('on'); });
 
 function syncTopBtn() {

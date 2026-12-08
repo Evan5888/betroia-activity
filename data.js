@@ -3562,7 +3562,7 @@ window.BETROIA_DATA = {
   },
   {
    "id": "ppxmas",
-   "name": "圣诞嘉年华竞标赛",
+   "name": "PP圣诞嘉年华竞标赛",
    "status": "upcoming",
    "cfg": [],
    "ledger": [],

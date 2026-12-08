@@ -816,9 +816,19 @@ function copyText(t, btn) {
   const fb = () => { const ta = document.createElement('textarea'); ta.value = t; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) { } ta.remove(); done(ok); };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(() => done(true), fb); else fb();
 }
+/* 只重绘被点的那张卡片，避免整页重排 */
+function toggleCard(id, refocus) {
+  S.open.has(id) ? S.open.delete(id) : S.open.add(id);
+  const li = document.getElementById('a-' + id), a = BY[id];
+  if (!li || !a) { refresh(); return; }
+  const t = document.createElement('ul'); t.innerHTML = row(a); const nl = t.firstChild;
+  li.replaceWith(nl);
+  if (refocus) { const h = nl.querySelector('.ib'); if (h) h.focus({ preventScroll: true }); }
+  const rows = visible(), b = document.getElementById('allbtn');
+  if (b) b.textContent = rows.length && rows.every(x => S.open.has(x.id)) ? '全部收起' : '全部展开';
+}
 /* 拖选/双击选字时不触发展开或跳转 */
-let DN = null, KB = false, PT = 0;
-document.addEventListener('dblclick', () => clearTimeout(PT), true);
+let DN = null, KB = false;
 document.addEventListener('mousedown', e => { DN = { x: e.clientX, y: e.clientY }; }, true);
 function selGuard(e, el) {
   if (e.detail > 1) return true;
@@ -834,10 +844,7 @@ document.addEventListener('click', e => {
   if (lb.classList.contains('on')) { lb.classList.remove('on'); return; }
   const el = e.target.closest('[data-act]'); if (!el) return;
   if (el.dataset.sel && !KB) {
-    if (selGuard(e, el)) return;
-    // 单击稍后执行：若成为双击选字则取消
-    clearTimeout(PT); PT = setTimeout(() => { const s = window.getSelection(); if (s && !s.isCollapsed && s.toString().trim()) return; KB = true; el.click(); KB = false; }, 230);
-    return;
+    if (selGuard(e, el)) return; // 拖选、已选中文字或双击的第二下：不展开/不跳转
   }
   const a = el.dataset.act, v = el.dataset.v;
   if (a === 'top') {
@@ -852,6 +859,7 @@ document.addEventListener('click', e => {
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
   if (a === 'lm') { S.lm = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lm)); return; }
   if (a === 'goto-log') { return; }
+  if (a === 'open') { toggleCard(v, KB || !el.classList.contains('ia') && document.activeElement === el); return; }
   const y = window.scrollY;
   if (a === 'st') { if (S.st !== v) S.open.clear(); S.st = v; }
   else if (a === 'cat') { if (S.cat !== v) S.open.clear(); S.cat = v; }

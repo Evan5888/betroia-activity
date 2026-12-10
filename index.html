@@ -573,6 +573,13 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 .nav a:hover{color:#1d4ed8}
 .nav a.on{background:none;box-shadow:none;color:#1d4ed8;font-weight:600;border-bottom-color:#3370ff}
 @media (max-width:720px){.nav a{flex:1;padding:10px 6px 9px;font-size:15px}}
+/* 类型筛选按钮：颜色与卡片标签一致 */
+#log .fchip.ty-up{color:#1d4ed8;border-color:#bfdbfe;background:#fff}
+#log .fchip.ty-new{color:#15803d;border-color:#bbf7d0;background:#fff}
+#log .fchip.ty-off{color:#6b7280;border-color:#e5e7eb;background:#fff}
+#log .fchip.ty-up[aria-pressed=true]{background:#dbeafe;border-color:#93c5fd;color:#1d4ed8;box-shadow:none}
+#log .fchip.ty-new[aria-pressed=true]{background:#dcfce7;border-color:#86efac;color:#15803d;box-shadow:none}
+#log .fchip.ty-off[aria-pressed=true]{background:#f2f3f5;border-color:#d1d5db;color:#4b5563;box-shadow:none}
 </style>
 </head>
 <body data-view="sum">
@@ -886,11 +893,10 @@ function logEntry(e) {
   return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div></div></div>';
 }
 function renderLogBody() {
-  const rs = logRows(); let FIRSTM = 0;
+  const rs = logRows();
   document.getElementById('logbody').innerHTML = rs.length ? months.map(m => {
     const ms = rs.filter(e => e.d.startsWith(m)); if (!ms.length) return '';
-    const first = !FIRSTM++;
-    return '<div class="cl-top"><div class="cl-m" id="m-' + m + '">' + m.slice(0, 4) + '年' + Number(m.slice(5)) + '月<small>' + ms.length + ' 项</small></div>' + (first ? '<div class="cl-lg">类型：<span class="cl-tag up">更新</span><span class="cl-tag new">新上线</span><span class="cl-tag off">下线</span></div>' : '') + '</div><div class="cl-tl">' + ms.map(logEntry).join('') + '</div>';
+    return '<div class="cl-top"><div class="cl-m" id="m-' + m + '">' + m.slice(0, 4) + '年' + Number(m.slice(5)) + '月<small>' + ms.length + ' 项</small></div>' + '</div><div class="cl-tl">' + ms.map(logEntry).join('') + '</div>';
   }).join('') : '<div class="empty">没有符合条件的记录。</div>';
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
@@ -899,7 +905,7 @@ function renderLog() {
   document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="lgtool"><div class="lgrow lgrow1"><div class="srch"><span>搜索</span><div class="sbox"><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.la && BY[S.la] ? BY[S.la].name : S.lq) + '" autocomplete="off" aria-label="搜索变更记录" role="combobox" aria-controls="lqdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="lqdd" role="listbox" hidden></div></div></div><span class="cnt" id="lcnt"></span></div>' +
     '<div class="lgrow lgrow2"><div class="chips" role="group" aria-label="月份"><span>月份</span>' + ['all'].concat(months).map(m => '<button class="fchip" data-act="lm" data-v="' + m + '" aria-pressed="' + (S.lm === m) + '">' + (m === 'all' ? '全部' : mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b>') + '</button>').join('') + '</div>' +
-    '<div class="chips" role="group" aria-label="类型"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div></div></div><div id="logbody"></div>';
+    '<div class="chips" role="group" aria-label="类型"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip' + ({ 上线: ' ty-new', 更新: ' ty-up', 下线: ' ty-off' }[t] || '') + '" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div></div></div><div id="logbody"></div>';
   renderLogBody();
 }
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }

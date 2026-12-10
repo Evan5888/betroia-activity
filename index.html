@@ -580,6 +580,17 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 #log .fchip.ty-up[aria-pressed=true]{background:#dbeafe;border-color:#93c5fd;color:#1d4ed8;box-shadow:none}
 #log .fchip.ty-new[aria-pressed=true]{background:#dcfce7;border-color:#86efac;color:#15803d;box-shadow:none}
 #log .fchip.ty-off[aria-pressed=true]{background:#f2f3f5;border-color:#d1d5db;color:#4b5563;box-shadow:none}
+/* 活动明细：数据条标签在上；相关变更可折叠 */
+.fact{justify-content:flex-start}
+.fact .l{order:0}.fact .v{order:1}.fact .d{order:2}
+.rel h3{padding:0}
+.relt{appearance:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:11px 16px;border:0;background:none;font:inherit;color:inherit;text-align:left}
+.relt:hover{background:#e8edf3}
+.relt .chev{width:16px;height:16px;fill:none;stroke:#64748b;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.rel.open .relt .chev{transform:rotate(180deg)}
+.rel:not(.open) ul{display:none}
+.rel:not(.open) h3{border-bottom:0}
+@media (max-width:720px){.relt{padding:11px 12px}}
 </style>
 </head>
 <body data-view="sum">
@@ -621,7 +632,7 @@ const fmtT = e => e.d + (e.tm ? ' ' + e.tm : '') + MX;
 const LOG = D.log.map((e, i) => ({...e, _i: i})).sort((a, b) => ((b.d + ' ' + (b.tm || '00:00')).localeCompare(a.d + ' ' + (a.tm || '00:00'))) || (a._i - b._i));
 const latest = id => LOG.find(e => (e.acts || []).includes(id));
 const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
-const S = { st: 'all', cat: 'all', q: '', open: new Set(), tab: {}, lq: '', lt: 'all', la: '', lm: 'all' };
+const S = { st: 'all', cat: 'all', q: '', open: new Set(), relOpen: new Set(), tab: {}, lq: '', lt: 'all', la: '', lm: 'all' };
 const ST = Object.fromEntries(D.statuses.map(s => [s.id, s]));
 const N = { long: 0, limited: 0, ended: 0, upcoming: 0 }; ACTS.forEach(a => N[a.status]++);
 const PILL = { long: '长期', limited: '限时', ended: '下线', upcoming: '待上线' };
@@ -668,7 +679,7 @@ function facts(fs, a) {
     const i = list.findIndex(f => f.l === '打码');
     if (i >= 0) list.splice(i + 1, 0, item); else list.push(item);
   }
-  return list.length ? '<div class="facts n' + Math.min(list.length, 6) + '">' + list.map(f => '<div class="fact"><div class="v">' + esc(f.v) + '</div><div class="l">' + esc(f.l) + '</div>' + (f.d ? '<div class="d">' + esc(f.d) + '</div>' : '') + '</div>').join('') + '</div>' : '';
+  return list.length ? '<div class="facts n' + Math.min(list.length, 6) + '">' + list.map(f => '<div class="fact"><div class="l">' + esc(f.l) + '</div><div class="v">' + esc(f.v) + '</div>' + (f.d ? '<div class="d">' + esc(f.d) + '</div>' : '') + '</div>').join('') + '</div>' : '';
 }
 const spanOf = s => { const n = String(s || '').length; return n > 48 ? ' s3' : n > 20 ? ' s2' : ''; };
 function info(a) {
@@ -698,7 +709,8 @@ function detail(a) {
   if (a.status === 'ended') h += '<p class="lead">已下线 · 关闭时间：' + esc(a.closed) + MX + '</p>';
   if (a.status === 'upcoming') h += '<p class="lead">待上线 · 计划活动时间：' + esc(a.period) + '</p>';
   h += facts(a.facts, a) + info(a) + a.blocks.map((b, i) => isTier(a.blocks[i - 1], b) ? '' : isTier(b, a.blocks[i + 1]) ? tiers(a, b[1], a.blocks[i + 1][1], i + 1) : block(a, b, i)).join('');
-  if (rel.length) h += '<div class="rel"><h3>相关变更 <span class="gc">' + rel.length + '</span></h3><ul>' +
+  const ro = S.relOpen.has(a.id);
+  if (rel.length) h += '<div class="rel' + (ro ? ' open' : '') + '"><h3><button class="relt" type="button" data-act="relt" data-v="' + a.id + '" aria-expanded="' + ro + '"><span>相关变更（' + rel.length + '）</span><svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></button></h3><ul>' +
     rel.map(e => '<li><span class="rd">' + esc(e.d + (e.tm ? ' ' + e.tm : '')) + '</span><span class="rt">' + esc(e.lines[0]) + (e.lines.length > 1 || (e.after || []).length ? '…' : '') + '</span><a class="tg ' + tgc(e.tag) + '" href="#e-' + e.id + '" data-act="logto" data-v="' + e.id + '">' + esc(e.tag) + '</a></li>').join('') + '</ul></div>';
   return h;
 }
@@ -1067,7 +1079,8 @@ document.addEventListener('click', e => {
   }
   if (a === 'copy') { e.preventDefault(); copyText(v, el); return; }
   if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
-  if (a === 'goto') { e.preventDefault(); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
+  if (a === 'goto') { e.preventDefault(); if (el.closest('#log')) S.relOpen.add(v); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
+  if (a === 'relt') { e.preventDefault(); const r = el.closest('.rel'), on = !r.classList.contains('open'); r.classList.toggle('open', on); el.setAttribute('aria-expanded', on); if (on) S.relOpen.add(v); else S.relOpen.delete(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
   if (a === 'lm') { S.lm = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lm)); return; }
   if (a === 'goto-log') { return; }

@@ -504,6 +504,75 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
   .ovt td.c-u{grid-column:1/-1;grid-row:3;font-size:12px}
   .ovt td.c-u::before{content:"最近更新 "}
 }
+/* ---------- 变更记录 v2：时间轴卡片 ---------- */
+#log.card{background:transparent;border:0;box-shadow:none;padding:0;margin-top:28px}
+#log .ch{padding-bottom:12px}
+.cl-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 14px}
+.cl-top:first-child{margin-top:6px}
+.cl-m{font-size:16px;font-weight:700;color:#1f2329;display:flex;align-items:baseline;gap:8px;scroll-margin-top:80px}
+.cl-m small{font-weight:400;color:#86909c;font-size:12px}
+.cl-lg{display:flex;gap:10px;align-items:center;font-size:12px;color:#86909c;flex-wrap:wrap;justify-content:flex-end}
+.cl-tag{display:inline-block;padding:0 8px;height:20px;line-height:20px;border-radius:10px;font-size:11.5px;font-weight:500;white-space:nowrap}
+.cl-tag.up{background:#dbeafe;color:#1d4ed8}.cl-tag.new{background:#dcfce7;color:#15803d}.cl-tag.off{background:#f2f3f5;color:#6b7280}
+.cl-tl{position:relative;padding-left:26px}
+.cl-tl:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#e1e4e8;border-radius:1px}
+.cl-e{position:relative;margin-bottom:16px;scroll-margin-top:80px}
+.cl-dot{position:absolute;left:-25px;top:20px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #3b82f6}
+.cl-card{background:#fff;border-radius:10px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px #ebedf0;padding:16px 20px;font-size:13.5px;line-height:1.6;color:#1f2329;transition:background .4s}
+.cl-hd{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding-bottom:12px;border-bottom:1px solid #f0f1f3;margin-bottom:12px}
+.cl-d{font-weight:700;font-size:14.5px;font-variant-numeric:tabular-nums}
+.cl-tm{color:#86909c;font-size:12px}
+.cl-nm{font-weight:700;font-size:14.5px;margin-left:6px}
+.cl-nm a{text-decoration:none;color:inherit}.cl-nm a:hover{color:#1d4ed8;text-decoration:underline}
+.cl-nm i{font-style:normal;font-weight:400;color:#86909c}
+.cl-hd .cl-tag{align-self:center}
+.cl-g{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;margin-bottom:10px}
+.cl-gl span{display:block;font-size:11.5px;color:#4e5969;background:#f2f3f5;border-radius:4px;height:20px;line-height:20px;text-align:center;margin-top:1px}
+.cl-gc{min-width:0}
+.cl-gc ul{margin:0;padding:0;list-style:none}
+.cl-gc li{position:relative;padding-left:14px;margin:0 0 4px}
+.cl-gc li:before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:#c9cdd4}
+.cl-gc .k{color:#4e5969;margin-right:10px}
+.cl-gc .a{color:#98a2b3;text-decoration:line-through}
+.cl-gc .ar{color:#98a2b3;margin:0 6px}
+.cl-gc .b{font-weight:600;color:#111827}
+.cl-gc .n{color:#86909c;font-size:12px;margin-left:6px}
+.cl-gc .sub{display:block;color:#86909c;font-size:12.5px;margin-top:2px}
+.cl-keep{display:flex;gap:8px;align-items:baseline;margin-top:12px;padding-top:10px;border-top:1px dashed #ebedf0;font-size:12px;color:#98a2b3}
+.cl-keep+.cl-keep{margin-top:6px;padding-top:0;border-top:0}
+.cl-kt{flex:none;background:#f2f3f5;color:#86909c;height:18px;line-height:18px;font-size:11px;border-radius:9px;padding:0 8px}
+.cl-cap{margin:8px 0 4px;font-size:12.5px;color:#4e5969}
+.cl-cap:empty{display:none}
+.cl-tw{overflow-x:auto;margin:6px 0;border:1px solid #ebedf0;border-radius:8px}
+.cl-t{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;min-width:560px}
+.cl-t th{background:#f5f6f8;font-size:12px;font-weight:600;color:#4e5969;text-align:left;padding:7px 12px;border-bottom:1px solid #ebedf0;white-space:nowrap}
+.cl-t th small{font-weight:400;color:#98a2b3;margin-left:4px}
+.cl-t td{padding:7px 12px;border-bottom:1px solid #f0f1f3;font-variant-numeric:tabular-nums;vertical-align:top;white-space:pre-line}
+.cl-t tr:last-child td{border-bottom:0}
+.cl-t td .a{color:#98a2b3;text-decoration:line-through}.cl-t td .ar{color:#98a2b3;margin:0 6px}.cl-t td .b{font-weight:600;color:#111827}
+.cl-t .bdg{display:inline-block;font-size:10.5px;padding:0 6px;height:17px;line-height:17px;border-radius:4px;margin-left:6px;vertical-align:1px}
+.cl-t .bn{background:#dcfce7;color:#15803d}.cl-t .bx{background:#f2f3f5;color:#86909c}
+.cl-t tr.del td{color:#a8afb9}.cl-t tr.del s{text-decoration:line-through}
+.cl-t tr.new td.af,.cl-t tr.chg td.af{font-weight:600}
+.cl-t .dash{color:#c9cdd4}
+.cl-t td{min-width:96px}.cl-t td.bf,.cl-t td.af{white-space:nowrap}.cl-t td.kc{width:30%;white-space:nowrap}.cl-t.rk td.kc{width:12%;min-width:60px}
+.cl-cnt{color:#86909c;font-size:12px;margin:0 0 6px}
+@media (max-width:720px){
+  .cl-tl{padding-left:20px}.cl-tl:before{left:5px}.cl-dot{left:-20px;width:10px;height:10px;top:18px;border-width:2px}
+  .cl-card{padding:14px 14px}
+  .cl-g{grid-template-columns:1fr;gap:4px}
+  .cl-gl span{display:inline-block;padding:0 10px}
+  .cl-top{flex-wrap:wrap}
+  .cl-nm{margin-left:0}
+}
+/* 顶部页签：选中项蓝色下划线 */
+.tabbar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+.tabbar-in{padding-top:6px;padding-bottom:0}
+.nav{display:flex;gap:4px;padding:0;border-radius:0;background:none}
+.nav a{min-width:0;padding:10px 18px 9px;border-radius:0;border-bottom:2px solid transparent;font-size:14.5px;font-weight:500;color:#4e5969}
+.nav a:hover{color:#1d4ed8}
+.nav a.on{background:none;box-shadow:none;color:#1d4ed8;font-weight:600;border-bottom-color:#3370ff}
+@media (max-width:720px){.nav a{flex:1;padding:10px 6px 9px;font-size:15px}}
 </style>
 </head>
 <body data-view="sum">
@@ -702,23 +771,126 @@ function logRows() {
   const q = S.lq.trim().toLowerCase();
   return LOG.filter(e => (S.lm === 'all' || e.d.startsWith(S.lm)) && (S.lt === 'all' || e.tag.includes(S.lt)) && (!S.la || (e.acts || []).includes(S.la)) && (!q || (e.acts.map(i => i === '*' ? '所有活动' : (BY[i] || {}).name).join(' ') + e.extra.join(' ') + e.lines.join(' ') + (e.note || '') + (e.after || []).join(' ') + (e.afterNote || '') + (e.tables || []).map(t => (t.caption || '') + ' ' + t.cols.join(' ') + ' ' + t.rows.map(r => r.join(' ')).join(' ')).join(' ')).toLowerCase().includes(q)));
 }
+/* ---------- 变更记录：时间轴卡片 ----------
+   每条记录由 data.js 的 lines / tables / after / note / afterNote 自动整理成分组（文案/图片/规则/奖励/入口/时间/活动）；
+   需要更精细的展示时，在记录里加 view:{groups:[{c:'奖励',items:[{k:'项目',a:'改前',b:'改后',n:'行内小注',sub:'下方小字',t:'纯文字'}]}]}，写法见 README。 */
+const CLW = /^(.*?\D)(\d+(?:\.\d+)?)(?:降低至|降至|升至|提高至)(\d+(?:\.\d+)?)$/;
+const clStrip = s => String(s).replace(/^由?原来的?/, '').replace(/^由/, '').replace(/[，,]\s*$/, '').trim();
+function clCat(s) {
+  if (/^(上线活动|下线活动|重新上线)/.test(s)) return '活动';
+  if (/活动时间|活动周期|开启时间|关闭时间|参与限时|限时/.test(s)) return '时间';
+  if (/入口|弹窗|浮窗|聚合页|菜单栏/.test(s)) return '入口';
+  if (/图片|轮播图|banner/i.test(s)) return '图片';
+  if (/活动说明|文案|文字/.test(s)) return '文案';
+  if (/打码|流水|门槛|限制|适用游戏|游戏|任务|KYC|要求|必须充值|有效邀请|同设备|同IP/.test(s)) return '规则';
+  if (/奖励|奖金|返现|返佣|权重|概率|万能卡|上限|比例|免费|存款优惠|道具|积分|彩金|宝箱|奖池|赠送/.test(s)) return '奖励';
+  return null;
+}
+/* 把一行文字拆成「项目 改前 → 改后」；拆不出来的保留原文 */
+function clParse(raw) {
+  const s = String(raw).trim(); let m;
+  m = s.match(/^([^：]{1,30})：(.+)$/);
+  if (m && /(降低至|降至|升至|提高至)/.test(m[2]) && m[2].split('；').every(x => CLW.test(x.trim()))) {
+    const p = m[1].replace(/奖励权重更新$/, '').trim();
+    return m[2].split('；').map(x => { const q = x.trim().match(CLW), key = q[1].trim(); return { k: (p ? p + ' ' : '') + key + (/权重$/.test(key) ? '' : ' 权重'), a: q[2], b: q[3], c: clCat(m[1] + key) || '奖励' }; });
+  }
+  const one = (o) => [Object.assign({ c: clCat(o.k || '') || clCat(s) || '规则' }, o)];
+  const split = b => { const i = b.indexOf('：'); return i > 0 ? { b: b.slice(0, i).trim(), sub: b.slice(i + 1).trim() } : { b: b.trim() }; };
+  // 项目由A改为B
+  m = s.match(/^([^：]{1,30}?)由(?:原来的?)?(.+?)[，,]?(?:改为|调整为|改成|提高至)(.+)$/);
+  if (m && !/；/.test(s)) return one(Object.assign({ k: m[1].trim(), a: clStrip(m[2]) }, split(m[3])));
+  // 项目：A改为B
+  m = s.match(/^([^：]{1,30})：(.+)$/);
+  if (m) {
+    const r = m[2];
+    const c = r.match(/^(.+?)[，,]?(?:改为|调整为|改成)(.+)$/);
+    if (c && !/；/.test(r) && (r.match(/改为|调整为|改成/g) || []).length === 1 && !/^(去掉|新增|解锁等级)/.test(c[1])) return one({ k: m[1].trim(), a: clStrip(c[1]), b: c[2].trim() });
+    return one({ k: m[1].trim(), t: r.trim() });
+  }
+  // A改为B（无项目名）
+  m = s.match(/^(原[^改]{0,30}|[^，,改]{1,24})(?:改为|改成)(.+)$/);
+  if (m) return one({ a: m[1].trim(), b: m[2].trim() });
+  return one({ t: s });
+}
+const clFmt = v => /^\d{4,}$/.test(String(v)) ? Number(v).toLocaleString('en-US') : String(v);
+const clRich = t => esc(t).replace(/「([^」]*)」/g, '<b>「$1」</b>');
+function clItem(it) {
+  let h = '';
+  if (it.k) h += '<span class="k">' + clRich(it.k) + '</span>';
+  if (it.a != null && it.b != null) h += '<s class="a">' + clRich(it.a) + '</s><span class="ar">→</span><span class="b">' + clRich(it.b) + '</span>';
+  else if (it.b != null) h += '<span class="ar">→</span><span class="b">' + clRich(it.b) + '</span>';
+  else if (it.t != null) h += clRich(it.t);
+  if (it.n) h += '<span class="n">' + clRich(it.n) + '</span>';
+  if (it.sub) h += '<span class="sub">' + clRich(it.sub) + '</span>';
+  return '<li>' + h + '</li>';
+}
+/* 表格：原配置 / 更新配置 成对出现时合并成一张「改前 → 改后」对照表 */
+function clCmpTable(o, n, cap) {
+  const rank = o.cols[0] === '排序', kc = rank ? 1 : 2;
+  const val = r => rank ? [clFmt(r[2]), clFmt(r[1]), clFmt(r[3]) + ' / ' + clFmt(r[4])].join(' · ') : r.slice(kc).map(clFmt).join(' · ');
+  const sub = rank ? '奖品 · 权重 · 投注 / 充值' : o.cols.slice(kc).join(' · ');
+  const key = r => r.slice(0, kc).join('\u0001');
+  let rows = [];
+  if (rank) {
+    const om = new Map(o.rows.map(r => [r[0], r])), nm = new Map(n.rows.map(r => [r[0], r]));
+    const ks = [...new Set([...om.keys(), ...nm.keys()])].sort((x, y) => x - y);
+    rows = ks.map(k => { const a = om.get(k), b = nm.get(k); return { k: [k], a: a && val(a), b: b && val(b), st: !a ? 'new' : !b ? 'del' : val(a) === val(b) ? 'same' : 'chg' }; });
+  } else {
+    const used = new Set(), res = n.rows.map(() => null);
+    n.rows.forEach((r, i) => { const j = o.rows.findIndex((x, jj) => !used.has(jj) && key(x) === key(r) && val(x) === val(r)); if (j >= 0) { used.add(j); res[i] = { k: r.slice(0, kc), a: val(r), b: val(r), st: 'same' }; } });
+    n.rows.forEach((r, i) => { if (res[i]) return; const j = o.rows.findIndex((x, jj) => !used.has(jj) && key(x) === key(r)); if (j >= 0) { used.add(j); res[i] = { k: r.slice(0, kc), a: val(o.rows[j]), b: val(r), st: 'chg' }; } else res[i] = { k: r.slice(0, kc), a: null, b: val(r), st: 'new' }; });
+    rows = res.concat(o.rows.map((x, j) => used.has(j) ? null : { k: x.slice(0, kc), a: val(x), b: null, st: 'del' }).filter(Boolean));
+  }
+  const bd = { new: '<span class="bdg bn">新增</span>', del: '<span class="bdg bx">删除</span>' };
+  const head = o.cols.slice(0, kc).map(c => '<th>' + esc(c) + '</th>').join('') + '<th>改前 <small>' + esc(sub) + '</small></th><th>改后 <small>' + esc(sub) + '</small></th>';
+  const body = rows.map(r => '<tr class="' + r.st + '">' + r.k.map((c, i) => '<td class="kc">' + (r.st === 'del' ? '<s>' + esc(c) + '</s>' : esc(c)) + (i === 0 ? bd[r.st] || '' : '') + '</td>').join('') +
+    '<td class="bf">' + (r.a == null ? '<span class="dash">—</span>' : r.st === 'del' ? '<s>' + esc(r.a) + '</s>' : esc(r.a)) + '</td><td class="af">' + (r.b == null ? '<span class="dash">—</span>' : esc(r.b)) + '</td></tr>').join('');
+  return '<div class="cl-cap">' + (cap ? '<b>' + esc(cap) + '</b>' : '') + '</div><div class="cl-tw"><table class="cl-t' + (rank ? ' rk' : '') + '"><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>' +
+    '<div class="cl-cnt">原配置 ' + o.rows.length + ' 项 → 更新配置 ' + n.rows.length + ' 项</div>';
+}
+function clPlainTable(t) {
+  const cell = c => { const p = String(c).split(' → '); return p.length === 2 ? '<s class="a">' + esc(p[0]) + '</s><span class="ar">→</span><span class="b">' + esc(p[1]) + '</span>' : esc(c); };
+  return '<div class="cl-cap">' + (t.caption ? '<b>' + esc(t.caption) + '</b>' : '') + '</div><div class="cl-tw"><table class="cl-t"><thead><tr>' + t.cols.map(c => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
+    t.rows.map(r => '<tr>' + r.map(c => '<td>' + cell(c) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+}
+function clTables(ts) {
+  let h = '';
+  for (let i = 0; i < ts.length; i++) {
+    const a = ts[i], b = ts[i + 1];
+    if (b && /原配置/.test(a.caption || '') && /更新配置/.test(b.caption || '') && (a.caption || '').replace(/原配置.*$/, '') === (b.caption || '').replace(/更新配置.*$/, '') && a.cols.join() === b.cols.join()) {
+      const base = a.caption.replace(/\s*原配置.*$/, '').trim(), pa = (a.caption.match(/（(.+)）/) || [])[1], pb = (b.caption.match(/（(.+)）/) || [])[1];
+      const cap = base ? base + (pa && pb ? (pa === pb ? '（' + pa + '）' : '（' + pa + ' → ' + pb + '）') : '') : '';
+      h += clCmpTable(a, b, cap); i++;
+    } else h += clPlainTable(a);
+  }
+  return h;
+}
+function clView(e) {
+  const gs = [], add = (c, it) => { let g = gs.find(x => x.c === c); if (!g) gs.push(g = { c, items: [] }); g.items.push(it); };
+  let last = null;
+  if (e.view && e.view.groups) e.view.groups.forEach(g => g.items.forEach(it => add(g.c, it)));
+  else [...e.lines, ...(e.after || [])].forEach((l, i) => { clParse(l).forEach(it => { const c = it.c; delete it.c; add(c, it); if (i < e.lines.length) last = c; }); });
+  const tg = (e.view && e.view.tablesIn) || last || (gs[0] && gs[0].c);
+  return { gs, tg };
+}
 function logEntry(e) {
-  const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('');
-  const [d, tm] = [e.d, e.tm];
-  const hasT = (e.tables || []).length > 0; // 带表格的记录：表格及其后内容另起一行占满整行宽度
-  return '<div class="lg" id="e-' + e.id + '"><div class="lgd">' + esc(d) + '<small>' + (tm ? esc(tm) + MX : MX) + '</small></div><div class="lga">' + names + '</div><div class="lgt"><ul>' + e.lines.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul>' +
-    (e.note ? '<p class="nt">' + esc(e.note) + '</p>' : '') +
-    (hasT ? '</div><span class="tg ' + tgc(e.tag) + '">' + esc(e.tag) + '</span><div class="lgt lgx">' : '') +
-    ((e.tables || []).map((t, i) => (t.caption ? '<div class="label">' + esc(t.caption) + '</div>' : '') + table(t)).join('')) +
-    ((e.after || []).length ? '<ul class="aft">' + e.after.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul>' : '') +
-    (e.afterNote ? '<p class="nt">' + esc(e.afterNote) + '</p>' : '') +
-    (hasT ? '</div></div>' : '</div><span class="tg ' + tgc(e.tag) + '">' + esc(e.tag) + '</span></div>');
+  const names = e.acts.map(i => i === '*' ? '<span class="x">所有活动</span>' : BY[i] ? '<a href="#a-' + i + '" data-act="goto" data-v="' + i + '">' + esc(BY[i].name) + '</a>' : '').concat(e.extra.map(x => '<span class="x">' + esc(x) + '</span>')).filter(Boolean).join('<i>、</i>');
+  const tags = e.tag.split('+').map(t => '<span class="cl-tag ' + (t === '更新' ? 'up' : t === '下线' ? 'off' : 'new') + '">' + (t === '上线' ? '新上线' : esc(t)) + '</span>').join('');
+  const { gs, tg } = clView(e);
+  const tabs = (e.tables || []).length ? clTables(e.tables) : '';
+  if (tabs && !gs.length) gs.push({ c: '规则', items: [] });
+  const groups = gs.map(g => '<div class="cl-g"><div class="cl-gl"><span>' + esc(g.c) + '</span></div><div class="cl-gc">' + (g.items.length ? '<ul>' + g.items.map(clItem).join('') + '</ul>' : '') + (g.c === (tg || gs[0].c) ? tabs : '') + '</div></div>').join('');
+  const notes = [], keeps = [];
+  [e.note, e.afterNote].filter(Boolean).forEach(t => (/不变/.test(t) ? keeps.push(t.replace(/不变$/, '')) : notes.push(t)));
+  const foot = notes.map(t => '<div class="cl-keep"><span class="cl-kt">备注</span>' + esc(t) + '</div>').join('') + keeps.map(t => '<div class="cl-keep"><span class="cl-kt">未变动</span>' + esc(t) + '</div>').join('');
+  return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div></div></div>';
 }
 function renderLogBody() {
-  const rs = logRows();
+  const rs = logRows(); let FIRSTM = 0;
   document.getElementById('logbody').innerHTML = rs.length ? months.map(m => {
     const ms = rs.filter(e => e.d.startsWith(m)); if (!ms.length) return '';
-    return '<div class="mh" id="m-' + m + '"><h3>' + m.slice(0, 4) + ' 年 ' + mname(m) + '</h3><span>' + ms.length + ' 项</span></div>' + ms.map(logEntry).join('');
+    const first = !FIRSTM++;
+    return '<div class="cl-top"><div class="cl-m" id="m-' + m + '">' + m.slice(0, 4) + '年' + Number(m.slice(5)) + '月<small>' + ms.length + ' 项</small></div>' + (first ? '<div class="cl-lg">类型：<span class="cl-tag up">更新</span><span class="cl-tag new">新上线</span><span class="cl-tag off">下线</span></div>' : '') + '</div><div class="cl-tl">' + ms.map(logEntry).join('') + '</div>';
   }).join('') : '<div class="empty">没有符合条件的记录。</div>';
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
@@ -750,7 +922,7 @@ function openAct(id) {
 function toLog(id) {
   setView('log');
   S.lq = ''; S.la = ''; S.lt = 'all'; S.lm = 'all'; renderLog();
-  const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.style.background = '#fff8dc'; setTimeout(() => el.style.background = '', 1800); }
+  const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); const cd = el.querySelector('.cl-card') || el; cd.style.background = '#fff8dc'; setTimeout(() => cd.style.background = '', 1800); }
 }
 document.addEventListener('input', e => {
   if (e.target.id === 'q') { S.q = e.target.value; refresh(); DD.open('q'); }

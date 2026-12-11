@@ -1111,7 +1111,7 @@ function bxCard(c) {
   const acts = c.as.length ? c.as.filter(id => BY[id]).map(id => '<div><a class="bx-an" href="#a-' + id + '" data-act="goto" data-v="' + id + '" title="在活动明细中查看">' + esc(BY[id].name) + '</a>' + sub(id) +
     (multi && (c.w || {})[id] ? '<div class="bx-aw">' + bd(c.w[id]) + '</div>' : '') + '</div>').join('')
     : '<div class="bx-none">未对应活动</div>' + (c.hint ? '<div class="bx-hint">' + esc(c.hint) + '</div>' : '');
-  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '<div class="bx-pt' + (c.sp_zh ? '' : ' no') + '"><b>中文文案</b>' + esc(c.sp_zh || '—') + '</div></div></article>';
+  return '<article class="bx-card">' + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + bxImgs(c) + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '<div class="bx-pt' + (c.sp_zh ? '' : ' no') + '"><b>中文文案</b>' + esc(c.sp_zh || '—') + '</div></div></article>';
 }
 const bxHas = c => !BS.act || (BS.act === '_none' ? !c.as.length : c.as.indexOf(BS.act) >= 0);
 function bxByPage() {

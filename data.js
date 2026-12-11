@@ -381,14 +381,14 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序3",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_3-es.webp",
+     "thumb": "assets/banners/b_5_3-es-1211.webp",
      "warn": "跳转活动待确认"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序2",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_2-es.webp",
+     "thumb": "assets/banners/b_6_2-es-1211.webp",
      "warn": "跳转活动待确认"
     },
     {
@@ -414,6 +414,17 @@ window.BETROIA_DATA = {
      "place": "注册页浮标 / 未登录浮标",
      "g": "浮标",
      "thumb": "assets/banners/res_float-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "未登录首页浮标",
+     "g": "浮标",
+     "thumb": "assets/banners/res_homefloat-es.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "已登录弹窗·[13]首次充值活动",
+     "g": "弹窗"
     },
     {
      "type": "主题页",
@@ -1532,7 +1543,7 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序10",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_10-es.webp"
+     "thumb": "assets/banners/b_5_10-es-1211.webp"
     },
     {
      "type": "活动页",
@@ -2826,8 +2837,7 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序3",
      "g": "Casino",
-     "thumb": "assets/banners/b_4_3-es.webp",
-     "warn": "弹窗标题待确认"
+     "thumb": "assets/banners/b_4_3-es.webp"
     },
     {
      "type": "侧边栏",
@@ -6344,9 +6354,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_4_3-es.webp",
    "en": "assets/banners/b_4_3-en.webp",
-   "w": {
-    "chest": "弹窗标题待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_4_3-es.jpg",
@@ -6360,7 +6367,11 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）",
-   "sp_zh": "邀请宝箱 MXN$1,276,360"
+   "sp_zh": "邀请宝箱 MXN$1,276,360",
+   "ttl": {
+    "es": "Cofre del Tesoro por Referidos",
+    "en": "Referral Treasure Chest"
+   }
   },
   {
    "id": "b_4_4",
@@ -6461,15 +6472,15 @@ window.BETROIA_DATA = {
    "pt": {
     "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
-   "es": "assets/banners/b_6_2-es.webp",
+   "es": "assets/banners/b_6_2-es-1211.webp",
    "en": "assets/banners/b_6_2-en.webp",
    "w": {
     "firstdep": "跳转活动待确认"
    },
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_6_2-es.jpg",
-     "s": "1053×585 · JPG · 329 KB",
+     "p": "assets/banners/orig/b_6_2-es-1211.jpg",
+     "s": "1053×585 · JPG · 226 KB",
      "d": "1053×585"
     },
     "en": {
@@ -6479,10 +6490,7 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序2（西语/英语分别配置）",
-   "sp_zh": "首存每日奖金最高 50%",
-   "iw": [
-    "西语多了\"每日\"，英文没有"
-   ]
+   "sp_zh": "首存奖金最高 50%"
   },
   {
    "id": "b_6_3",
@@ -6708,15 +6716,15 @@ window.BETROIA_DATA = {
    "pt": {
     "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
-   "es": "assets/banners/b_5_3-es.webp",
+   "es": "assets/banners/b_5_3-es-1211.webp",
    "en": "assets/banners/b_5_3-en.webp",
    "w": {
     "firstdep": "跳转活动待确认"
    },
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_5_3-es.jpg",
-     "s": "1053×585 · JPG · 329 KB",
+     "p": "assets/banners/orig/b_5_3-es-1211.jpg",
+     "s": "1053×585 · JPG · 226 KB",
      "d": "1053×585"
     },
     "en": {
@@ -6726,10 +6734,7 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）",
-   "sp_zh": "首存每日奖金最高 50%",
-   "iw": [
-    "西语多了\"每日\"，英文没有"
-   ]
+   "sp_zh": "首存奖金最高 50%"
   },
   {
    "id": "b_5_4",
@@ -6923,17 +6928,17 @@ window.BETROIA_DATA = {
    "pt": {
     "gacha": "集齐 5 张不同卡片兑换 MX$50"
    },
-   "es": "assets/banners/b_5_10-es.webp",
-   "en": "assets/banners/b_5_10-en.webp",
+   "es": "assets/banners/b_5_10-es-1211.webp",
+   "en": "assets/banners/b_5_10-en-1211.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_5_10-es.jpg",
-     "s": "1164×648 · JPG · 351 KB",
+     "p": "assets/banners/orig/b_5_10-es-1211.jpg",
+     "s": "1164×648 · JPG · 242 KB",
      "d": "1164×648"
     },
     "en": {
-     "p": "assets/banners/orig/b_5_10-en.jpg",
-     "s": "970×540 · JPG · 405 KB",
+     "p": "assets/banners/orig/b_5_10-en-1211.jpg",
+     "s": "970×540 · JPG · 189 KB",
      "d": "970×540"
     }
    },
@@ -9276,6 +9281,413 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容按竞标赛配置动态显示）",
    "sp_zh": "竞标赛 TADA JACKPOT $20,000,000.00"
+  },
+  {
+   "id": "c_cas_1",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 1,
+   "as": [
+    "jackpot"
+   ],
+   "pt": {
+    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+   },
+   "es": "assets/banners/c_cas_1-es.webp",
+   "en": "assets/banners/c_cas_1-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_1-es.jpg",
+     "s": "1053×585 · JPG · 220 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_1-en.jpg",
+     "s": "1053×585 · JPG · 190 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序1（西语/英语分别配置）",
+   "sp_zh": "TADA Jackpot 总奖池 MXN 20,000,000"
+  },
+  {
+   "id": "c_cas_2",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 2,
+   "as": [
+    "ppxmas"
+   ],
+   "es": "assets/banners/c_cas_2-es.webp",
+   "en": "assets/banners/c_cas_2-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_2-es.jpg",
+     "s": "1053×585 · JPG · 244 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_2-en.jpg",
+     "s": "1053×585 · JPG · 245 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序2（西语/英语分别配置）",
+   "sp_zh": "PP 圣诞嘉年华竞标赛，总奖池 MXN 270,000（11 月 19 日–12 月 31 日）"
+  },
+  {
+   "id": "c_cas_3",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 3,
+   "as": [],
+   "es": "assets/banners/c_cas_3-es.webp",
+   "en": "assets/banners/c_cas_3-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_3-es.jpg",
+     "s": "1053×585 · JPG · 319 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_3-en.jpg",
+     "s": "702×390 · JPG · 333 KB",
+     "d": "702×390"
+    }
+   },
+   "hint": "Casino 默认页轮播，连续充值活动（未在活动汇总）；未发布页面，正式前台未展示",
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序3（西语/英语分别配置）",
+   "sp_zh": "连续充值，奖金最高 60%"
+  },
+  {
+   "id": "c_cas_4",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 4,
+   "as": [
+    "task7"
+   ],
+   "es": "assets/banners/c_cas_4-es.webp",
+   "en": "assets/banners/c_cas_4-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_4-es.jpg",
+     "s": "1053×585 · JPG · 299 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_4-en.jpg",
+     "s": "702×390 · JPG · 259 KB",
+     "d": "702×390"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序4（西语/英语分别配置）",
+   "sp_zh": "新玩家 7 天任务"
+  },
+  {
+   "id": "c_cas_5",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 5,
+   "as": [
+    "agent"
+   ],
+   "pt": {
+    "agent": "邀请好友赚收益，收益可提现"
+   },
+   "es": "assets/banners/c_cas_5-es.webp",
+   "en": "assets/banners/c_cas_5-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_5-es.jpg",
+     "s": "1053×585 · JPG · 293 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_5-en.jpg",
+     "s": "1053×585 · JPG · 293 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序5（西语/英语分别配置）",
+   "sp_zh": "邀请好友，赚取佣金"
+  },
+  {
+   "id": "c_cas_9",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 9,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/c_cas_9-es.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_9-es.jpg",
+     "s": "1053×585 · JPG · 133 KB",
+     "d": "1053×585"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序9（仅西语）",
+   "sp_zh": "幸运转盘，最高赢 MX$777"
+  },
+  {
+   "id": "c_cas_10",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 10,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "en": "assets/banners/c_cas_10-en.webp",
+   "dl": {
+    "en": {
+     "p": "assets/banners/orig/c_cas_10-en.jpg",
+     "s": "1053×585 · JPG · 133 KB",
+     "d": "1053×585"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序10（仅英语）",
+   "sp_zh": "幸运转盘，最高赢 MX$777"
+  },
+  {
+   "id": "pop_dead_login",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [],
+   "es": "assets/banners/pop_dead_login-es.webp",
+   "en": "assets/banners/pop_dead_login-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_dead_login-es.png",
+     "s": "1305×1728 · PNG · 749 KB",
+     "d": "1305×1728"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_dead_login-en.png",
+     "s": "1305×1728 · PNG · 754 KB",
+     "d": "1305×1728"
+    }
+   },
+   "hint": "亡灵节主题活动弹窗（Halloween & Día de Muertos 4 REWARDS），活动已结束",
+   "off": 1,
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 亡灵节主题活动",
+   "sp_zh": "万圣节与亡灵节，4 项奖励"
+  },
+  {
+   "id": "pop_dead_nologin",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·未登录",
+   "as": [],
+   "es": "assets/banners/pop_dead_nologin-es.webp",
+   "en": "assets/banners/pop_dead_nologin-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_dead_nologin-es.png",
+     "s": "1305×1728 · PNG · 749 KB",
+     "d": "1305×1728"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_dead_nologin-en.png",
+     "s": "1305×1728 · PNG · 754 KB",
+     "d": "1305×1728"
+    }
+   },
+   "hint": "亡灵节活动弹窗（未登录），活动已结束",
+   "off": 1,
+   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 亡灵节活动",
+   "sp_zh": "万圣节与亡灵节，4 项奖励"
+  },
+  {
+   "id": "pop_tadadaily",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [
+    "tadadaily"
+   ],
+   "es": "assets/banners/pop_tadadaily-es.webp",
+   "en": "assets/banners/pop_tadadaily-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_tadadaily-es.png",
+     "s": "1117×1408 · PNG · 314 KB",
+     "d": "1117×1408"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_tadadaily-en.png",
+     "s": "1117×1408 · PNG · 307 KB",
+     "d": "1117×1408"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › TADA日竞标赛",
+   "sp_zh": "TADA 日竞标赛，每日前 50 名，奖池 MXN$20,000"
+  },
+  {
+   "id": "pop_notice",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [],
+   "es": "assets/banners/pop_notice-es.webp",
+   "en": "assets/banners/pop_notice-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_notice-es.png",
+     "s": "1774×887 · PNG · 219 KB",
+     "d": "1774×887"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_notice-en.png",
+     "s": "1441×780 · PNG · 185 KB",
+     "d": "1441×780"
+    }
+   },
+   "hint": "公告弹窗：Gameline (Sport) 维护通知，非活动",
+   "off": 1,
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 公告",
+   "sp_zh": "Gameline（体育）计划维护通知"
+  },
+  {
+   "id": "pop_firstdep_act",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "活动弹窗·已登录",
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "noimg": 1,
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 活动弹窗 › [13]首次充值活动"
+  },
+  {
+   "id": "res_homefloat",
+   "g": "浮标",
+   "t": "图片资源",
+   "pg": "未登录首页浮标",
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/res_homefloat-es.webp",
+   "en": "assets/banners/res_homefloat-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/res_homefloat-es.png",
+     "s": "576×105 · PNG · 13 KB",
+     "d": "576×105"
+    },
+    "en": {
+     "p": "assets/banners/orig/res_homefloat-en.png",
+     "s": "450×105 · PNG · 11 KB",
+     "d": "450×105"
+    }
+   },
+   "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 未登录首页浮标（西语/英语各一张）",
+   "sp_zh": "首存 +50%"
+  },
+  {
+   "id": "b_0_1",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 1,
+   "as": [
+    "tadadaily"
+   ],
+   "es": "assets/banners/b_0_1-es.webp",
+   "en": "assets/banners/b_0_1-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_0_1-es.jpg",
+     "s": "888×390 · JPG · 53 KB",
+     "d": "888×390"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_0_1-en.jpg",
+     "s": "888×390 · JPG · 53 KB",
+     "d": "888×390"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语/英语分别配置）",
+   "sp_zh": "TADA 每日竞标赛，15 天奖池 MXN$300,000"
+  },
+  {
+   "id": "b_5_2",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 2,
+   "as": [
+    "flipcard"
+   ],
+   "es": "assets/banners/b_5_2-es.webp",
+   "en": "assets/banners/b_5_2-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_5_2-es.jpg",
+     "s": "1053×585 · JPG · 310 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_5_2-en.jpg",
+     "s": "702×390 · JPG · 262 KB",
+     "d": "702×390"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）",
+   "sp_zh": "翻卡赢最高 $100,000"
+  },
+  {
+   "id": "b_6_1",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 1,
+   "as": [
+    "flipcard"
+   ],
+   "es": "assets/banners/b_6_1-es.webp",
+   "en": "assets/banners/b_6_1-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_6_1-es.jpg",
+     "s": "1053×585 · JPG · 310 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_6_1-en.jpg",
+     "s": "970×540 · JPG · 450 KB",
+     "d": "970×540"
+    }
+   },
+   "off": 1,
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序1（西语/英语分别配置）",
+   "sp_zh": "翻卡赢最高 $100,000"
   }
  ]
 };

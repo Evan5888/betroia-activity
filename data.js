@@ -6325,7 +6325,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_1-en.jpg",
      "s": "888×390 · JPG · 55 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序1（西语/英语分别配置）"
   },
   {
    "id": "b_4_2",
@@ -6350,7 +6351,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_2-en.jpg",
      "s": "888×390 · JPG · 65 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_4_3",
@@ -6378,7 +6380,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_3-en.jpg",
      "s": "888×390 · JPG · 68 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_4_4",
@@ -6406,7 +6409,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_4-en.jpg",
      "s": "888×390 · JPG · 55 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_4_5",
@@ -6434,7 +6438,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_5-en.jpg",
      "s": "888×390 · JPG · 55 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_4_6",
@@ -6459,7 +6464,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_4_6-en.jpg",
      "s": "888×390 · JPG · 104 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "b_6_2",
@@ -6487,7 +6493,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_2-en.jpg",
      "s": "970×540 · JPG · 419 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_6_3",
@@ -6512,7 +6519,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_3-en.jpg",
      "s": "970×540 · JPG · 388 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_6_4",
@@ -6537,7 +6545,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_4-en.jpg",
      "s": "970×540 · JPG · 118 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_6_5",
@@ -6562,7 +6571,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_5-en.jpg",
      "s": "970×540 · JPG · 400 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_6_6",
@@ -6587,7 +6597,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_6-en.jpg",
      "s": "970×540 · JPG · 412 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "b_6_7",
@@ -6612,7 +6623,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_7-en.jpg",
      "s": "970×540 · JPG · 420 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序7（西语/英语分别配置）"
   },
   {
    "id": "b_6_8",
@@ -6640,7 +6652,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_6_8-en.jpg",
      "s": "776×432 · JPG · 350 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序8（西语/英语分别配置）"
   },
   {
    "id": "b_5_1",
@@ -6668,7 +6681,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_1-en.jpg",
      "s": "776×432 · JPG · 350 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序1（西语/英语分别配置）"
   },
   {
    "id": "b_5_3",
@@ -6696,7 +6710,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_3-en.jpg",
      "s": "776×432 · JPG · 289 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_5_4",
@@ -6721,7 +6736,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_4-en.jpg",
      "s": "776×432 · JPG · 265 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_5_5",
@@ -6746,7 +6762,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_5-en.jpg",
      "s": "702×390 · JPG · 73 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_5_6",
@@ -6771,7 +6788,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_6-en.jpg",
      "s": "702×390 · JPG · 235 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "b_5_7",
@@ -6796,7 +6814,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_7-en.jpg",
      "s": "970×540 · JPG · 412 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序7（西语/英语分别配置）"
   },
   {
    "id": "b_5_8",
@@ -6821,7 +6840,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_8-en.jpg",
      "s": "970×540 · JPG · 420 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序8（西语/英语分别配置）"
   },
   {
    "id": "b_5_9",
@@ -6846,7 +6866,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_9-en.jpg",
      "s": "970×540 · JPG · 397 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序9（西语/英语分别配置）"
   },
   {
    "id": "b_5_10",
@@ -6871,7 +6892,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_5_10-en.jpg",
      "s": "970×540 · JPG · 405 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序10（西语/英语分别配置）"
   },
   {
    "id": "theme_newbie",
@@ -6997,7 +7019,8 @@ window.BETROIA_DATA = {
      "te": "MÁS DE 100 GIROS GRATIS",
      "tn": "100+ FREE SPINS"
     }
-   }
+   },
+   "bp": "活动中心 › 主题页活动配置 › 新人活动集中展示（主图 + 子活动 1–5）"
   },
   {
    "id": "b_2_1",
@@ -7022,7 +7045,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_1-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序1（西语/英语分别配置）"
   },
   {
    "id": "b_2_2",
@@ -7047,7 +7071,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_2-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_2_3",
@@ -7072,7 +7097,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_3-en.jpg",
      "s": "888×390 · JPG · 42 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_2_4",
@@ -7100,7 +7126,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_4-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_2_5",
@@ -7125,7 +7152,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_5-en.jpg",
      "s": "888×390 · JPG · 38 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_2_6",
@@ -7150,7 +7178,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_2_6-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "sportside_agent",
@@ -7203,7 +7232,8 @@ window.BETROIA_DATA = {
      },
      "l": "收起态小图"
     }
-   ]
+   ],
+   "bp": "运营中心 › 前端管理 › 体育侧边菜单栏 › 体育侧边栏代理邀请（电脑版 / H5 / 收起态小图，西语/英语分别配置）"
   },
   {
    "id": "sportside_dl",
@@ -7252,7 +7282,8 @@ window.BETROIA_DATA = {
      },
      "l": "收起态小图"
     }
-   ]
+   ],
+   "bp": "运营中心 › 前端管理 › 体育侧边菜单栏 › 体育侧边栏下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）"
   },
   {
    "id": "side_agent",
@@ -7305,7 +7336,8 @@ window.BETROIA_DATA = {
      },
      "l": "收起态小图"
     }
-   ]
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置）"
   },
   {
    "id": "side_dl",
@@ -7354,7 +7386,8 @@ window.BETROIA_DATA = {
      },
      "l": "收起态小图"
     }
-   ]
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）"
   },
   {
    "id": "res_depbanner",
@@ -7389,7 +7422,8 @@ window.BETROIA_DATA = {
      },
      "l": "默认 Banner 图"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 充值弹窗Banner图 › 未充值Banner图 / 默认Banner图（西语/英语各一张）"
   },
   {
    "id": "pop_firstdep_L0",
@@ -7427,7 +7461,8 @@ window.BETROIA_DATA = {
      },
      "l": "L1-首充奖励领取提醒"
     }
-   ]
+   ],
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 数数弹窗 › L0-首充未完成-提醒（L1-首充奖励领取提醒 在同一列表）"
   },
   {
    "id": "res_firstvisit",
@@ -7461,7 +7496,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 未登录首次访问弹窗 › 未登录首次访问弹窗H5 / PC（西语/英语各一张）"
   },
   {
    "id": "pop_agg_login",
@@ -7491,7 +7527,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_agg_login-en.png",
      "s": "1305×1728 · PNG · 538 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 新用户活动聚合页"
   },
   {
    "id": "pop_chest",
@@ -7518,7 +7555,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_chest-en.png",
      "s": "1024×1536 · PNG · 328 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 代理宝箱"
   },
   {
    "id": "pop_invite",
@@ -7545,7 +7583,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_invite-en.jpg",
      "s": "743×446 · JPG · 418 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 605双向邀请"
   },
   {
    "id": "pop_cycle7",
@@ -7572,7 +7611,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_cycle7-en.png",
      "s": "1086×1448 · PNG · 329 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗、未登录弹窗 › 系统弹窗 › 7日循环签到"
   },
   {
    "id": "pop_jackpot",
@@ -7596,7 +7636,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_jackpot-en.png",
      "s": "1086×1448 · PNG · 324 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗、未登录弹窗 › 系统弹窗 › TADA JACKPOT"
   },
   {
    "id": "pop_newbie_nologin",
@@ -7626,7 +7667,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/pop_newbie_nologin-en.png",
      "s": "1305×1728 · PNG · 538 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 新人福利"
   },
   {
    "id": "res_vipguest",
@@ -7660,7 +7702,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › VIP未登录 › VIP未登录H5 / VIP未登录PC"
   },
   {
    "id": "res_download",
@@ -7685,7 +7728,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 下载页 › 下载页H5 / 下载页PC（仅西语）"
   },
   {
    "id": "res_register",
@@ -7722,7 +7766,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 注册页 › 注册页H5 / 注册页PC（西语/英语各一张）"
   },
   {
    "id": "res_login",
@@ -7756,7 +7801,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 登录页 › 登录页H5 / 登录页PC（西语/英语各一张）"
   },
   {
    "id": "res_float",
@@ -7793,7 +7839,8 @@ window.BETROIA_DATA = {
      },
      "l": "未登录浮标"
     }
-   ]
+   ],
+   "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 注册页浮标 / 未登录浮标（西语/英语各一张）"
   },
   {
    "id": "b_3_1",
@@ -7818,7 +7865,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_1-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序1（西语/英语分别配置）"
   },
   {
    "id": "b_3_2",
@@ -7843,7 +7891,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_2-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_3_3",
@@ -7868,7 +7917,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_3-en.jpg",
      "s": "888×390 · JPG · 42 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_3_4",
@@ -7896,7 +7946,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_4-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_3_5",
@@ -7921,7 +7972,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_5-en.jpg",
      "s": "888×390 · JPG · 38 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_3_6",
@@ -7946,7 +7998,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_3_6-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "off-sportsdaily",
@@ -7970,7 +8023,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-sportsdaily-en.jpg",
      "s": "1053×510 · JPG · 74 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 体育每日赔率"
   },
   {
    "id": "off-sportscombo",
@@ -7994,7 +8048,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-sportscombo-en.jpg",
      "s": "1053×510 · JPG · 80 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 体育串关活动"
   },
   {
    "id": "off-wheel",
@@ -8018,7 +8073,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-wheel-en.jpg",
      "s": "1053×510 · JPG · 108 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 幸运转盘"
   },
   {
    "id": "off-vipday",
@@ -8042,7 +8098,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-vipday-en.jpg",
      "s": "1053×510 · JPG · 74 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › VIP日投注返利"
   },
   {
    "id": "off-signin7",
@@ -8066,7 +8123,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-signin7-en.jpg",
      "s": "1053×510 · JPG · 73 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 新人七日签到"
   },
   {
    "id": "off-vipmonth",
@@ -8090,7 +8148,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-vipmonth-en.jpg",
      "s": "1053×510 · JPG · 70 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › VIP月固定工资"
   },
   {
    "id": "off-vipweek",
@@ -8114,7 +8173,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-vipweek-en.jpg",
      "s": "1053×510 · JPG · 68 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 周亏损返利"
   },
   {
    "id": "off-vipup",
@@ -8138,7 +8198,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-vipup-en.jpg",
      "s": "1053×510 · JPG · 78 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › VIP升级奖励"
   },
   {
    "id": "off-chest",
@@ -8162,7 +8223,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-chest-en.jpg",
      "s": "1053×510 · JPG · 153 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 代理宝箱"
   },
   {
    "id": "off-jackpot",
@@ -8186,7 +8248,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-jackpot-en.jpg",
      "s": "1053×510 · JPG · 104 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › TADA竞标赛 jackpot"
   },
   {
    "id": "off-dailyloss",
@@ -8210,7 +8273,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-dailyloss-en.jpg",
      "s": "1053×510 · JPG · 94 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 日亏损返现"
   },
   {
    "id": "off-vipsport",
@@ -8234,7 +8298,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-vipsport-en.jpg",
      "s": "1053×510 · JPG · 83 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 体育周返利"
   },
   {
    "id": "off-newloss",
@@ -8258,7 +8323,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-newloss-en.jpg",
      "s": "1053×510 · JPG · 84 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 新用户日亏损返现"
   },
   {
    "id": "off-cycle7",
@@ -8282,7 +8348,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-cycle7-en.jpg",
      "s": "1053×510 · JPG · 112 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 7日循环签到"
   },
   {
    "id": "off-gacha",
@@ -8306,7 +8373,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-gacha-en.jpg",
      "s": "1053×510 · JPG · 65 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 扭蛋活动"
   },
   {
    "id": "off-firstdep",
@@ -8330,7 +8398,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/off-firstdep-en.jpg",
      "s": "1053×510 · JPG · 78 KB"
     }
-   }
+   },
+   "bp": "活动中心 › 线下活动 › 新首充活动"
   },
   {
    "id": "b_0_2",
@@ -8355,7 +8424,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_2-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_0_3",
@@ -8380,7 +8450,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_3-en.jpg",
      "s": "888×390 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_0_4",
@@ -8405,7 +8476,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_4-en.jpg",
      "s": "888×390 · JPG · 42 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_0_5",
@@ -8433,7 +8505,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_5-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_0_6",
@@ -8458,7 +8531,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_6-en.jpg",
      "s": "888×390 · JPG · 38 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "b_0_7",
@@ -8483,7 +8557,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_0_7-en.jpg",
      "s": "888×390 · JPG · 43 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序7（西语/英语分别配置）"
   },
   {
    "id": "b_1_1",
@@ -8511,7 +8586,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_1-en.jpg",
      "s": "1184×520 · JPG · 52 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序1（西语/英语分别配置）"
   },
   {
    "id": "b_1_2",
@@ -8536,7 +8612,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_2-en.jpg",
      "s": "1184×520 · JPG · 54 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序2（西语/英语分别配置）"
   },
   {
    "id": "b_1_3",
@@ -8561,7 +8638,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_3-en.jpg",
      "s": "1184×520 · JPG · 47 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序3（西语/英语分别配置）"
   },
   {
    "id": "b_1_4",
@@ -8589,7 +8667,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_4-en.jpg",
      "s": "1184×520 · JPG · 56 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序4（西语/英语分别配置）"
   },
   {
    "id": "b_1_5",
@@ -8614,7 +8693,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_5-en.jpg",
      "s": "1184×520 · JPG · 59 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序5（西语/英语分别配置）"
   },
   {
    "id": "b_1_6",
@@ -8639,7 +8719,8 @@ window.BETROIA_DATA = {
      "p": "assets/banners/orig/b_1_6-en.jpg",
      "s": "1184×520 · JPG · 59 KB"
     }
-   }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序6（西语/英语分别配置）"
   },
   {
    "id": "home_competition",
@@ -8676,7 +8757,8 @@ window.BETROIA_DATA = {
      },
      "l": "PC"
     }
-   ]
+   ],
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容按竞标赛配置动态显示）"
   }
  ]
 };

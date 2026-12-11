@@ -686,6 +686,10 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-v{display:inline-flex;align-items:center;gap:6px}
 .bx-v b{font-weight:600;color:var(--dim)}
 .bx-v .bx-dl{margin-left:0}
+.bx-bp{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;color:var(--faint);line-height:1.5;margin-top:-4px}
+.bx-bp b{font-weight:600;white-space:nowrap}
+.bx-bp span{flex:1;min-width:0;padding-top:1px}
+.bx-bp .cpi{width:22px;height:22px;flex:none;margin-top:-1px}
 </style>
 </head>
 <body data-view="sum">
@@ -1084,7 +1088,7 @@ function bxCard(c) {
     '<div class="bx-pt' + ((c.pt || {})[id] ? '' : ' no') + '"><b>卖点</b>' + esc((c.pt || {})[id] || '—') + '</div>' +
     (multi && (c.w || {})[id] ? '<div class="bx-aw">' + bd(c.w[id]) + '</div>' : '') + '</div>').join('')
     : '<div class="bx-none">未对应活动</div>' + (c.hint ? '<div class="bx-hint">' + esc(c.hint) + '</div>' : '');
-  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
+  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
 }
 const bxHas = c => !BS.act || (BS.act === '_none' ? !c.as.length : c.as.indexOf(BS.act) >= 0);
 function bxByPage() {

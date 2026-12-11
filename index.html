@@ -260,6 +260,16 @@ tr.sum td{font-weight:700;background:var(--sunk)}
 .lb{position:fixed;inset:0;background:rgba(10,14,22,.82);z-index:60;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:100%;border-radius:10px;background:#fff}
+.lb{padding:0;cursor:default;z-index:80;background:rgba(10,14,22,.9)}
+.lb-sc{position:absolute;inset:0;overflow:auto;display:flex;padding:52px 16px 44px;box-sizing:border-box;cursor:zoom-out;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.lb-sc img{margin:auto;flex:none;border-radius:6px;cursor:zoom-in;max-width:100%;max-height:100%;width:auto;height:auto}
+.lb.full .lb-sc img{max-width:none;max-height:none;cursor:zoom-out}
+.lb.ld .lb-sc img{visibility:hidden}
+.lb-ld{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-size:14px;font-weight:600;background:rgba(0,0,0,.45);padding:8px 14px;border-radius:8px;display:none;pointer-events:none}
+.lb.ld .lb-ld{display:block}
+.lb-bar{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);color:#e5e7eb;font-size:12.5px;background:rgba(0,0,0,.5);padding:5px 12px;border-radius:999px;white-space:nowrap;pointer-events:none;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis}
+.lb-x{position:absolute;top:10px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:18px;line-height:36px;cursor:pointer;z-index:2}
+.lb-x:hover{background:rgba(255,255,255,.28)}
 
 @media (max-width:1100px){
   .doors{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -696,6 +706,19 @@ body:not([data-view=ban]) #banners{display:none}
 @container (max-width:400px){.bx-imgs figcaption{row-gap:0;align-content:flex-start}.bx-imgs figcaption .bx-fd{order:3;flex-basis:100%;margin-left:0}.bx-fd::before{content:none}.bx-imgs figcaption .bx-fd{white-space:normal}}
 .bx-1x,.bx-n3{white-space:nowrap}
 .bx-v .bx-dl{margin-left:0}
+.bx-fold{margin-top:14px;border:1px dashed var(--line2);border-radius:var(--r2);background:var(--sunk)}
+.bx-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:11px 14px;font-size:13.5px;font-weight:700;color:var(--dim);user-select:none;-webkit-tap-highlight-color:transparent}
+.bx-fold>summary::-webkit-details-marker{display:none}
+.bx-fa{width:0;height:0;border-left:6px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;transition:transform .15s;flex:none}
+.bx-fold[open] .bx-fa{transform:rotate(90deg)}
+.bx-fh{margin-left:auto;font-size:12px;font-weight:500;color:var(--faint)}
+.bx-fold[open] .bx-fh{font-size:0}.bx-fold[open] .bx-fh::after{content:'点击收起';font-size:12px}
+.bx-fold>.bx-list{margin:0;padding:0 14px 14px}
+@media (max-width:640px){.bx-fold>.bx-list{padding:0 8px 8px}.bx-fold>summary{padding:11px 12px}}
+.bx-vars2{display:flex;flex-direction:column;gap:10px;border-top:1px dashed var(--line);padding-top:10px;margin-top:-2px}
+.bx-vh{font-size:11.5px;font-weight:700;color:var(--faint)}
+.bx-vl{font-size:12px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.bx-vr .bx-imgs img{width:auto;height:auto;max-width:100%;max-height:220px}
 .bx-bp{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;color:var(--faint);line-height:1.5;margin-top:-4px}
 .bx-bp b{font-weight:600;white-space:nowrap}
 .bx-bp span{flex:1;min-width:0;padding-top:1px}
@@ -752,7 +775,7 @@ body:not([data-view=ban]) #banners{display:none}
   <section id="banners" aria-label="Banner 曝光"></section>
   <footer class="foot" id="foot"></footer>
 </main>
-<div class="lb" id="lb" role="dialog" aria-label="图片预览"><img alt=""></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="图片预览"><div class="lb-sc"><img alt=""></div><div class="lb-ld">原图加载中…</div><div class="lb-bar"></div><button class="lb-x" type="button" aria-label="关闭">✕</button></div>
 <button type="button" class="topbtn" id="topbtn" data-act="top" aria-label="回到顶部" aria-hidden="true" title="回到顶部">
   <span class="ar" aria-hidden="true">↑</span><span>回到顶部</span>
 </button>
@@ -1117,10 +1140,11 @@ function bxVd(v) {
 }
 function bxImgs(c) {
   const dl = c.dl || {};
-  const f = (src, lab, lang) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption><span class="bx-lab">' + lab + '</span>' + (dl[lang] && dl[lang].d ? '<span class="bx-dim bx-fd">' + bxD1(dl[lang].d) + '</span>' : '') + (dl[lang] ? bxDl(c, dl[lang], lang, '下载原图') : '') + '</figcaption></figure>';
+  const f = (src, lab, lang) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"' + (dl[lang] ? ' data-full="' + esc(dl[lang].p) + '" data-fd="' + esc(dl[lang].d || '') + '"' : '') + '><figcaption><span class="bx-lab">' + lab + '</span>' + (dl[lang] && dl[lang].d ? '<span class="bx-dim bx-fd">' + bxD1(dl[lang].d) + '</span>' : '') + (dl[lang] ? bxDl(c, dl[lang], lang, '下载原图') : '') + '</figcaption></figure>';
   if (!c.es && !c.en) return '<div class="bx-imgs"><figure><div class="bx-ph">图片待补</div></figure></div>';
-  const vars = (c.vars || []).map(v => '<span class="bx-v"><b>' + esc(v.l) + '</b>' + bxVd(v) + ['es', 'en'].filter(L => v[L]).map(L => bxDl(c, v[L], L, L.toUpperCase(), v.l, v.a)).join('') + '</span>').join('');
-  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars"><span>其他版本</span>' + vars + '</div>' : '');
+  const vf = (v, L, lab) => { const x = v[L]; return '<figure>' + (x.t ? '<img src="' + esc(x.t) + '" alt="' + esc(v.l + ' ' + lab) + '" loading="lazy" decoding="async" data-act="zoom" data-full="' + esc(x.p) + '" data-fd="' + esc(x.d || '') + '"' + (x.ts ? ' width="' + x.ts[0] + '" height="' + x.ts[1] + '"' : '') + '>' : '') + '<figcaption><span class="bx-lab">' + lab + '</span>' + (x.d ? '<span class="bx-dim bx-fd">' + bxD1(x.d) + '</span>' : '') + bxDl(c, x, L, '下载原图', v.l, v.a) + '</figcaption></figure>'; };
+  const vars = (c.vars || []).map(v => '<div class="bx-vr"><div class="bx-vl">' + esc(v.l) + '</div><div class="bx-imgs">' + (v.es ? vf(v, 'es', 'ES 西语') : '') + (v.en ? vf(v, 'en', 'EN 英语') : '') + '</div></div>').join('');
+  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars2"><div class="bx-vh">其他版本</div>' + vars + '</div>' : '');
 }
 function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;
@@ -1150,24 +1174,41 @@ function bxByPage() {
     return '<section class="bx-grp" id="bx-' + BX_GROUPS.indexOf(g) + '"><div class="dh"><h2>' + esc(g) + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + cs.filter(c => !c.off).length + '</span></h2>' + (cs.some(c => c.off) ? '<p>另有 ' + cs.filter(c => c.off).length + ' 处已关闭</p>' : '') + '</div>' + body + '</section>';
   }).join('');
 }
+/* BET-98 order+fold */
+const BX_FE = {"首页组件配置_new": 0, "休闲首页配置": 1, "真人首页配置配置": 2, "首页组件配置": 3, "Casino首页组件配置": 4, "IOS首页组件配置": 5, "IOS_Casino组件配置": 6};
+const BX_UNPUB = ["体育首页配置", "Casino组件配置"];
+const bxSegs = c => (c.bp || '').split('›').map(s => s.trim());
+const bxPage = c => { const s = bxSegs(c).find(x => x in BX_FE); return s == null ? null : s; };
+const bxFold = c => !!c.off || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
+const bxCat = c => c.t === '活动页' ? 1 : c.t === '首页轮播' ? 2 : c.t === '弹窗' ? 3 : (['侧边栏', '菜单栏', '顶部栏'].indexOf(c.t) >= 0 || c.g === '浮标' || /菜单栏|顶部栏|浮标/.test(c.pg || '')) ? 4 : c.t === '图片资源' ? 5 : 6;
+function bxOrder(cs) {
+  const pr = c => { const p = bxPage(c); return p == null ? 99 : BX_FE[p]; };
+  return cs.slice().sort((x, y) => (bxFold(x) - bxFold(y)) || bxCat(x) - bxCat(y) ||
+    (bxCat(x) === 2 ? pr(x) - pr(y) || (x.so == null ? 999 : x.so) - (y.so == null ? 999 : y.so) : 0) || x.i - y.i);
+}
+function bxListFold(cs) {
+  const op = cs.filter(c => !bxFold(c)), fd = cs.filter(bxFold);
+  return (op.length ? '<div class="bx-list">' + op.map(bxCard).join('') + '</div>' : '') +
+    (fd.length ? '<details class="bx-fold"><summary><span class="bx-fa" aria-hidden="true"></span>已关闭 / 未发布 ' + fd.length + ' 处<span class="bx-fh">点击展开</span></summary><div class="bx-list">' + fd.map(bxCard).join('') + '</div></details>' : '');
+}
 function bxMatrix() {
   const all = bxCards();
   const rows = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length && (!BS.act || a.id === BS.act))
     .map(a => ({ id: a.id, a, cs: all.filter(c => c.as.indexOf(a.id) >= 0) })).filter(r => r.cs.length);
-  rows.forEach(r => { r.cs = r.cs.filter(c => !c.off).concat(r.cs.filter(c => c.off)); r.on = r.cs.filter(c => !c.off).length; });
+  rows.forEach(r => { r.cs = bxOrder(r.cs); r.on = r.cs.filter(c => !bxFold(c)).length; });
   const loose = BS.act && BS.act !== '_none' ? [] : all.filter(c => !c.as.length);
-  if (loose.length) rows.push({ id: '_none', cs: loose, on: loose.filter(c => !c.off).length });
+  if (loose.length) rows.push({ id: '_none', cs: bxOrder(loose), on: loose.filter(c => !bxFold(c)).length });
   if (!rows.length) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
   const name = r => r.a ? r.a.name : '其他弹窗';
   if (BS.dir && !rows.some(r => r.id === BS.dir)) BS.dir = '';
-  const tot = new Set(rows.flatMap(r => r.cs.filter(c => !c.off).map(c => c.id))).size;
+  const tot = new Set(rows.flatMap(r => r.cs.filter(c => !bxFold(c)).map(c => c.id))).size;
   const di = (v, lab, n) => '<button type="button" class="bx-di" data-act="bxj" data-v="' + v + '" aria-current="' + (BS.dir === v) + '"><span>' + esc(lab) + '</span><b>' + n + '</b></button>';
   const dir = rows.length > 1 ? '<nav class="bx-dir" aria-label="活动目录"><div class="bx-dirh">活动目录</div>' + di('', '全部', tot) + rows.map(r => di(r.id, name(r), r.on)).join('') + '</nav>' : '';
   const secs = rows.filter(r => !BS.dir || r.id === BS.dir).map(r => {
-    const a = r.a, k = r.cs.length - r.on, n = r.cs.filter(c => c.t === '首页轮播' && !c.off).length, pt = a && (r.cs[0] || {}).sp_zh;
-    const sub = (a ? esc(a.cat) + ' · ' + r.on + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') : r.on + ' 处') + (k ? ' · 另有 ' + k + ' 处已关闭' : '');
+    const a = r.a, k = r.cs.length - r.on, n = r.cs.filter(c => c.t === '首页轮播' && !bxFold(c)).length, pt = a && (r.cs[0] || {}).sp_zh;
+    const sub = (a ? esc(a.cat) + ' · ' + r.on + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') : r.on + ' 处') + (k ? ' · 另有 ' + k + ' 处已关闭 / 未发布' : '');
     return '<section class="bx-grp" id="bxa-' + r.id + '"><div class="dh"><h2>' + (a ? '<a class="bx-an" href="#a-' + a.id + '" data-act="goto" data-v="' + a.id + '" title="在活动明细中查看">' + esc(a.name) + '</a>' : '其他弹窗') + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + r.on + '</span></h2><p>' + sub + '</p>' +
-      (pt ? '<div class="bx-pt"><b>中文文案</b>' + esc(pt) + '</div>' : '') + '</div><div class="bx-list">' + r.cs.map(bxCard).join('') + '</div></section>';
+      (pt ? '<div class="bx-pt"><b>中文文案</b>' + esc(pt) + '</div>' : '') + '</div>' + bxListFold(r.cs) + '</section>';
   }).join('');
   return '<div class="bx-byact' + (dir ? ' has-dir' : '') + '">' + dir + '<div class="bx-abody">' + secs + '</div></div>';
 }
@@ -1335,9 +1376,43 @@ function selGuard(e, el) {
   }
   return false;
 }
+const LB = {
+  el: () => document.getElementById('lb'),
+  open(src, full, fd) {
+    const lb = LB.el(), im = lb.querySelector('img'), bar = lb.querySelector('.lb-bar'), ld = lb.querySelector('.lb-ld');
+    lb.classList.remove('full'); lb.classList.add('on');
+    LB.fit = true; LB.hasFull = !!full;
+    ld.textContent = full ? '原图加载中…' : '加载中…';
+    bar.textContent = full ? '原图 ' + (fd || '') + ' · 加载中' : '';
+    bar.style.display = full ? '' : 'none';
+    lb.classList.add('ld');
+    im.onload = () => { lb.classList.remove('ld'); if (LB.hasFull) { LB.nat(); LB.upd(); } };
+    im.onerror = () => { ld.textContent = '原图加载失败'; };
+    im.removeAttribute('style'); im.src = full || src;
+    if (im.complete && im.naturalWidth) im.onload();
+  },
+  nat() { const im = LB.el().querySelector('img'); LB.w = im.naturalWidth; LB.h = im.naturalHeight; },
+  big() { const sc = LB.el().querySelector('.lb-sc'), cs = getComputedStyle(sc); return LB.w > sc.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) || LB.h > sc.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom); },
+  upd() { const lb = LB.el(), bar = lb.querySelector('.lb-bar'); bar.textContent = '原图 ' + LB.w + '×' + LB.h + (LB.big() ? (LB.fit ? ' · 已缩小适应屏幕，点图片看 100%' : ' · 100% 原始像素，可拖动/滚动，点图片缩回') : ' · 100% 原始像素'); },
+  toggle(ev) {
+    if (!LB.hasFull || !LB.w || !LB.big() && LB.fit) return;
+    const lb = LB.el(), sc = lb.querySelector('.lb-sc'), im = lb.querySelector('img'), r = im.getBoundingClientRect();
+    const fx = (ev.clientX - r.left) / r.width, fy = (ev.clientY - r.top) / r.height;
+    LB.fit = !LB.fit; lb.classList.toggle('full', !LB.fit);
+    im.style.width = LB.fit ? '' : LB.w + 'px';
+    if (!LB.fit) { sc.scrollLeft = fx * LB.w - sc.clientWidth / 2; sc.scrollTop = fy * LB.h - sc.clientHeight / 2; }
+    LB.upd();
+  },
+  close() { const lb = LB.el(); lb.classList.remove('on', 'full', 'ld'); const im = lb.querySelector('img'); im.onload = im.onerror = null; im.removeAttribute('src'); im.removeAttribute('style'); }
+};
+document.addEventListener('click', e => {
+  const lb = LB.el(); if (!lb.classList.contains('on') || !lb.contains(e.target)) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  if (e.target.matches('.lb-sc img')) LB.toggle(e); else LB.close();
+}, true);
+window.addEventListener('resize', () => { if (LB.el().classList.contains('on') && LB.w) LB.upd(); });
 document.addEventListener('click', e => {
   const lb = document.getElementById('lb');
-  if (lb.classList.contains('on')) { lb.classList.remove('on'); return; }
   const el = e.target.closest('[data-act]'); if (!el) return;
   if (el.dataset.sel && !KB) {
     if (selGuard(e, el)) return; // 拖选、已选中文字或双击的第二下：不展开/不跳转
@@ -1350,7 +1425,7 @@ document.addEventListener('click', e => {
     return;
   }
   if (a === 'copy') { e.preventDefault(); copyText(v, el); return; }
-  if (a === 'zoom') { e.preventDefault(); lb.querySelector('img').src = el.src; lb.classList.add('on'); return; }
+  if (a === 'zoom') { e.preventDefault(); LB.open(el.currentSrc || el.src, el.dataset.full, el.dataset.fd); return; }
   if (a === 'goto') { e.preventDefault(); if (el.closest('#log')) S.relOpen.add(v); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
   if (a === 'relt') { e.preventDefault(); const r = el.closest('.rel'), on = !r.classList.contains('open'); r.classList.toggle('open', on); el.setAttribute('aria-expanded', on); if (on) S.relOpen.add(v); else S.relOpen.delete(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
@@ -1368,7 +1443,7 @@ document.addEventListener('click', e => {
   refresh(); window.scrollTo(0, y);
 });
 document.addEventListener('keydown', e => { const r = e.target.closest && e.target.closest('#ov tr[data-act], .ib[role=button][data-act]'); if (r && r !== e.target) return; if (r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); KB = true; r.click(); KB = false; } });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lb').classList.remove('on'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.getElementById('lb').classList.contains('on')) LB.close(); });
 
 function syncTopBtn() {
   const btn = document.getElementById('topbtn');

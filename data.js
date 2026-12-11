@@ -6978,12 +6978,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/theme_newbie-v1-es.png",
       "s": "231×231 · PNG · 36 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v1-es.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "en": {
       "p": "assets/banners/orig/theme_newbie-v1-en.png",
       "s": "231×231 · PNG · 36 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v1-en.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "l": "子活动1",
      "a": "firstdep"
@@ -6992,12 +7002,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/theme_newbie-v2-es.png",
       "s": "231×231 · PNG · 38 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v2-es.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "en": {
       "p": "assets/banners/orig/theme_newbie-v2-en.png",
       "s": "231×231 · PNG · 38 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v2-en.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "l": "子活动2",
      "a": "newloss"
@@ -7006,12 +7026,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/theme_newbie-v3-es.png",
       "s": "231×231 · PNG · 32 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v3-es.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "en": {
       "p": "assets/banners/orig/theme_newbie-v3-en.png",
       "s": "231×231 · PNG · 32 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v3-en.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "l": "子活动3",
      "a": "signin7"
@@ -7020,12 +7050,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/theme_newbie-v4-es.png",
       "s": "231×231 · PNG · 30 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v4-es.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "en": {
       "p": "assets/banners/orig/theme_newbie-v4-en.png",
       "s": "231×231 · PNG · 30 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v4-en.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "l": "子活动4",
      "a": "app"
@@ -7034,12 +7074,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/theme_newbie-v5-es.png",
       "s": "231×231 · PNG · 104 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v5-es.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "en": {
       "p": "assets/banners/orig/theme_newbie-v5-en.png",
       "s": "231×231 · PNG · 104 KB",
-      "d": "231×231"
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v5-en.webp",
+      "ts": [
+       231,
+       231
+      ]
      },
      "l": "子活动5",
      "a": "cycle7"
@@ -7289,12 +7339,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/sportside_agent-v1-es.png",
       "s": "1053×240 · PNG · 95 KB",
-      "d": "1053×240"
+      "d": "1053×240",
+      "t": "assets/banners/sportside_agent-v1-es.webp",
+      "ts": [
+       480,
+       109
+      ]
      },
      "en": {
       "p": "assets/banners/orig/sportside_agent-v1-en.png",
       "s": "1053×240 · PNG · 97 KB",
-      "d": "1053×240"
+      "d": "1053×240",
+      "t": "assets/banners/sportside_agent-v1-en.webp",
+      "ts": [
+       480,
+       109
+      ]
      },
      "l": "H5"
     },
@@ -7302,12 +7362,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/sportside_agent-v2-es.png",
       "s": "126×150 · PNG · 15 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/sportside_agent-v2-es.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "en": {
       "p": "assets/banners/orig/sportside_agent-v2-en.png",
       "s": "126×150 · PNG · 15 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/sportside_agent-v2-en.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "l": "收起态小图"
     }
@@ -7346,12 +7416,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/sportside_dl-v1-es.png",
       "s": "1053×243 · PNG · 80 KB",
-      "d": "1053×243"
+      "d": "1053×243",
+      "t": "assets/banners/sportside_dl-v1-es.webp",
+      "ts": [
+       480,
+       111
+      ]
      },
      "en": {
       "p": "assets/banners/orig/sportside_dl-v1-en.png",
       "s": "1053×243 · PNG · 80 KB",
-      "d": "1053×243"
+      "d": "1053×243",
+      "t": "assets/banners/sportside_dl-v1-en.webp",
+      "ts": [
+       480,
+       111
+      ]
      },
      "l": "H5"
     },
@@ -7359,12 +7439,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/sportside_dl-v2-es.png",
       "s": "126×150 · PNG · 12 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/sportside_dl-v2-es.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "en": {
       "p": "assets/banners/orig/sportside_dl-v2-en.png",
       "s": "126×150 · PNG · 12 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/sportside_dl-v2-en.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "l": "收起态小图"
     }
@@ -7410,12 +7500,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/side_agent-v1-es.png",
       "s": "1053×240 · PNG · 108 KB",
-      "d": "1053×240"
+      "d": "1053×240",
+      "t": "assets/banners/side_agent-v1-es.webp",
+      "ts": [
+       480,
+       109
+      ]
      },
      "en": {
       "p": "assets/banners/orig/side_agent-v1-en.png",
       "s": "1053×240 · PNG · 110 KB",
-      "d": "1053×240"
+      "d": "1053×240",
+      "t": "assets/banners/side_agent-v1-en.webp",
+      "ts": [
+       480,
+       109
+      ]
      },
      "l": "H5"
     },
@@ -7423,12 +7523,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/side_agent-v2-es.png",
       "s": "126×150 · PNG · 15 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/side_agent-v2-es.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "en": {
       "p": "assets/banners/orig/side_agent-v2-en.png",
       "s": "126×150 · PNG · 15 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/side_agent-v2-en.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "l": "收起态小图"
     }
@@ -7467,12 +7577,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/side_dl-v1-es.png",
       "s": "1053×243 · PNG · 91 KB",
-      "d": "1053×243"
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-es.webp",
+      "ts": [
+       480,
+       111
+      ]
      },
      "en": {
       "p": "assets/banners/orig/side_dl-v1-en.png",
       "s": "1053×243 · PNG · 93 KB",
-      "d": "1053×243"
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-en.webp",
+      "ts": [
+       480,
+       111
+      ]
      },
      "l": "H5"
     },
@@ -7480,12 +7600,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/side_dl-v2-es.png",
       "s": "126×150 · PNG · 12 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/side_dl-v2-es.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "en": {
       "p": "assets/banners/orig/side_dl-v2-en.png",
       "s": "126×150 · PNG · 12 KB",
-      "d": "126×150"
+      "d": "126×150",
+      "t": "assets/banners/side_dl-v2-en.webp",
+      "ts": [
+       126,
+       150
+      ]
      },
      "l": "收起态小图"
     }
@@ -7524,12 +7654,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_depbanner-v1-es.jpg",
       "s": "1125×510 · JPG · 130 KB",
-      "d": "1125×510"
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-v1-es.webp",
+      "ts": [
+       480,
+       218
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_depbanner-v1-en.jpg",
       "s": "1125×510 · JPG · 115 KB",
-      "d": "1125×510"
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-v1-en.webp",
+      "ts": [
+       480,
+       218
+      ]
      },
      "l": "默认 Banner 图"
     }
@@ -7569,12 +7709,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/pop_firstdep_L0-v1-es.png",
       "s": "2250×2976 · PNG · 583 KB",
-      "d": "2250×2976"
+      "d": "2250×2976",
+      "t": "assets/banners/pop_firstdep_L0-v1-es.webp",
+      "ts": [
+       363,
+       480
+      ]
      },
      "en": {
       "p": "assets/banners/orig/pop_firstdep_L0-v1-en.png",
       "s": "2250×2976 · PNG · 568 KB",
-      "d": "2250×2976"
+      "d": "2250×2976",
+      "t": "assets/banners/pop_firstdep_L0-v1-en.webp",
+      "ts": [
+       363,
+       480
+      ]
      },
      "l": "L1-首充奖励领取提醒"
     }
@@ -7609,12 +7759,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_firstvisit-v1-es.png",
       "s": "1440×1233 · PNG · 2.4 MB",
-      "d": "1440×1233"
+      "d": "1440×1233",
+      "t": "assets/banners/res_firstvisit-v1-es.webp",
+      "ts": [
+       480,
+       411
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_firstvisit-v1-en.png",
       "s": "1440×1233 · PNG · 2.3 MB",
-      "d": "1440×1233"
+      "d": "1440×1233",
+      "t": "assets/banners/res_firstvisit-v1-en.webp",
+      "ts": [
+       480,
+       411
+      ]
      },
      "l": "PC"
     }
@@ -7842,12 +8002,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_vipguest-v1-es.png",
       "s": "2400×560 · PNG · 1.4 MB",
-      "d": "2400×560"
+      "d": "2400×560",
+      "t": "assets/banners/res_vipguest-v1-es.webp",
+      "ts": [
+       480,
+       112
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_vipguest-v1-en.png",
       "s": "2400×560 · PNG · 1.4 MB",
-      "d": "2400×560"
+      "d": "2400×560",
+      "t": "assets/banners/res_vipguest-v1-en.webp",
+      "ts": [
+       480,
+       112
+      ]
      },
      "l": "PC"
     }
@@ -7876,7 +8046,12 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_download-v1-es.png",
       "s": "5040×2334 · PNG · 3.8 MB",
-      "d": "5040×2334"
+      "d": "5040×2334",
+      "t": "assets/banners/res_download-v1-es.webp",
+      "ts": [
+       480,
+       222
+      ]
      },
      "l": "PC"
     }
@@ -7914,12 +8089,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_register-v1-es.jpg",
       "s": "1140×1800 · JPG · 229 KB",
-      "d": "1140×1800"
+      "d": "1140×1800",
+      "t": "assets/banners/res_register-v1-es.webp",
+      "ts": [
+       304,
+       480
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_register-v1-en.jpg",
       "s": "1140×1800 · JPG · 223 KB",
-      "d": "1140×1800"
+      "d": "1140×1800",
+      "t": "assets/banners/res_register-v1-en.webp",
+      "ts": [
+       304,
+       480
+      ]
      },
      "l": "PC"
     }
@@ -7958,12 +8143,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_login-v1-es.jpg",
       "s": "1140×1800 · JPG · 173 KB",
-      "d": "1140×1800"
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-es.webp",
+      "ts": [
+       304,
+       480
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_login-v1-en.jpg",
       "s": "1140×1800 · JPG · 168 KB",
-      "d": "1140×1800"
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-en.webp",
+      "ts": [
+       304,
+       480
+      ]
      },
      "l": "PC"
     }
@@ -8001,12 +8196,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/res_float-v1-es.png",
       "s": "576×105 · PNG · 13 KB",
-      "d": "576×105"
+      "d": "576×105",
+      "t": "assets/banners/res_float-v1-es.webp",
+      "ts": [
+       480,
+       88
+      ]
      },
      "en": {
       "p": "assets/banners/orig/res_float-v1-en.png",
       "s": "450×105 · PNG · 11 KB",
-      "d": "450×105"
+      "d": "450×105",
+      "t": "assets/banners/res_float-v1-en.webp",
+      "ts": [
+       450,
+       105
+      ]
      },
      "l": "未登录浮标"
     }
@@ -9049,12 +9254,22 @@ window.BETROIA_DATA = {
      "es": {
       "p": "assets/banners/orig/home_competition-v1-es.png",
       "s": "2400×464 · PNG · 151 KB",
-      "d": "2400×464"
+      "d": "2400×464",
+      "t": "assets/banners/home_competition-v1-es.webp",
+      "ts": [
+       480,
+       93
+      ]
      },
      "en": {
       "p": "assets/banners/orig/home_competition-v1-en.png",
       "s": "2400×464 · PNG · 150 KB",
-      "d": "2400×464"
+      "d": "2400×464",
+      "t": "assets/banners/home_competition-v1-en.webp",
+      "ts": [
+       480,
+       93
+      ]
      },
      "l": "PC"
     }

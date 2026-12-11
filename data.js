@@ -1509,29 +1509,25 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "首页 排序5",
      "g": "首页",
-     "thumb": "assets/banners/b_0_5-es.webp",
-     "warn": "已提需求改图"
+     "thumb": "assets/banners/b_0_5-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序4",
      "g": "首页",
-     "thumb": "assets/banners/b_1_4-es.webp",
-     "warn": "已提需求改图"
+     "thumb": "assets/banners/b_1_4-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序4",
      "g": "休闲",
-     "thumb": "assets/banners/b_2_4-es.webp",
-     "warn": "已提需求改图"
+     "thumb": "assets/banners/b_2_4-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序4",
      "g": "真人",
-     "thumb": "assets/banners/b_3_4-es.webp",
-     "warn": "已提需求改图"
+     "thumb": "assets/banners/b_3_4-es.webp"
     },
     {
      "type": "首页轮播",
@@ -1547,8 +1543,7 @@ window.BETROIA_DATA = {
     }
    ],
    "bannerPoint": [
-    "集齐 5 张不同卡片兑换 MX$50",
-    "现行首页图「GACHA 50%」易被看成 50%，已提需求改为「GACHA / MX$50」"
+    "集齐 5 张不同卡片兑换 MX$50"
    ]
   },
   {
@@ -7163,21 +7158,18 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_2_4-es.webp",
    "en": "assets/banners/b_2_4-en.webp",
-   "w": {
-    "gacha": "已提需求改图"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_2_4-es.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 62 KB"
     },
     "en": {
      "p": "assets/banners/orig/b_2_4-en.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 61 KB"
     }
    },
    "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 50%"
+   "sp_zh": "扭蛋 MX$50"
   },
   {
    "id": "b_2_5",
@@ -8013,21 +8005,18 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_3_4-es.webp",
    "en": "assets/banners/b_3_4-en.webp",
-   "w": {
-    "gacha": "已提需求改图"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_3_4-es.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 62 KB"
     },
     "en": {
      "p": "assets/banners/orig/b_3_4-en.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 61 KB"
     }
    },
    "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 50%"
+   "sp_zh": "扭蛋 MX$50"
   },
   {
    "id": "b_3_5",
@@ -8600,21 +8589,18 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_0_5-es.webp",
    "en": "assets/banners/b_0_5-en.webp",
-   "w": {
-    "gacha": "已提需求改图"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_0_5-es.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 62 KB"
     },
     "en": {
      "p": "assets/banners/orig/b_0_5-en.jpg",
-     "s": "888×390 · JPG · 43 KB"
+     "s": "888×390 · JPG · 61 KB"
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "扭蛋 50%"
+   "sp_zh": "扭蛋 MX$50"
   },
   {
    "id": "b_0_6",
@@ -8768,21 +8754,18 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_1_4-es.webp",
    "en": "assets/banners/b_1_4-en.webp",
-   "w": {
-    "gacha": "已提需求改图"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_1_4-es.jpg",
-     "s": "1184×520 · JPG · 56 KB"
+     "s": "1184×520 · JPG · 69 KB"
     },
     "en": {
      "p": "assets/banners/orig/b_1_4-en.jpg",
-     "s": "1184×520 · JPG · 56 KB"
+     "s": "1184×520 · JPG · 69 KB"
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 50%"
+   "sp_zh": "扭蛋 MX$50"
   },
   {
    "id": "b_1_5",

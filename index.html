@@ -690,7 +690,7 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-imgs figcaption{flex-wrap:wrap;column-gap:8px}
 .bx-fd::before{content:'· ';}
 .bx-imgs figcaption .bx-fd{margin-left:-4px}
-@media(max-width:700px){.bx-imgs figcaption .bx-fd{order:3;flex-basis:100%;margin-left:0}.bx-fd::before{content:none}}
+@media(max-width:700px){.bx-imgs figcaption{row-gap:0;align-content:flex-start}.bx-imgs figcaption .bx-fd{order:3;flex-basis:100%;margin-left:0}.bx-fd::before{content:none}}
 .bx-v .bx-dl{margin-left:0}
 .bx-bp{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;color:var(--faint);line-height:1.5;margin-top:-4px}
 .bx-bp b{font-weight:600;white-space:nowrap}
@@ -720,6 +720,7 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-byact.has-dir .bx-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}
 }
 .bx-card .pw.pw-off{color:#475569;background:#eef1f5;border-color:#cbd5e1}
+.bx-card .pw.pw-na{color:#1d5fd6;background:#eef4ff;border-color:#c7d7fb}
 .bx-card.off .bx-imgs img{opacity:.45;filter:grayscale(.5)}
 </style>
 </head>
@@ -1116,7 +1117,7 @@ function bxCard(c) {
   const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
   const bd = w => '<span class="pw">' + esc(w) + '</span>';
   let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : '';
-  if (!c.as.length) badges += bd('对应活动待确认');
+  if (!c.as.length) badges += c.na ? '<span class="pw pw-na">非活动入口</span>' : bd('对应活动待确认');
   if (c.wc) badges += bd(c.wc);
   if (!multi) badges += Object.values(c.w || {}).filter((v, i, r) => r.indexOf(v) === i).map(bd).join('');
   badges += (c.iw || []).map(w => '<span class="pw" title="' + esc(w) + '">' + esc(w) + '</span>').join('');

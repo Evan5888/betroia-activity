@@ -8826,6 +8826,32 @@ window.BETROIA_DATA = {
    "sp_zh": "幸运转盘"
   },
   {
+   "id": "b_0_8",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 8,
+   "as": [],
+   "na": 1,
+   "es": "assets/banners/b_0_8-es.webp",
+   "en": "assets/banners/b_0_8-en.webp",
+   "hint": "首页活动轮播图排序8，WhatsApp VIP 频道入口，不属于任何活动",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_0_8-es.jpg",
+     "s": "888×390 · JPG · 44 KB",
+     "d": "888×390"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_0_8-en.jpg",
+     "s": "888×390 · JPG · 64 KB",
+     "d": "888×390"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序8（西语/英语分别配置）",
+   "sp_zh": "加入 VIP，赢取惊喜！"
+  },
+  {
    "id": "b_1_1",
    "g": "首页",
    "t": "首页轮播",

@@ -219,7 +219,29 @@ window.BETROIA_DATA = {
      "iOS、Android"
     ]
    ],
-   "blocks": []
+   "blocks": [],
+   "exposure": [
+    {
+     "type": "侧边栏",
+     "place": "侧边栏下载 APP"
+    },
+    {
+     "type": "侧边栏",
+     "place": "体育侧边栏下载 APP"
+    },
+    {
+     "type": "主题页",
+     "place": "新人活动集中展示页"
+    },
+    {
+     "type": "弹窗",
+     "place": "新人福利弹窗"
+    },
+    {
+     "type": "弹窗",
+     "place": "新用户活动聚合页弹窗"
+    }
+   ]
   },
   {
    "id": "firstdep",
@@ -334,6 +356,24 @@ window.BETROIA_DATA = {
       "caption": "首存档位"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    },
+    {
+     "type": "弹窗",
+     "place": "首次充值活动弹窗"
+    },
+    {
+     "type": "图片资源",
+     "place": "注册页图"
+    },
+    {
+     "type": "图片资源",
+     "place": "注册页浮标 / 未登录浮标"
+    }
    ]
   },
   {
@@ -448,6 +488,44 @@ window.BETROIA_DATA = {
       "caption": "每日奖励"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS Casino 轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    },
+    {
+     "type": "主题页",
+     "place": "新人活动集中展示页"
+    },
+    {
+     "type": "弹窗",
+     "place": "新人福利弹窗"
+    },
+    {
+     "type": "弹窗",
+     "place": "新用户活动聚合页弹窗"
+    }
    ]
   },
   {
@@ -505,7 +583,25 @@ window.BETROIA_DATA = {
      "5 倍"
     ]
    ],
-   "blocks": []
+   "blocks": [],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    },
+    {
+     "type": "主题页",
+     "place": "新人活动集中展示页"
+    },
+    {
+     "type": "弹窗",
+     "place": "新人福利弹窗"
+    },
+    {
+     "type": "弹窗",
+     "place": "新用户活动聚合页弹窗"
+    }
+   ]
   },
   {
    "id": "cycle7",
@@ -614,6 +710,24 @@ window.BETROIA_DATA = {
       ]
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    },
+    {
+     "type": "主题页",
+     "place": "新人活动集中展示页"
+    },
+    {
+     "type": "弹窗",
+     "place": "新人福利弹窗"
+    },
+    {
+     "type": "弹窗",
+     "place": "新用户活动聚合页弹窗"
+    }
    ]
   },
   {
@@ -720,6 +834,12 @@ window.BETROIA_DATA = {
       "caption": "返现档位"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1059,6 +1179,32 @@ window.BETROIA_DATA = {
       "caption": "转盘充值道具"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS Casino 轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1207,6 +1353,28 @@ window.BETROIA_DATA = {
       "caption": "单次扭蛋奖励权重"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1325,6 +1493,32 @@ window.BETROIA_DATA = {
       "caption": "各级奖励"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS Casino 轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1473,6 +1667,16 @@ window.BETROIA_DATA = {
       "caption": "各级比例与上限"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1637,6 +1841,32 @@ window.BETROIA_DATA = {
       "caption": "各级比例与上限"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS Casino 轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1794,6 +2024,12 @@ window.BETROIA_DATA = {
       "caption": "各级比例与上限"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -1928,6 +2164,32 @@ window.BETROIA_DATA = {
       "caption": "各级工资与投注要求"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "首页轮播 Banner",
+     "place": "首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "休闲首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "真人首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS 首页轮播图"
+    },
+    {
+     "type": "首页轮播 Banner",
+     "place": "iOS Casino 轮播图"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -2038,6 +2300,16 @@ window.BETROIA_DATA = {
       "caption": "团队等级与返佣比例"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "侧边栏",
+     "place": "侧边栏菜单代理图"
+    },
+    {
+     "type": "侧边栏",
+     "place": "体育侧边栏代理邀请"
+    }
    ]
   },
   {
@@ -2110,6 +2382,16 @@ window.BETROIA_DATA = {
       "caption": "奖励明细"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "侧边栏",
+     "place": "侧边栏菜单代理图"
+    },
+    {
+     "type": "侧边栏",
+     "place": "体育侧边栏代理邀请"
+    }
    ]
   },
   {
@@ -2268,6 +2550,20 @@ window.BETROIA_DATA = {
       "caption": "有效邀请人数与宝箱奖励"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "侧边栏",
+     "place": "侧边栏菜单代理图"
+    },
+    {
+     "type": "侧边栏",
+     "place": "体育侧边栏代理邀请"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -2316,6 +2612,12 @@ window.BETROIA_DATA = {
       }
      ]
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -2364,6 +2666,12 @@ window.BETROIA_DATA = {
       }
      ]
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    }
    ]
   },
   {
@@ -2450,6 +2758,16 @@ window.BETROIA_DATA = {
       "caption": "档位"
      }
     ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表"
+    },
+    {
+     "type": "其他",
+     "place": "首页竞标赛组件"
+    }
    ]
   },
   {
@@ -3765,7 +4083,8 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   ]
+   ],
+   "exposure": []
   }
  ],
  "log": [

@@ -610,6 +610,14 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 .pt-bottom{--pc:#be123c;--pc-bg:#fff0f3;--pc-b:#f5b0c0}
 .pt-other{--pc:#64748b;--pc-bg:#f8fafc;--pc-b:#e2e8f0}
 @media (max-width:640px){.expo{grid-template-columns:1fr;padding:11px 12px}.expo .ek{padding-top:0}.expo .ev{flex-direction:column;align-items:flex-start}}
+/* 曝光位置：Banner 缩略图、待确认标注、Banner 卖点 */
+.expo .ptag.th{padding:4px 11px 4px 4px}
+.ptag img.pth{width:62px;height:28px;object-fit:cover;border-radius:5px;flex:none;border:1px solid rgba(15,23,42,.08)}
+.ptag .pw{font-size:11.5px;font-weight:600;color:#b45309;background:#fff7e6;border:1px solid #f5d39a;border-radius:5px;padding:1px 6px;white-space:nowrap}
+.expo .ek2{border-top:1px dashed #e2e8f0;padding-top:12px;margin-top:4px}
+.expo .bp{border-top:1px dashed #e2e8f0;padding-top:10px;margin-top:4px;font-size:14px;font-weight:600;color:#0f172a;line-height:1.55}
+.expo .bp small{display:block;font-weight:500;font-size:12.5px;color:#b45309;margin-top:3px}
+@media (max-width:640px){.expo .bp{border-top:0;padding-top:0;margin-top:0}.expo .ek2{padding-top:10px}.ptag:has(.pw){flex-wrap:wrap;row-gap:4px}.ptag:has(.pw)::after{content:"";flex-basis:100%;order:1}.ptag .pw{order:2}}
 </style>
 </head>
 <body data-view="sum">
@@ -702,7 +710,7 @@ function facts(fs, a) {
 }
 const spanOf = s => { const n = String(s || '').length; return n > 48 ? ' s3' : n > 20 ? ' s2' : ''; };
 /* ---------- 曝光位置：每个活动在前台能被看到 / 点进去的位置，按类型分组成标签 ---------- */
-const EXPO_T = [['首页轮播 Banner', 'banner'], ['侧边栏', 'side'], ['活动页', 'page'], ['弹窗', 'pop'], ['APP 下载', 'app'], ['推送/站内信', 'push'], ['主题页', 'theme'], ['图片资源', 'img'], ['底部菜单', 'bottom'], ['其他', 'other']];
+const EXPO_T = [['首页轮播', 'banner'], ['首页轮播 Banner', 'banner'], ['侧边栏', 'side'], ['活动页', 'page'], ['弹窗', 'pop'], ['APP 下载', 'app'], ['推送/站内信', 'push'], ['主题页', 'theme'], ['图片资源', 'img'], ['底部菜单', 'bottom'], ['其他', 'other']];
 const EXPO_I = {
   banner: '<rect x="1.5" y="3" width="13" height="9" rx="1.5"/><path d="M6 14h4"/>',
   side: '<rect x="1.5" y="2" width="13" height="12" rx="1.5"/><path d="M5.5 2v12"/>',
@@ -720,8 +728,9 @@ function expo(a) {
   const ps = a.exposure || [], key = t => (EXPO_T.find(x => x[0] === t) || [, 'other'])[1];
   const order = t => { const i = EXPO_T.findIndex(x => x[0] === t); return i < 0 ? EXPO_T.length : i; };
   const tags = ps.map((p, i) => ({ ...p, i })).sort((x, y) => order(x.type) - order(y.type) || x.i - y.i)
-    .map(p => { const k = key(p.type); return '<span class="ptag pt-' + k + '"><svg viewBox="0 0 16 16" aria-hidden="true">' + EXPO_I[k] + '</svg><i>' + esc(p.type) + '</i>' + esc(p.place) + '</span>'; }).join('');
-  return '<div class="expo"><div class="ek">曝光位置</div><div class="ev">' + (tags || '<span class="none">暂无</span>') + '</div></div>';
+    .map(p => { const k = key(p.type); return '<span class="ptag pt-' + k + (p.thumb ? ' th' : '') + '">' + (p.thumb ? '<img class="pth" src="' + esc(p.thumb) + '" alt="" loading="lazy">' : '<svg viewBox="0 0 16 16" aria-hidden="true">' + EXPO_I[k] + '</svg>') + '<i>' + esc(p.type) + '</i>' + esc(p.place) + (p.warn ? '<span class="pw">' + esc(p.warn) + '</span>' : '') + '</span>'; }).join('');
+  const bp = a.bannerPoint ? '<div class="ek ek2">Banner 卖点</div><div class="bp">' + esc(a.bannerPoint[0]) + (a.bannerPoint[1] ? '<small>' + esc(a.bannerPoint[1]) + '</small>' : '') + '</div>' : '';
+  return '<div class="expo"><div class="ek">曝光位置</div><div class="ev">' + (tags || '<span class="none">暂无</span>') + '</div>' + bp + '</div>';
 }
 function info(a) {
   const ps = a.props || [];

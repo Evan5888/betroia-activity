@@ -359,8 +359,26 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序1",
+     "thumb": "assets/banners/firstdep-b1.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS 首页 排序3",
+     "thumb": "assets/banners/firstdep-b2.webp",
+     "warn": "跳转活动待确认"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序2",
+     "thumb": "assets/banners/firstdep-b3.webp",
+     "warn": "跳转活动待确认"
+    },
+    {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/firstdep-p1.webp"
     },
     {
      "type": "弹窗",
@@ -374,6 +392,9 @@ window.BETROIA_DATA = {
      "type": "图片资源",
      "place": "注册页浮标 / 未登录浮标"
     }
+   ],
+   "bannerPoint": [
+    "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    ]
   },
   {
@@ -491,28 +512,39 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序6",
+     "thumb": "assets/banners/signin7-b1.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序5",
+     "thumb": "assets/banners/signin7-b2.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序5",
+     "thumb": "assets/banners/signin7-b3.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序5",
+     "thumb": "assets/banners/signin7-b4.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS Casino 轮播图"
+     "type": "首页轮播",
+     "place": "iOS 首页 排序4",
+     "thumb": "assets/banners/signin7-b5.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序3",
+     "thumb": "assets/banners/signin7-b6.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/signin7-p1.webp"
     },
     {
      "type": "主题页",
@@ -526,6 +558,9 @@ window.BETROIA_DATA = {
      "type": "弹窗",
      "place": "新用户活动聚合页弹窗"
     }
+   ],
+   "bannerPoint": [
+    "新人前 7 天每日签到领奖"
    ]
   },
   {
@@ -587,7 +622,8 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/newloss-p1.webp"
     },
     {
      "type": "主题页",
@@ -601,6 +637,9 @@ window.BETROIA_DATA = {
      "type": "弹窗",
      "place": "新用户活动聚合页弹窗"
     }
+   ],
+   "bannerPoint": [
+    "新人注册 3 天内亏损返 10%，最高 50 MXN"
    ]
   },
   {
@@ -713,8 +752,14 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序2",
+     "thumb": "assets/banners/cycle7-b1.webp"
+    },
+    {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/cycle7-p1.webp"
     },
     {
      "type": "主题页",
@@ -728,6 +773,9 @@ window.BETROIA_DATA = {
      "type": "弹窗",
      "place": "新用户活动聚合页弹窗"
     }
+   ],
+   "bannerPoint": [
+    "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
    ]
   },
   {
@@ -837,9 +885,19 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序4",
+     "thumb": "assets/banners/dailyloss-b1.webp",
+     "warn": "图与活动不符，待确认"
+    },
+    {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/dailyloss-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "前一日亏损返固定 3–250 MXN"
    ]
   },
   {
@@ -1182,29 +1240,48 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序7",
+     "thumb": "assets/banners/wheel-b1.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序6",
+     "thumb": "assets/banners/wheel-b2.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序6",
+     "thumb": "assets/banners/wheel-b3.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序6",
+     "thumb": "assets/banners/wheel-b4.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS Casino 轮播图"
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序6",
+     "thumb": "assets/banners/wheel-b5.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS 首页 排序5",
+     "thumb": "assets/banners/wheel-b6.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序4",
+     "thumb": "assets/banners/wheel-b7.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/wheel-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "每天 1 次免费转盘，最高赢 MX$777"
    ]
   },
   {
@@ -1356,25 +1433,43 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序5",
+     "thumb": "assets/banners/gacha-b1.webp",
+     "warn": "已提需求改图"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序4",
+     "thumb": "assets/banners/gacha-b2.webp",
+     "warn": "已提需求改图"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序4",
+     "thumb": "assets/banners/gacha-b3.webp",
+     "warn": "已提需求改图"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序4",
+     "thumb": "assets/banners/gacha-b4.webp",
+     "warn": "已提需求改图"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS 首页 排序10",
+     "thumb": "assets/banners/gacha-b5.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/gacha-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "集齐 5 张不同卡片兑换 MX$50",
+    "现行首页图「GACHA 50%」易被看成 50%，已提需求改为「GACHA / MX$50」"
    ]
   },
   {
@@ -1496,29 +1591,43 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序3",
+     "thumb": "assets/banners/vipup-b1.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序2",
+     "thumb": "assets/banners/vipup-b2.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序2",
+     "thumb": "assets/banners/vipup-b3.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序2",
+     "thumb": "assets/banners/vipup-b4.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS Casino 轮播图"
+     "type": "首页轮播",
+     "place": "iOS 首页 排序8",
+     "thumb": "assets/banners/vipup-b5.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序7",
+     "thumb": "assets/banners/vipup-b6.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/vipup-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
    ]
   },
   {
@@ -1670,13 +1779,18 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "iOS 首页 排序9",
+     "thumb": "assets/banners/vipday-b1.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/vipday-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "老虎机日投注返利 0.20%–1.00%，最高 MX$10,000"
    ]
   },
   {
@@ -1844,29 +1958,43 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序2",
+     "thumb": "assets/banners/vipweek-b1.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序1",
+     "thumb": "assets/banners/vipweek-b2.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序1",
+     "thumb": "assets/banners/vipweek-b3.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序1",
+     "thumb": "assets/banners/vipweek-b4.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS Casino 轮播图"
+     "type": "首页轮播",
+     "place": "iOS 首页 排序7",
+     "thumb": "assets/banners/vipweek-b5.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序6",
+     "thumb": "assets/banners/vipweek-b6.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/vipweek-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
    ]
   },
   {
@@ -2028,8 +2156,12 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/vipsport-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "体育上周投注按 VIP 等级返 1%–2%"
    ]
   },
   {
@@ -2167,29 +2299,43 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播 Banner",
-     "place": "首页轮播图"
+     "type": "首页轮播",
+     "place": "首页 排序4",
+     "thumb": "assets/banners/vipmonth-b1.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "休闲首页轮播图"
+     "type": "首页轮播",
+     "place": "首页·非默认 排序3",
+     "thumb": "assets/banners/vipmonth-b2.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "真人首页轮播图"
+     "type": "首页轮播",
+     "place": "休闲首页 排序3",
+     "thumb": "assets/banners/vipmonth-b3.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS 首页轮播图"
+     "type": "首页轮播",
+     "place": "真人首页 排序3",
+     "thumb": "assets/banners/vipmonth-b4.webp"
     },
     {
-     "type": "首页轮播 Banner",
-     "place": "iOS Casino 轮播图"
+     "type": "首页轮播",
+     "place": "iOS 首页 排序6",
+     "thumb": "assets/banners/vipmonth-b5.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序5",
+     "thumb": "assets/banners/vipmonth-b6.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/vipmonth-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
    ]
   },
   {
@@ -2385,6 +2531,18 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "iOS 首页 排序1",
+     "thumb": "assets/banners/invite-b1.webp",
+     "warn": "金额待确认"
+    },
+    {
+     "type": "首页轮播",
+     "place": "iOS Casino 排序8",
+     "thumb": "assets/banners/invite-b2.webp",
+     "warn": "金额待确认"
+    },
+    {
      "type": "侧边栏",
      "place": "侧边栏菜单代理图"
     },
@@ -2392,6 +2550,9 @@ window.BETROIA_DATA = {
      "type": "侧边栏",
      "place": "体育侧边栏代理邀请"
     }
+   ],
+   "bannerPoint": [
+    "邀请人每位 100 MXN，被邀请人 50 MXN"
    ]
   },
   {
@@ -2553,6 +2714,12 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序3",
+     "thumb": "assets/banners/chest-b1.webp",
+     "warn": "弹窗标题待确认"
+    },
+    {
      "type": "侧边栏",
      "place": "侧边栏菜单代理图"
     },
@@ -2562,8 +2729,12 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/chest-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
    ]
   },
   {
@@ -2615,9 +2786,19 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序5",
+     "thumb": "assets/banners/sportsdaily-b1.webp",
+     "warn": "图与活动不符，待确认"
+    },
+    {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/sportsdaily-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "指定投注赔率 +5%"
    ]
   },
   {
@@ -2670,8 +2851,12 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/sportscombo-p1.webp"
     }
+   ],
+   "bannerPoint": [
+    "串关赔率最高 +50%"
    ]
   },
   {
@@ -2762,12 +2947,16 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表"
+     "place": "线下活动列表",
+     "thumb": "assets/banners/jackpot-p1.webp"
     },
     {
      "type": "其他",
      "place": "首页竞标赛组件"
     }
+   ],
+   "bannerPoint": [
+    "TaDa 竞标赛，基础奖金最高 100,000 MXN"
    ]
   },
   {

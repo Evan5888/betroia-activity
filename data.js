@@ -7517,12 +7517,12 @@ window.BETROIA_DATA = {
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_depbanner-es.jpg",
-     "s": "1125×510 · JPG · 55 KB",
+     "s": "1125×510 · JPG · 130 KB",
      "d": "1125×510"
     },
     "en": {
      "p": "assets/banners/orig/res_depbanner-en.jpg",
-     "s": "1125×510 · JPG · 52 KB",
+     "s": "1125×510 · JPG · 115 KB",
      "d": "1125×510"
     }
    },
@@ -7530,19 +7530,19 @@ window.BETROIA_DATA = {
     {
      "es": {
       "p": "assets/banners/orig/res_depbanner-v1-es.jpg",
-      "s": "1125×510 · JPG · 55 KB",
+      "s": "1125×510 · JPG · 130 KB",
       "d": "1125×510"
      },
      "en": {
       "p": "assets/banners/orig/res_depbanner-v1-en.jpg",
-      "s": "1125×510 · JPG · 52 KB",
+      "s": "1125×510 · JPG · 115 KB",
       "d": "1125×510"
      },
      "l": "默认 Banner 图"
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 充值弹窗Banner图 › 未充值Banner图 / 默认Banner图（西语/英语各一张）",
-   "sp_zh": "最高 50% 返现",
+   "sp_zh": "首存最高送 50% 奖金",
    "off": 1
   },
   {

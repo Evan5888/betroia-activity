@@ -690,6 +690,29 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-bp b{font-weight:600;white-space:nowrap}
 .bx-bp span{flex:1;min-width:0;padding-top:1px}
 .bx-bp .cpi{width:22px;height:22px;flex:none;margin-top:-1px}
+.bx-byact{margin-top:8px}
+.bx-dir{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0}
+.bx-dirh{display:none}
+.bx-di{appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:3px 10px;font:inherit;font-size:13px;color:var(--dim);text-align:left}
+.bx-di b{font-size:11.5px;font-weight:700;color:var(--long);background:var(--long-bg);border-radius:999px;padding:0 7px;line-height:1.6;font-variant-numeric:tabular-nums}
+.bx-di:hover{border-color:var(--dim)}
+.bx-di[aria-current=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bx-di[aria-current=true] b{background:rgba(255,255,255,.18);color:#fff}
+.bx-byact .dh .bx-an{font-size:inherit;color:var(--ink)}
+.bx-byact .dh .bx-an:hover{color:var(--long)}
+.bx-byact .dh p{margin-top:4px}
+.bx-byact .dh .bx-pt{margin-top:6px}
+.bx-byact .dh .bx-pt small{color:#b45309;font-size:12px;margin-left:8px}
+@media (min-width:1200px){
+.bx-byact.has-dir{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;align-items:start}
+.bx-dir{position:sticky;top:64px;flex-direction:column;flex-wrap:nowrap;gap:2px;margin-top:34px;max-height:calc(100vh - 84px);overflow-y:auto;padding:10px 8px;background:var(--card);border:1px solid var(--line);border-radius:var(--r2)}
+.bx-dirh{display:block;font-size:12px;font-weight:700;color:var(--faint);padding:2px 8px 6px}
+.bx-di{display:flex;justify-content:space-between;border:0;border-radius:8px;padding:6px 8px;line-height:1.35;background:none}
+.bx-di:hover{background:var(--hover)}
+.bx-di[aria-current=true]{background:var(--long-bg);color:var(--long);font-weight:700}
+.bx-di[aria-current=true] b{background:var(--long);color:#fff}
+.bx-byact.has-dir .bx-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}
+}
 </style>
 </head>
 <body data-view="sum">
@@ -1083,12 +1106,12 @@ function bxCard(c) {
   if (!c.as.length) badges += bd('对应活动待确认');
   if (c.wc) badges += bd(c.wc);
   if (!multi) badges += Object.values(c.w || {}).filter((v, i, r) => r.indexOf(v) === i).map(bd).join('');
+  badges += (c.iw || []).map(w => '<span class="pw" title="' + esc(w) + '">' + esc(w) + '</span>').join('');
   const sub = id => { const s = (c.sub || {})[id]; if (!s) return ''; return '<div class="bx-s2">' + (s.es ? '<img src="' + esc(s.es) + '" alt="" loading="lazy">' : '') + (s.en ? '<img src="' + esc(s.en) + '" alt="" loading="lazy">' : '') + '<span><b>子活动</b> ' + esc(s.te || '') + (s.tn && s.tn !== s.te ? ' / ' + esc(s.tn) : '') + '</span></div>'; };
   const acts = c.as.length ? c.as.filter(id => BY[id]).map(id => '<div><a class="bx-an" href="#a-' + id + '" data-act="goto" data-v="' + id + '" title="在活动明细中查看">' + esc(BY[id].name) + '</a>' + sub(id) +
-    '<div class="bx-pt' + ((c.pt || {})[id] ? '' : ' no') + '"><b>卖点</b>' + esc((c.pt || {})[id] || '—') + '</div>' +
     (multi && (c.w || {})[id] ? '<div class="bx-aw">' + bd(c.w[id]) + '</div>' : '') + '</div>').join('')
     : '<div class="bx-none">未对应活动</div>' + (c.hint ? '<div class="bx-hint">' + esc(c.hint) + '</div>' : '');
-  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
+  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '<div class="bx-pt' + (c.sp_zh ? '' : ' no') + '"><b>卖点</b>' + esc(c.sp_zh || '—') + '</div></div></article>';
 }
 const bxHas = c => !BS.act || (BS.act === '_none' ? !c.as.length : c.as.indexOf(BS.act) >= 0);
 function bxByPage() {
@@ -1104,27 +1127,32 @@ function bxByPage() {
   }).join('');
 }
 function bxMatrix() {
-  const rows = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length && (!BS.act || a.id === BS.act));
-  const loose = BS.act && BS.act !== '_none' ? [] : BXC.filter(c => !c.as.length);
-  if (!rows.length && !(BS.act === '_none' || !BS.act)) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
-  const ph = '<div class="bx-ph bx-mph">图片待补</div>';
-  const cell = (items, lab) => {
-    if (!items.length) return '<td class="emp">—</td>';
-    const first = items.find(x => x.img) || items[0], ws = [...new Set(items.map(x => x.w).filter(Boolean))];
-    return '<td>' + (first.img ? '<img src="' + esc(first.img) + '" alt="" loading="lazy">' : ph) + '<div class="s">' + lab(items) + '</div>' + ws.map(w => '<span class="pw" title="' + esc(w) + '">' + esc(bxShort(w)) + '</span>').join('') + '</td>';
-  };
-  const colsFor = items => BX_PAGES.map(pg => cell(items.filter(x => x.t === '首页轮播' && x.pg === pg || (pg === '首页' && x.t !== '首页轮播' && x.g === '首页')), l => l.length === 1 && l[0].t === '首页轮播' ? '排序 ' + l[0].so : l.length === 1 ? '组件' : l.length + ' 处'))
-    .concat(BX_GCOLS.map(g => cell(items.filter(x => x.t !== '首页轮播' && x.g === g), l => g === '线下活动列表' ? '已上架' : l.length + ' 处')));
-  const body = rows.map(a => {
-    const n = (a.exposure || []).filter(e => e.type === '首页轮播').length, pt = a.bannerPoint;
-    const items = (a.exposure || []).map(e => ({ t: e.type, g: e.g, pg: e.type === '首页轮播' ? bxPg(e) : '', so: (e.place.match(/排序(\d+)$/) || [])[1], img: e.thumb, w: e.warn }));
-    return '<tr><th scope="row"><a class="bx-an n" href="#a-' + a.id + '" data-act="goto" data-v="' + a.id + '">' + esc(a.name) + '</a><div class="c">' + esc(a.cat) + ' · ' + (a.exposure || []).length + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') + '</div></th>' +
-      colsFor(items).join('') + '<td class="pt">' + (pt ? esc(pt[0]) + (pt[1] ? '<small>' + esc(pt[1]) + '</small>' : '') : '—') + '</td></tr>';
+  const all = bxCards();
+  const rows = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length && (!BS.act || a.id === BS.act))
+    .map(a => ({ id: a.id, a, cs: all.filter(c => c.as.indexOf(a.id) >= 0) })).filter(r => r.cs.length);
+  const loose = BS.act && BS.act !== '_none' ? [] : all.filter(c => !c.as.length);
+  if (loose.length) rows.push({ id: '_none', cs: loose });
+  if (!rows.length) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
+  const name = r => r.a ? r.a.name : '未对应活动';
+  const dir = rows.length > 1 ? '<nav class="bx-dir" aria-label="活动目录"><div class="bx-dirh">活动目录</div>' + rows.map(r => '<button type="button" class="bx-di" data-act="bxj" data-v="' + r.id + '"><span>' + esc(name(r)) + '</span><b>' + r.cs.length + '</b></button>').join('') + '</nav>' : '';
+  const secs = rows.map(r => {
+    const a = r.a, n = r.cs.filter(c => c.t === '首页轮播').length, pt = a && (r.cs[0] || {}).sp_zh;
+    const sub = a ? esc(a.cat) + ' · ' + r.cs.length + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') : r.cs.length + ' 处，对应活动待确认';
+    return '<section class="bx-grp" id="bxa-' + r.id + '"><div class="dh"><h2>' + (a ? '<a class="bx-an" href="#a-' + a.id + '" data-act="goto" data-v="' + a.id + '" title="在活动明细中查看">' + esc(a.name) + '</a>' : '未对应活动') + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + r.cs.length + '</span></h2><p>' + sub + '</p>' +
+      (pt ? '<div class="bx-pt"><b>卖点</b>' + esc(pt) + '</div>' : '') + '</div><div class="bx-list">' + r.cs.map(bxCard).join('') + '</div></section>';
   }).join('');
-  const lrow = loose.length ? '<tr><th scope="row"><div class="n">未对应活动</div><div class="c">' + loose.length + ' 处，对应活动待确认</div></th>' +
-    colsFor(loose.map(c => ({ t: c.t, g: c.g, pg: c.pg, img: c.es, w: '对应活动待确认' }))).join('') + '<td class="pt">—</td></tr>' : '';
-  return '<div class="bx-mwrap"><table class="bx-m"><thead><tr><th>活动</th>' + BX_PAGES.map(c => '<th class="gp">' + esc(c) + '</th>').join('') + BX_GCOLS.map(c => '<th class="go">' + esc(c) + '</th>').join('') + '<th style="text-align:left">Banner 卖点</th></tr></thead><tbody>' + body + lrow + '</tbody></table></div>';
+  return '<div class="bx-byact' + (dir ? ' has-dir' : '') + '">' + dir + '<div class="bx-abody">' + secs + '</div></div>';
 }
+function bxDirSpy() {
+  const d = document.querySelector('.bx-dir'); if (!d || BS.view !== 'act') return;
+  const secs = [...document.querySelectorAll('.bx-byact .bx-grp')]; let cur = secs[0];
+  for (const s of secs) { if (s.getBoundingClientRect().top < 140) cur = s; }
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length - 1];
+  const id = cur ? cur.id.slice(4) : '';
+  d.querySelectorAll('.bx-di').forEach(b => b.setAttribute('aria-current', b.dataset.v === id ? 'true' : 'false'));
+}
+window.addEventListener('scroll', () => { if (!bxDirSpy._r) { bxDirSpy._r = requestAnimationFrame(() => { bxDirSpy._r = 0; bxDirSpy(); }); } }, { passive: true });
+document.addEventListener('click', e => { const b = e.target.closest('[data-act=bxj]'); if (!b) return; const s = document.getElementById('bxa-' + b.dataset.v); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 function renderBanners() {
   const el = document.getElementById('banners'); if (!el) return;
   const opts = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length).map(a => '<option value="' + a.id + '"' + (BS.act === a.id ? ' selected' : '') + '>' + esc(a.name) + '</option>').join('') +
@@ -1134,6 +1162,7 @@ function renderBanners() {
     '<label class="srch"><span>活动</span><select id="bxsel" aria-label="按活动筛选"><option value="">全部活动</option>' + opts + '</select></label></div>' +
     '<p class="bx-lead">只统计已发布页面的 Banner 和曝光位置；「排序」为后台排序号；点活动名可跳到活动明细。</p>' +
     (BS.view === 'page' ? bxByPage() : bxMatrix());
+  bxDirSpy();
 }
 document.addEventListener('change', e => { if (e.target.id === 'bxsel') { BS.act = e.target.value; const y = window.scrollY; renderBanners(); window.scrollTo(0, y); } });
 document.addEventListener('click', e => { const b = e.target.closest('[data-act=bxv]'); if (b) { BS.view = b.dataset.v; renderBanners(); } });

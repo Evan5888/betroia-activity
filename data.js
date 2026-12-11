@@ -816,8 +816,7 @@ window.BETROIA_DATA = {
      "type": "主题页",
      "place": "新人活动集中展示页",
      "g": "主题页",
-     "thumb": "assets/banners/theme_newbie-es.webp",
-     "warn": "主题页子活动 5 的语言放反了：西语栏写「100+ FREE SPINS」、英语栏写「MÁS DE 100 GIROS GRATIS」；简介写每天 MX$1 得 10 次免费旋转，现行是每天 5 次，待确认"
+     "thumb": "assets/banners/theme_newbie-es.webp"
     },
     {
      "type": "弹窗",
@@ -6675,9 +6674,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/theme_newbie-es.webp",
    "en": "assets/banners/theme_newbie-en.webp",
-   "w": {
-    "cycle7": "主题页子活动 5 的语言放反了：西语栏写「100+ FREE SPINS」、英语栏写「MÁS DE 100 GIROS GRATIS」；简介写每天 MX$1 得 10 次免费旋转，现行是每天 5 次，待确认"
-   },
    "sub": {
     "app": {
      "es": "assets/banners/theme_newbie-sub-app-es.webp",
@@ -6706,8 +6702,8 @@ window.BETROIA_DATA = {
     "cycle7": {
      "es": "assets/banners/theme_newbie-sub-cycle7-es.webp",
      "en": "assets/banners/theme_newbie-sub-cycle7-en.webp",
-     "te": "100+ FREE SPINS",
-     "tn": "MÁS DE 100 GIROS GRATIS"
+     "te": "MÁS DE 100 GIROS GRATIS",
+     "tn": "100+ FREE SPINS"
     }
    }
   },

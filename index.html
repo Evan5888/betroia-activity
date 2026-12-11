@@ -1071,7 +1071,7 @@ function renderLog() {
 const BX_GROUPS = ['首页', '休闲', '真人', 'Casino', 'iOS', '侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
 const BX_PAGES = ['首页', '首页·非默认', '休闲首页', '真人首页', 'Casino首页·非默认', 'iOS 首页', 'iOS Casino'];
 const BX_GCOLS = ['侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
-const BS = { view: 'page', act: '' };
+const BS = { view: 'act', act: '' };
 const BXC = (D.bannerCards || []);
 const bxKey = t => (EXPO_T.find(x => x[0] === t) || [, 'other'])[1];
 const bxPg = e => e.place.replace(/\s*排序\d+$/, '');
@@ -1158,7 +1158,7 @@ function renderBanners() {
   const opts = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length).map(a => '<option value="' + a.id + '"' + (BS.act === a.id ? ' selected' : '') + '>' + esc(a.name) + '</option>').join('') +
     '<option value="_none"' + (BS.act === '_none' ? ' selected' : '') + '>未对应活动</option>';
   el.innerHTML = '<div class="bx-tool"><div class="chips" role="group" aria-label="视图"><span>视图</span>' +
-    [['page', '按页面看'], ['act', '按活动看']].map(v => '<button class="fchip" data-act="bxv" data-v="' + v[0] + '" aria-pressed="' + (BS.view === v[0]) + '">' + v[1] + '</button>').join('') + '</div>' +
+    [['act', '按活动看'], ['page', '按页面看']].map(v => '<button class="fchip" data-act="bxv" data-v="' + v[0] + '" aria-pressed="' + (BS.view === v[0]) + '">' + v[1] + '</button>').join('') + '</div>' +
     '<label class="srch"><span>活动</span><select id="bxsel" aria-label="按活动筛选"><option value="">全部活动</option>' + opts + '</select></label></div>' +
     '<p class="bx-lead">只统计已发布页面的 Banner 和曝光位置；「排序」为后台排序号；点活动名可跳到活动明细。</p>' +
     (BS.view === 'page' ? bxByPage() : bxMatrix());

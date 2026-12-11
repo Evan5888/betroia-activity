@@ -678,6 +678,14 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-m .bx-mph{width:92px;height:42px;margin:0 auto;font-size:11px;border-radius:6px;aspect-ratio:auto}
 .bx-empty{margin:30px 0;color:var(--faint)}
 @media (max-width:640px){.bx-list{grid-template-columns:1fr}.bx-tool .srch{flex:1 1 100%}.bx-tool .srch select{width:100%;max-width:none}}
+.bx-imgs figcaption{display:flex;align-items:center;gap:8px}
+.bx-dl{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--long);text-decoration:none;white-space:nowrap}
+.bx-dl:hover{text-decoration:underline}
+.bx-vars{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:11.5px;color:var(--faint);margin-top:-4px}
+.bx-vars>span:first-child{font-weight:600}
+.bx-v{display:inline-flex;align-items:center;gap:6px}
+.bx-v b{font-weight:600;color:var(--dim)}
+.bx-v .bx-dl{margin-left:0}
 </style>
 </head>
 <body data-view="sum">
@@ -1048,10 +1056,20 @@ function bxCards() {
   arr.sort((x, y) => gi(x) - gi(y) || key(x) - key(y) || (x.t === '首页轮播' && y.t === '首页轮播' ? (x.so || 0) - (y.so || 0) : 0) || x.i - y.i);
   return arr;
 }
+const bxFn = s => String(s).replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, ' ').trim();
+function bxName(c, lang, ext, extra, aid) {
+  const who = aid && BY[aid] ? BY[aid].name : c.as.length ? c.as.filter(id => BY[id]).map(id => BY[id].name).join('、') : '未对应活动';
+  const where = c.pg + (c.t === '首页轮播' && c.so != null ? ' 排序' + c.so : '');
+  return bxFn('Betroia｜' + who + '｜' + where + (extra ? '｜' + extra : '') + '｜' + lang.toUpperCase()) + ext;
+}
+const bxExt = p => (p.match(/\.[a-z0-9]+$/i) || [''])[0];
+const bxDl = (c, d, lang, txt, extra, aid) => '<a class="bx-dl" href="' + esc(d.p) + '" download="' + esc(bxName(c, lang, bxExt(d.p), extra, aid)) + '" title="下载后台原图（' + esc(d.s) + '）">' + txt + '</a>';
 function bxImgs(c) {
-  const f = (src, lab) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption>' + lab + '</figcaption></figure>';
+  const dl = c.dl || {};
+  const f = (src, lab, lang) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption>' + lab + (dl[lang] ? bxDl(c, dl[lang], lang, '下载原图') : '') + '</figcaption></figure>';
   if (!c.es && !c.en) return '<div class="bx-imgs"><figure><div class="bx-ph">图片待补</div></figure></div>';
-  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语') : '') + (c.en ? f(c.en, 'EN 英语') : '') + '</div>';
+  const vars = (c.vars || []).map(v => '<span class="bx-v"><b>' + esc(v.l) + '</b>' + ['es', 'en'].filter(L => v[L]).map(L => bxDl(c, v[L], L, L.toUpperCase(), v.l, v.a)).join('') + '</span>').join('');
+  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars"><span>其他版本</span>' + vars + '</div>' : '');
 }
 function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;

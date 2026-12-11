@@ -223,24 +223,37 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "侧边栏",
-     "place": "侧边栏下载 APP"
+     "place": "侧边栏下载 APP",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_dl-es.webp"
     },
     {
      "type": "侧边栏",
-     "place": "体育侧边栏下载 APP"
+     "place": "体育侧边栏下载 APP",
+     "g": "侧边栏",
+     "thumb": "assets/banners/sportside_dl-es.webp"
     },
     {
      "type": "主题页",
-     "place": "新人活动集中展示页"
+     "place": "新人活动集中展示页",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新人福利弹窗"
+     "place": "新人福利弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_newbie_nologin-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新用户活动聚合页弹窗"
+     "place": "新用户活动聚合页弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_agg_login-es.webp"
     }
+   ],
+   "bannerPoint": [
+    "下载 APP 并登录领 5 MXN"
    ]
   },
   {
@@ -361,36 +374,52 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序1",
-     "thumb": "assets/banners/firstdep-b1.webp"
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_1-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序3",
-     "thumb": "assets/banners/firstdep-b2.webp",
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_3-es.webp",
      "warn": "跳转活动待确认"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序2",
-     "thumb": "assets/banners/firstdep-b3.webp",
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_2-es.webp",
      "warn": "跳转活动待确认"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/firstdep-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-firstdep-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "首次充值活动弹窗"
+     "place": "首次充值活动弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_firstdep_L0-es.webp"
     },
     {
      "type": "图片资源",
-     "place": "注册页图"
+     "place": "注册页图",
+     "g": "注册登录",
+     "thumb": "assets/banners/res_register-es.webp"
     },
     {
      "type": "图片资源",
-     "place": "注册页浮标 / 未登录浮标"
+     "place": "注册页浮标 / 未登录浮标",
+     "g": "浮标",
+     "thumb": "assets/banners/res_float-es.webp"
+    },
+    {
+     "type": "主题页",
+     "place": "新人活动集中展示页",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp"
     }
    ],
    "bannerPoint": [
@@ -514,49 +543,62 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序6",
-     "thumb": "assets/banners/signin7-b1.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_0_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序5",
-     "thumb": "assets/banners/signin7-b2.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_1_5-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序5",
-     "thumb": "assets/banners/signin7-b3.webp"
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_5-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序5",
-     "thumb": "assets/banners/signin7-b4.webp"
+     "g": "真人",
+     "thumb": "assets/banners/b_3_5-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序4",
-     "thumb": "assets/banners/signin7-b5.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_4-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序3",
-     "thumb": "assets/banners/signin7-b6.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_3-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/signin7-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-signin7-es.webp"
     },
     {
      "type": "主题页",
-     "place": "新人活动集中展示页"
+     "place": "新人活动集中展示页",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新人福利弹窗"
+     "place": "新人福利弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_newbie_nologin-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新用户活动聚合页弹窗"
+     "place": "新用户活动聚合页弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_agg_login-es.webp"
     }
    ],
    "bannerPoint": [
@@ -623,19 +665,26 @@ window.BETROIA_DATA = {
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/newloss-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-newloss-es.webp"
     },
     {
      "type": "主题页",
-     "place": "新人活动集中展示页"
+     "place": "新人活动集中展示页",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新人福利弹窗"
+     "place": "新人福利弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_newbie_nologin-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新用户活动聚合页弹窗"
+     "place": "新用户活动聚合页弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_agg_login-es.webp"
     }
    ],
    "bannerPoint": [
@@ -754,24 +803,40 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序2",
-     "thumb": "assets/banners/cycle7-b1.webp"
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_2-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/cycle7-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-cycle7-es.webp"
     },
     {
      "type": "主题页",
-     "place": "新人活动集中展示页"
+     "place": "新人活动集中展示页",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp",
+     "warn": "主题页子活动 5 的语言放反了：西语栏写「100+ FREE SPINS」、英语栏写「MÁS DE 100 GIROS GRATIS」；简介写每天 MX$1 得 10 次免费旋转，现行是每天 5 次，待确认"
     },
     {
      "type": "弹窗",
-     "place": "新人福利弹窗"
+     "place": "新人福利弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_newbie_nologin-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "新用户活动聚合页弹窗"
+     "place": "新用户活动聚合页弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_agg_login-es.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "7日循环签到弹窗（已登录 / 未登录）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_cycle7-es.webp",
+     "warn": "弹窗图写「7日注册奖励 / 仅需下注 MX$1 / 10 次免费旋转」，现行循环七日签到是每天 5 次免费旋转，图文与活动不符，待确认"
     }
    ],
    "bannerPoint": [
@@ -887,13 +952,15 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序4",
-     "thumb": "assets/banners/dailyloss-b1.webp",
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_4-es.webp",
      "warn": "图与活动不符，待确认"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/dailyloss-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-dailyloss-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1242,42 +1309,50 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序7",
-     "thumb": "assets/banners/wheel-b1.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_0_7-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序6",
-     "thumb": "assets/banners/wheel-b2.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_1_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序6",
-     "thumb": "assets/banners/wheel-b3.webp"
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序6",
-     "thumb": "assets/banners/wheel-b4.webp"
+     "g": "真人",
+     "thumb": "assets/banners/b_3_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序6",
-     "thumb": "assets/banners/wheel-b5.webp"
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序5",
-     "thumb": "assets/banners/wheel-b6.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_5-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序4",
-     "thumb": "assets/banners/wheel-b7.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_4-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/wheel-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-wheel-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1435,36 +1510,42 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序5",
-     "thumb": "assets/banners/gacha-b1.webp",
+     "g": "首页",
+     "thumb": "assets/banners/b_0_5-es.webp",
      "warn": "已提需求改图"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序4",
-     "thumb": "assets/banners/gacha-b2.webp",
+     "g": "首页",
+     "thumb": "assets/banners/b_1_4-es.webp",
      "warn": "已提需求改图"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序4",
-     "thumb": "assets/banners/gacha-b3.webp",
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_4-es.webp",
      "warn": "已提需求改图"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序4",
-     "thumb": "assets/banners/gacha-b4.webp",
+     "g": "真人",
+     "thumb": "assets/banners/b_3_4-es.webp",
      "warn": "已提需求改图"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序10",
-     "thumb": "assets/banners/gacha-b5.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_10-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/gacha-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-gacha-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1593,37 +1674,44 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序3",
-     "thumb": "assets/banners/vipup-b1.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_0_3-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序2",
-     "thumb": "assets/banners/vipup-b2.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_1_2-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序2",
-     "thumb": "assets/banners/vipup-b3.webp"
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_2-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序2",
-     "thumb": "assets/banners/vipup-b4.webp"
+     "g": "真人",
+     "thumb": "assets/banners/b_3_2-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序8",
-     "thumb": "assets/banners/vipup-b5.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_8-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序7",
-     "thumb": "assets/banners/vipup-b6.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_7-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/vipup-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-vipup-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1781,12 +1869,14 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序9",
-     "thumb": "assets/banners/vipday-b1.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_9-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/vipday-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-vipday-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1960,37 +2050,45 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序2",
-     "thumb": "assets/banners/vipweek-b1.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_0_2-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序1",
-     "thumb": "assets/banners/vipweek-b2.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_1_1-es.webp",
+     "warn": "西语槽位放的是英文图（已知，暂不改）"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序1",
-     "thumb": "assets/banners/vipweek-b3.webp"
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_1-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序1",
-     "thumb": "assets/banners/vipweek-b4.webp"
+     "g": "真人",
+     "thumb": "assets/banners/b_3_1-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序7",
-     "thumb": "assets/banners/vipweek-b5.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_7-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序6",
-     "thumb": "assets/banners/vipweek-b6.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_6-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/vipweek-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-vipweek-es.webp"
     }
    ],
    "bannerPoint": [
@@ -2157,7 +2255,8 @@ window.BETROIA_DATA = {
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/vipsport-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-vipsport-es.webp"
     }
    ],
    "bannerPoint": [
@@ -2301,37 +2400,44 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "首页 排序4",
-     "thumb": "assets/banners/vipmonth-b1.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_0_4-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "首页·非默认 排序3",
-     "thumb": "assets/banners/vipmonth-b2.webp"
+     "g": "首页",
+     "thumb": "assets/banners/b_1_3-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "休闲首页 排序3",
-     "thumb": "assets/banners/vipmonth-b3.webp"
+     "g": "休闲",
+     "thumb": "assets/banners/b_2_3-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "真人首页 排序3",
-     "thumb": "assets/banners/vipmonth-b4.webp"
+     "g": "真人",
+     "thumb": "assets/banners/b_3_3-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序6",
-     "thumb": "assets/banners/vipmonth-b5.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_6-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序5",
-     "thumb": "assets/banners/vipmonth-b6.webp"
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_5-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/vipmonth-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-vipmonth-es.webp"
     }
    ],
    "bannerPoint": [
@@ -2450,12 +2556,19 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "侧边栏",
-     "place": "侧边栏菜单代理图"
+     "place": "侧边栏菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_agent-es.webp"
     },
     {
      "type": "侧边栏",
-     "place": "体育侧边栏代理邀请"
+     "place": "体育侧边栏代理邀请",
+     "g": "侧边栏",
+     "thumb": "assets/banners/sportside_agent-es.webp"
     }
+   ],
+   "bannerPoint": [
+    "邀请好友赚收益，收益可提现"
    ]
   },
   {
@@ -2533,22 +2646,35 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "iOS 首页 排序1",
-     "thumb": "assets/banners/invite-b1.webp",
+     "g": "iOS",
+     "thumb": "assets/banners/b_5_1-es.webp",
      "warn": "金额待确认"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序8",
-     "thumb": "assets/banners/invite-b2.webp",
+     "g": "iOS",
+     "thumb": "assets/banners/b_6_8-es.webp",
      "warn": "金额待确认"
     },
     {
      "type": "侧边栏",
-     "place": "侧边栏菜单代理图"
+     "place": "侧边栏菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_agent-es.webp"
     },
     {
      "type": "侧边栏",
-     "place": "体育侧边栏代理邀请"
+     "place": "体育侧边栏代理邀请",
+     "g": "侧边栏",
+     "thumb": "assets/banners/sportside_agent-es.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "双向邀请弹窗（已登录）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_invite-es.webp",
+     "warn": "图写「邀请每位最高 MX$37」，网站配置为邀请人 100 MXN，金额待确认"
     }
    ],
    "bannerPoint": [
@@ -2716,21 +2842,34 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序3",
-     "thumb": "assets/banners/chest-b1.webp",
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_3-es.webp",
      "warn": "弹窗标题待确认"
     },
     {
      "type": "侧边栏",
-     "place": "侧边栏菜单代理图"
+     "place": "侧边栏菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_agent-es.webp"
     },
     {
      "type": "侧边栏",
-     "place": "体育侧边栏代理邀请"
+     "place": "体育侧边栏代理邀请",
+     "g": "侧边栏",
+     "thumb": "assets/banners/sportside_agent-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/chest-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-chest-es.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "代理宝箱弹窗（已登录）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_chest-es.webp",
+     "warn": "弹窗图写总额「MX$1,276,360」（23 档宝箱合计），单个宝箱最高 MX$300,000，待确认"
     }
    ],
    "bannerPoint": [
@@ -2788,13 +2927,15 @@ window.BETROIA_DATA = {
     {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序5",
-     "thumb": "assets/banners/sportsdaily-b1.webp",
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_5-es.webp",
      "warn": "图与活动不符，待确认"
     },
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/sportsdaily-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-sportsdaily-es.webp"
     }
    ],
    "bannerPoint": [
@@ -2852,7 +2993,8 @@ window.BETROIA_DATA = {
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/sportscombo-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-sportscombo-es.webp"
     }
    ],
    "bannerPoint": [
@@ -2948,11 +3090,20 @@ window.BETROIA_DATA = {
     {
      "type": "活动页",
      "place": "线下活动列表",
-     "thumb": "assets/banners/jackpot-p1.webp"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-jackpot-es.webp"
     },
     {
      "type": "其他",
-     "place": "首页竞标赛组件"
+     "place": "首页竞标赛组件",
+     "g": "首页",
+     "miss": 1
+    },
+    {
+     "type": "弹窗",
+     "place": "TADA JACKPOT 弹窗（已登录 / 未登录）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_jackpot-es.webp"
     }
    ],
    "bannerPoint": [
@@ -6150,5 +6301,1298 @@ window.BETROIA_DATA = {
    "打码按倍数计算"
   ],
   "text": "文中所有时间均为墨西哥时间（标注「墨西哥时间」），金额单位为 MXN。「打码 N 倍」指领取奖励后需完成奖励金额 × N 的有效投注。「0 时」指墨西哥时间 0 点。"
- }
+ },
+ "bannerCards": [
+  {
+   "id": "b_4_1",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 1,
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/b_4_1-es.webp",
+   "en": "assets/banners/b_4_1-en.webp"
+  },
+  {
+   "id": "b_4_2",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 2,
+   "as": [
+    "cycle7"
+   ],
+   "pt": {
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/b_4_2-es.webp",
+   "en": "assets/banners/b_4_2-en.webp"
+  },
+  {
+   "id": "b_4_3",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 3,
+   "as": [
+    "chest"
+   ],
+   "pt": {
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+   },
+   "es": "assets/banners/b_4_3-es.webp",
+   "en": "assets/banners/b_4_3-en.webp",
+   "w": {
+    "chest": "弹窗标题待确认"
+   }
+  },
+  {
+   "id": "b_4_4",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 4,
+   "as": [
+    "dailyloss"
+   ],
+   "pt": {
+    "dailyloss": "前一日亏损返固定 3–250 MXN"
+   },
+   "es": "assets/banners/b_4_4-es.webp",
+   "en": "assets/banners/b_4_4-en.webp",
+   "w": {
+    "dailyloss": "图与活动不符，待确认"
+   }
+  },
+  {
+   "id": "b_4_5",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 5,
+   "as": [
+    "sportsdaily"
+   ],
+   "pt": {
+    "sportsdaily": "指定投注赔率 +5%"
+   },
+   "es": "assets/banners/b_4_5-es.webp",
+   "en": "assets/banners/b_4_5-en.webp",
+   "w": {
+    "sportsdaily": "图与活动不符，待确认"
+   }
+  },
+  {
+   "id": "b_4_6",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页·非默认",
+   "so": 6,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_4_6-es.webp",
+   "en": "assets/banners/b_4_6-en.webp"
+  },
+  {
+   "id": "b_6_2",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 2,
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/b_6_2-es.webp",
+   "en": "assets/banners/b_6_2-en.webp",
+   "w": {
+    "firstdep": "跳转活动待确认"
+   }
+  },
+  {
+   "id": "b_6_3",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 3,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_6_3-es.webp",
+   "en": "assets/banners/b_6_3-en.webp"
+  },
+  {
+   "id": "b_6_4",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 4,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_6_4-es.webp",
+   "en": "assets/banners/b_6_4-en.webp"
+  },
+  {
+   "id": "b_6_5",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 5,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_6_5-es.webp",
+   "en": "assets/banners/b_6_5-en.webp"
+  },
+  {
+   "id": "b_6_6",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 6,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_6_6-es.webp",
+   "en": "assets/banners/b_6_6-en.webp"
+  },
+  {
+   "id": "b_6_7",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 7,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_6_7-es.webp",
+   "en": "assets/banners/b_6_7-en.webp"
+  },
+  {
+   "id": "b_6_8",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS Casino",
+   "so": 8,
+   "as": [
+    "invite"
+   ],
+   "pt": {
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
+   },
+   "es": "assets/banners/b_6_8-es.webp",
+   "en": "assets/banners/b_6_8-en.webp",
+   "w": {
+    "invite": "金额待确认"
+   }
+  },
+  {
+   "id": "b_5_1",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 1,
+   "as": [
+    "invite"
+   ],
+   "pt": {
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
+   },
+   "es": "assets/banners/b_5_1-es.webp",
+   "en": "assets/banners/b_5_1-en.webp",
+   "w": {
+    "invite": "金额待确认"
+   }
+  },
+  {
+   "id": "b_5_3",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 3,
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/b_5_3-es.webp",
+   "en": "assets/banners/b_5_3-en.webp",
+   "w": {
+    "firstdep": "跳转活动待确认"
+   }
+  },
+  {
+   "id": "b_5_4",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 4,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_5_4-es.webp",
+   "en": "assets/banners/b_5_4-en.webp"
+  },
+  {
+   "id": "b_5_5",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 5,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_5_5-es.webp",
+   "en": "assets/banners/b_5_5-en.webp"
+  },
+  {
+   "id": "b_5_6",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 6,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_5_6-es.webp",
+   "en": "assets/banners/b_5_6-en.webp"
+  },
+  {
+   "id": "b_5_7",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 7,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_5_7-es.webp",
+   "en": "assets/banners/b_5_7-en.webp"
+  },
+  {
+   "id": "b_5_8",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 8,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_5_8-es.webp",
+   "en": "assets/banners/b_5_8-en.webp"
+  },
+  {
+   "id": "b_5_9",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 9,
+   "as": [
+    "vipday"
+   ],
+   "pt": {
+    "vipday": "老虎机日投注返利 0.20%–1.00%，最高 MX$10,000"
+   },
+   "es": "assets/banners/b_5_9-es.webp",
+   "en": "assets/banners/b_5_9-en.webp"
+  },
+  {
+   "id": "b_5_10",
+   "g": "iOS",
+   "t": "首页轮播",
+   "pg": "iOS 首页",
+   "so": 10,
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/b_5_10-es.webp",
+   "en": "assets/banners/b_5_10-en.webp"
+  },
+  {
+   "id": "theme_newbie",
+   "g": "主题页",
+   "t": "主题页",
+   "pg": "新人活动集中展示页",
+   "as": [
+    "app",
+    "signin7",
+    "newloss",
+    "cycle7",
+    "firstdep"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN",
+    "signin7": "新人前 7 天每日签到领奖",
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环",
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/theme_newbie-es.webp",
+   "en": "assets/banners/theme_newbie-en.webp",
+   "w": {
+    "cycle7": "主题页子活动 5 的语言放反了：西语栏写「100+ FREE SPINS」、英语栏写「MÁS DE 100 GIROS GRATIS」；简介写每天 MX$1 得 10 次免费旋转，现行是每天 5 次，待确认"
+   },
+   "sub": {
+    "app": {
+     "es": "assets/banners/theme_newbie-sub-app-es.webp",
+     "en": "assets/banners/theme_newbie-sub-app-en.webp",
+     "te": "DESCARGA Y RECIBE MXN$5",
+     "tn": "DOWNLOAD & GET MXN$5"
+    },
+    "firstdep": {
+     "es": "assets/banners/theme_newbie-sub-firstdep-es.webp",
+     "en": "assets/banners/theme_newbie-sub-firstdep-en.webp",
+     "te": "HASTA 50% DE BONO",
+     "tn": "GET UP TO 50% BONUS"
+    },
+    "signin7": {
+     "es": "assets/banners/theme_newbie-sub-signin7-es.webp",
+     "en": "assets/banners/theme_newbie-sub-signin7-en.webp",
+     "te": "7 DÍAS DE RECOMPENSAS",
+     "tn": "7 DAYS OF REWARDS"
+    },
+    "newloss": {
+     "es": "assets/banners/theme_newbie-sub-newloss-es.webp",
+     "en": "assets/banners/theme_newbie-sub-newloss-en.webp",
+     "te": "10% DE CASHBACK DIARIO",
+     "tn": "10% DAILY CASHBACK"
+    },
+    "cycle7": {
+     "es": "assets/banners/theme_newbie-sub-cycle7-es.webp",
+     "en": "assets/banners/theme_newbie-sub-cycle7-en.webp",
+     "te": "100+ FREE SPINS",
+     "tn": "MÁS DE 100 GIROS GRATIS"
+    }
+   }
+  },
+  {
+   "id": "b_2_1",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 1,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_2_1-es.webp",
+   "en": "assets/banners/b_2_1-en.webp"
+  },
+  {
+   "id": "b_2_2",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 2,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_2_2-es.webp",
+   "en": "assets/banners/b_2_2-en.webp"
+  },
+  {
+   "id": "b_2_3",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 3,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_2_3-es.webp",
+   "en": "assets/banners/b_2_3-en.webp"
+  },
+  {
+   "id": "b_2_4",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 4,
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/b_2_4-es.webp",
+   "en": "assets/banners/b_2_4-en.webp",
+   "w": {
+    "gacha": "已提需求改图"
+   }
+  },
+  {
+   "id": "b_2_5",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 5,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_2_5-es.webp",
+   "en": "assets/banners/b_2_5-en.webp"
+  },
+  {
+   "id": "b_2_6",
+   "g": "休闲",
+   "t": "首页轮播",
+   "pg": "休闲首页",
+   "so": 6,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_2_6-es.webp",
+   "en": "assets/banners/b_2_6-en.webp"
+  },
+  {
+   "id": "sportside_agent",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "体育侧边菜单栏",
+   "so": 0,
+   "as": [
+    "agent",
+    "invite",
+    "chest"
+   ],
+   "pt": {
+    "agent": "邀请好友赚收益，收益可提现",
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN",
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+   },
+   "es": "assets/banners/sportside_agent-es.webp",
+   "en": "assets/banners/sportside_agent-en.webp"
+  },
+  {
+   "id": "sportside_dl",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "体育侧边菜单栏",
+   "so": 0,
+   "as": [
+    "app"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN"
+   },
+   "es": "assets/banners/sportside_dl-es.webp",
+   "en": "assets/banners/sportside_dl-en.webp"
+  },
+  {
+   "id": "side_agent",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏",
+   "so": 0,
+   "as": [
+    "agent",
+    "invite",
+    "chest"
+   ],
+   "pt": {
+    "agent": "邀请好友赚收益，收益可提现",
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN",
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+   },
+   "es": "assets/banners/side_agent-es.webp",
+   "en": "assets/banners/side_agent-en.webp"
+  },
+  {
+   "id": "side_dl",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏",
+   "so": 0,
+   "as": [
+    "app"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN"
+   },
+   "es": "assets/banners/side_dl-es.webp",
+   "en": "assets/banners/side_dl-en.webp"
+  },
+  {
+   "id": "res_depbanner",
+   "g": "弹窗",
+   "t": "图片资源",
+   "pg": "充值弹窗",
+   "pl": "充值弹窗 Banner（默认 / 未充值）",
+   "as": [],
+   "es": "assets/banners/res_depbanner-es.webp",
+   "en": "assets/banners/res_depbanner-en.webp",
+   "wc": "图写「最高 50% CASHBACK」，与现行返现活动对不上，待确认",
+   "hint": "图片资源管理「充值弹窗Banner图」，两张图都写 UP TO 50% CASHBACK，对应活动待确认"
+  },
+  {
+   "id": "pop_firstdep_L0",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "数数弹窗·已登录",
+   "so": 4,
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/pop_firstdep_L0-es.webp",
+   "en": "assets/banners/pop_firstdep_L0-en.webp"
+  },
+  {
+   "id": "res_firstvisit",
+   "g": "弹窗",
+   "t": "图片资源",
+   "pg": "未登录首次访问弹窗",
+   "pl": "未登录首次访问弹窗",
+   "as": [],
+   "es": "assets/banners/res_firstvisit-es.webp",
+   "en": "assets/banners/res_firstvisit-en.webp",
+   "hint": "图片资源管理「未登录首次访问弹窗」，内容为 TRUSTED ENTERTAINMENT，不是活动"
+  },
+  {
+   "id": "pop_agg_login",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [
+    "app",
+    "signin7",
+    "newloss",
+    "cycle7"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN",
+    "signin7": "新人前 7 天每日签到领奖",
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/pop_agg_login-es.webp",
+   "en": "assets/banners/pop_agg_login-en.webp"
+  },
+  {
+   "id": "pop_chest",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [
+    "chest"
+   ],
+   "pt": {
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+   },
+   "es": "assets/banners/pop_chest-es.webp",
+   "en": "assets/banners/pop_chest-en.webp",
+   "w": {
+    "chest": "弹窗图写总额「MX$1,276,360」（23 档宝箱合计），单个宝箱最高 MX$300,000，待确认"
+   }
+  },
+  {
+   "id": "pop_invite",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录",
+   "as": [
+    "invite"
+   ],
+   "pt": {
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
+   },
+   "es": "assets/banners/pop_invite-es.webp",
+   "en": "assets/banners/pop_invite-en.webp",
+   "w": {
+    "invite": "图写「邀请每位最高 MX$37」，网站配置为邀请人 100 MXN，金额待确认"
+   }
+  },
+  {
+   "id": "pop_cycle7",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录 + 未登录",
+   "as": [
+    "cycle7"
+   ],
+   "pt": {
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/pop_cycle7-es.webp",
+   "en": "assets/banners/pop_cycle7-en.webp",
+   "w": {
+    "cycle7": "弹窗图写「7日注册奖励 / 仅需下注 MX$1 / 10 次免费旋转」，现行循环七日签到是每天 5 次免费旋转，图文与活动不符，待确认"
+   }
+  },
+  {
+   "id": "pop_jackpot",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·已登录 + 未登录",
+   "as": [
+    "jackpot"
+   ],
+   "pt": {
+    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+   },
+   "es": "assets/banners/pop_jackpot-es.webp",
+   "en": "assets/banners/pop_jackpot-en.webp"
+  },
+  {
+   "id": "pop_newbie_nologin",
+   "g": "弹窗",
+   "t": "弹窗",
+   "pg": "系统弹窗·未登录",
+   "as": [
+    "app",
+    "signin7",
+    "newloss",
+    "cycle7"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN",
+    "signin7": "新人前 7 天每日签到领奖",
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/pop_newbie_nologin-es.webp",
+   "en": "assets/banners/pop_newbie_nologin-en.webp"
+  },
+  {
+   "id": "res_vipguest",
+   "g": "注册登录",
+   "t": "图片资源",
+   "pg": "VIP未登录页",
+   "pl": "VIP 未登录页头图",
+   "as": [],
+   "es": "assets/banners/res_vipguest-es.webp",
+   "en": "assets/banners/res_vipguest-en.webp",
+   "hint": "图片资源管理「VIP未登录」，图里无文字、不分语言（西语英语用同一张），可能与 VIP 系列活动相关，待确认"
+  },
+  {
+   "id": "res_download",
+   "g": "注册登录",
+   "t": "图片资源",
+   "pg": "下载页",
+   "pl": "下载页头图",
+   "as": [],
+   "es": "assets/banners/res_download-es.webp",
+   "hint": "图片资源管理「下载页」，后台只有西语版，可能与 APP下载登录奖励相关，待确认"
+  },
+  {
+   "id": "res_register",
+   "g": "注册登录",
+   "t": "图片资源",
+   "pg": "注册页",
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/res_register-es.webp",
+   "en": "assets/banners/res_register-en.webp"
+  },
+  {
+   "id": "res_login",
+   "g": "注册登录",
+   "t": "图片资源",
+   "pg": "登录页",
+   "pl": "登录页图",
+   "as": [],
+   "es": "assets/banners/res_login-es.webp",
+   "en": "assets/banners/res_login-en.webp",
+   "hint": "图片资源管理「登录页」，内容为首存 50%，对应活动待确认（与注册页图同款）"
+  },
+  {
+   "id": "res_float",
+   "g": "浮标",
+   "t": "图片资源",
+   "pg": "注册页浮标",
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/res_float-es.webp",
+   "en": "assets/banners/res_float-en.webp"
+  },
+  {
+   "id": "b_3_1",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 1,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_3_1-es.webp",
+   "en": "assets/banners/b_3_1-en.webp"
+  },
+  {
+   "id": "b_3_2",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 2,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_3_2-es.webp",
+   "en": "assets/banners/b_3_2-en.webp"
+  },
+  {
+   "id": "b_3_3",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 3,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_3_3-es.webp",
+   "en": "assets/banners/b_3_3-en.webp"
+  },
+  {
+   "id": "b_3_4",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 4,
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/b_3_4-es.webp",
+   "en": "assets/banners/b_3_4-en.webp",
+   "w": {
+    "gacha": "已提需求改图"
+   }
+  },
+  {
+   "id": "b_3_5",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 5,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_3_5-es.webp",
+   "en": "assets/banners/b_3_5-en.webp"
+  },
+  {
+   "id": "b_3_6",
+   "g": "真人",
+   "t": "首页轮播",
+   "pg": "真人首页",
+   "so": 6,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_3_6-es.webp",
+   "en": "assets/banners/b_3_6-en.webp"
+  },
+  {
+   "id": "off-sportsdaily",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "sportsdaily"
+   ],
+   "pt": {
+    "sportsdaily": "指定投注赔率 +5%"
+   },
+   "es": "assets/banners/off-sportsdaily-es.webp",
+   "en": "assets/banners/off-sportsdaily-en.webp"
+  },
+  {
+   "id": "off-sportscombo",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "sportscombo"
+   ],
+   "pt": {
+    "sportscombo": "串关赔率最高 +50%"
+   },
+   "es": "assets/banners/off-sportscombo-es.webp",
+   "en": "assets/banners/off-sportscombo-en.webp"
+  },
+  {
+   "id": "off-wheel",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/off-wheel-es.webp",
+   "en": "assets/banners/off-wheel-en.webp"
+  },
+  {
+   "id": "off-vipday",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "vipday"
+   ],
+   "pt": {
+    "vipday": "老虎机日投注返利 0.20%–1.00%，最高 MX$10,000"
+   },
+   "es": "assets/banners/off-vipday-es.webp",
+   "en": "assets/banners/off-vipday-en.webp"
+  },
+  {
+   "id": "off-signin7",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/off-signin7-es.webp",
+   "en": "assets/banners/off-signin7-en.webp"
+  },
+  {
+   "id": "off-vipmonth",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/off-vipmonth-es.webp",
+   "en": "assets/banners/off-vipmonth-en.webp"
+  },
+  {
+   "id": "off-vipweek",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/off-vipweek-es.webp",
+   "en": "assets/banners/off-vipweek-en.webp"
+  },
+  {
+   "id": "off-vipup",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/off-vipup-es.webp",
+   "en": "assets/banners/off-vipup-en.webp"
+  },
+  {
+   "id": "off-chest",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "chest"
+   ],
+   "pt": {
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+   },
+   "es": "assets/banners/off-chest-es.webp",
+   "en": "assets/banners/off-chest-en.webp"
+  },
+  {
+   "id": "off-jackpot",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "jackpot"
+   ],
+   "pt": {
+    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+   },
+   "es": "assets/banners/off-jackpot-es.webp",
+   "en": "assets/banners/off-jackpot-en.webp"
+  },
+  {
+   "id": "off-dailyloss",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "dailyloss"
+   ],
+   "pt": {
+    "dailyloss": "前一日亏损返固定 3–250 MXN"
+   },
+   "es": "assets/banners/off-dailyloss-es.webp",
+   "en": "assets/banners/off-dailyloss-en.webp"
+  },
+  {
+   "id": "off-vipsport",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "vipsport"
+   ],
+   "pt": {
+    "vipsport": "体育上周投注按 VIP 等级返 1%–2%"
+   },
+   "es": "assets/banners/off-vipsport-es.webp",
+   "en": "assets/banners/off-vipsport-en.webp"
+  },
+  {
+   "id": "off-newloss",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "newloss"
+   ],
+   "pt": {
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN"
+   },
+   "es": "assets/banners/off-newloss-es.webp",
+   "en": "assets/banners/off-newloss-en.webp"
+  },
+  {
+   "id": "off-cycle7",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "cycle7"
+   ],
+   "pt": {
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/off-cycle7-es.webp",
+   "en": "assets/banners/off-cycle7-en.webp"
+  },
+  {
+   "id": "off-gacha",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/off-gacha-es.webp",
+   "en": "assets/banners/off-gacha-en.webp"
+  },
+  {
+   "id": "off-firstdep",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/off-firstdep-es.webp",
+   "en": "assets/banners/off-firstdep-en.webp"
+  },
+  {
+   "id": "b_0_2",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 2,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_0_2-es.webp",
+   "en": "assets/banners/b_0_2-en.webp"
+  },
+  {
+   "id": "b_0_3",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 3,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_0_3-es.webp",
+   "en": "assets/banners/b_0_3-en.webp"
+  },
+  {
+   "id": "b_0_4",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 4,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_0_4-es.webp",
+   "en": "assets/banners/b_0_4-en.webp"
+  },
+  {
+   "id": "b_0_5",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 5,
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/b_0_5-es.webp",
+   "en": "assets/banners/b_0_5-en.webp",
+   "w": {
+    "gacha": "已提需求改图"
+   }
+  },
+  {
+   "id": "b_0_6",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 6,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_0_6-es.webp",
+   "en": "assets/banners/b_0_6-en.webp"
+  },
+  {
+   "id": "b_0_7",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 7,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_0_7-es.webp",
+   "en": "assets/banners/b_0_7-en.webp"
+  },
+  {
+   "id": "b_1_1",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 1,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/b_1_1-es.webp",
+   "en": "assets/banners/b_1_1-en.webp",
+   "w": {
+    "vipweek": "西语槽位放的是英文图（已知，暂不改）"
+   }
+  },
+  {
+   "id": "b_1_2",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 2,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/b_1_2-es.webp",
+   "en": "assets/banners/b_1_2-en.webp"
+  },
+  {
+   "id": "b_1_3",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 3,
+   "as": [
+    "vipmonth"
+   ],
+   "pt": {
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+   },
+   "es": "assets/banners/b_1_3-es.webp",
+   "en": "assets/banners/b_1_3-en.webp"
+  },
+  {
+   "id": "b_1_4",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 4,
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/b_1_4-es.webp",
+   "en": "assets/banners/b_1_4-en.webp",
+   "w": {
+    "gacha": "已提需求改图"
+   }
+  },
+  {
+   "id": "b_1_5",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 5,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/b_1_5-es.webp",
+   "en": "assets/banners/b_1_5-en.webp"
+  },
+  {
+   "id": "b_1_6",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页·非默认",
+   "so": 6,
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/b_1_6-es.webp",
+   "en": "assets/banners/b_1_6-en.webp"
+  },
+  {
+   "id": "home_competition",
+   "g": "首页",
+   "t": "其他",
+   "pg": "首页竞标赛组件",
+   "as": [
+    "jackpot"
+   ],
+   "pt": {
+    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+   },
+   "miss": 1
+  }
+ ]
 };

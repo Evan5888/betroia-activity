@@ -618,6 +618,66 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 .expo .bp{border-top:1px dashed #e2e8f0;padding-top:10px;margin-top:4px;font-size:14px;font-weight:600;color:#0f172a;line-height:1.55}
 .expo .bp small{display:block;font-weight:500;font-size:12.5px;color:#b45309;margin-top:3px}
 @media (max-width:640px){.expo .bp{border-top:0;padding-top:0;margin-top:0}.expo .ek2{padding-top:10px}.ptag:has(.pw){flex-wrap:wrap;row-gap:4px}.ptag:has(.pw)::after{content:"";flex-basis:100%;order:1}.ptag .pw{order:2}}
+
+/* Banner 曝光 */
+body[data-view=ban] #overview,body[data-view=ban] #activities,body[data-view=ban] #log{display:none}
+body:not([data-view=ban]) #banners{display:none}
+#banners{padding-top:28px}
+.bx-tool{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding:0 0 16px;border-bottom:1px solid var(--line2)}
+.bx-tool .srch{flex:0 1 auto}
+.bx-tool .srch select{width:auto;min-width:220px;max-width:340px}
+.bx-lead{margin:12px 0 0;color:var(--faint);font-size:13px}
+.bx-grp{margin-top:34px}
+.bx-sub{margin:18px 0 10px;font-size:13px;font-weight:700;color:var(--dim);display:flex;align-items:center;gap:8px}
+.bx-sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.bx-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px;margin-top:14px}
+.bx-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.bx-imgs{display:flex;gap:8px}
+.bx-imgs figure{margin:0;flex:0 1 calc(50% - 4px);min-width:0}
+.bx-imgs img,.bx-ph{display:block;width:100%;border-radius:8px;border:1px solid rgba(15,23,42,.08);background:#eef2f7}
+.bx-imgs img{cursor:zoom-in;height:auto;max-height:260px;object-fit:contain;object-position:left top;background:#f1f5f9}
+.bx-ph{aspect-ratio:240/105}
+.bx-imgs figcaption{font-size:11.5px;color:var(--faint);margin-top:3px;font-weight:600}
+.bx-ph{display:flex;align-items:center;justify-content:center;border:1px dashed var(--line2);background:var(--sunk);color:var(--faint);font-size:13px;font-weight:600}
+.bx-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px}
+.bx-card .ptag{padding:4px 10px}
+.bx-card .pw{font-size:11.5px;font-weight:600;color:#b45309;background:#fff7e6;border:1px solid #f5d39a;border-radius:5px;padding:1px 6px;line-height:1.5}
+.bx-pl{font-size:12.5px;color:var(--faint);margin-top:-6px}
+.bx-hint{font-size:12.5px;color:var(--faint);line-height:1.5}
+.bx-none{font-size:15px;font-weight:700;color:var(--dim)}
+.bx-s2{display:flex;align-items:center;gap:6px;margin:5px 0 3px;font-size:12px;color:var(--dim);line-height:1.35;flex-wrap:wrap}
+.bx-s2 img{width:34px;height:34px;border-radius:6px;object-fit:cover;border:1px solid rgba(15,23,42,.08);flex:none}
+.bx-s2 b{font-weight:600;color:var(--faint)}
+.bx-aw{margin-top:5px}
+.ptag .pph{width:62px;height:28px;display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px dashed var(--line2);background:var(--sunk);border-radius:5px;font-size:10px;color:var(--faint);font-weight:600;white-space:nowrap}
+.ptag .pw.lw{flex-basis:100%;white-space:normal;line-height:1.5}
+.ptag:has(.pw.lw){flex-wrap:wrap;max-width:100%}
+.bx-acts{display:flex;flex-direction:column;gap:8px}
+.bx-an{appearance:none;border:0;background:none;padding:0;text-align:left;cursor:pointer;font-size:15px;font-weight:700;color:var(--long);text-decoration:none}
+.bx-an:hover{text-decoration:underline}
+.bx-pt{font-size:13.5px;color:var(--ink);line-height:1.55;margin-top:1px}
+.bx-pt.no{color:var(--faint)}
+.bx-pt b{font-weight:600;color:var(--faint);margin-right:6px;font-size:12.5px}
+.bx-mwrap{margin-top:16px;overflow-x:auto;border:1px solid var(--line);border-radius:var(--r2);background:var(--card)}
+.bx-m{border-collapse:separate;border-spacing:0;width:100%;min-width:1480px}
+.bx-m th,.bx-m td{border-bottom:1px solid var(--line);padding:8px 3px;text-align:center;vertical-align:middle}
+.bx-m thead th{background:var(--sunk);font-size:12.5px;color:var(--dim);font-weight:700;padding:10px 3px;line-height:1.35}
+.bx-m thead th.gp{color:var(--long)}.bx-m thead th.go{color:var(--ok)}
+.bx-m tbody th{text-align:left;padding:10px 12px;width:150px;min-width:140px;position:sticky;left:0;background:var(--card);z-index:1;font-weight:400}
+.bx-m thead th:first-child{text-align:left;padding-left:12px;position:sticky;left:0;z-index:2}
+.bx-m td{width:96px;min-width:96px}
+.bx-m td img{display:block;width:92px;height:42px;object-fit:cover;border-radius:6px;border:1px solid rgba(15,23,42,.08);margin:0 auto}
+.bx-m td.emp{color:#cbd5e1}
+.bx-m .s{font-size:12px;font-weight:700;color:#1e293b;margin-top:4px}
+.bx-m .pw{display:inline-block;margin-top:3px;font-size:10.5px;font-weight:600;color:#b45309;background:#fff7e6;border:1px solid #f5d39a;border-radius:4px;padding:0 4px;line-height:1.5}
+.bx-m td.pt{text-align:left;min-width:180px;font-size:13px;font-weight:600;padding:8px 12px;line-height:1.5}
+.bx-m td.pt small{display:block;color:#b45309;font-weight:500;font-size:11.5px}
+.bx-m tbody tr:last-child th,.bx-m tbody tr:last-child td{border-bottom:0}
+.bx-m .n{font-size:14px;font-weight:700}
+.bx-m .c{font-size:11.5px;color:var(--faint);margin-top:2px}
+.bx-m .bx-mph{width:92px;height:42px;margin:0 auto;font-size:11px;border-radius:6px;aspect-ratio:auto}
+.bx-empty{margin:30px 0;color:var(--faint)}
+@media (max-width:640px){.bx-list{grid-template-columns:1fr}.bx-tool .srch{flex:1 1 100%}.bx-tool .srch select{width:100%;max-width:none}}
 </style>
 </head>
 <body data-view="sum">
@@ -627,6 +687,7 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
     <a href="#overview" data-s="sum">活动汇总</a>
     <a href="#activities" data-s="act">活动明细</a>
     <a href="#log" data-s="log">变更记录</a>
+    <a href="#banners" data-s="ban">Banner 曝光</a>
   </nav>
 </div></div>
 <main>
@@ -640,6 +701,7 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
     <p class="hint">点一行展开该活动的完整档位、打码和门槛；「—」表示这一项没有数据。</p>
   </section>
   <section class="card" id="log"></section>
+  <section id="banners" aria-label="Banner 曝光"></section>
   <footer class="foot" id="foot"></footer>
 </main>
 <div class="lb" id="lb" role="dialog" aria-label="图片预览"><img alt=""></div>
@@ -728,7 +790,7 @@ function expo(a) {
   const ps = a.exposure || [], key = t => (EXPO_T.find(x => x[0] === t) || [, 'other'])[1];
   const order = t => { const i = EXPO_T.findIndex(x => x[0] === t); return i < 0 ? EXPO_T.length : i; };
   const tags = ps.map((p, i) => ({ ...p, i })).sort((x, y) => order(x.type) - order(y.type) || x.i - y.i)
-    .map(p => { const k = key(p.type); return '<span class="ptag pt-' + k + (p.thumb ? ' th' : '') + '">' + (p.thumb ? '<img class="pth" src="' + esc(p.thumb) + '" alt="" loading="lazy">' : '<svg viewBox="0 0 16 16" aria-hidden="true">' + EXPO_I[k] + '</svg>') + '<i>' + esc(p.type) + '</i>' + esc(p.place) + (p.warn ? '<span class="pw">' + esc(p.warn) + '</span>' : '') + '</span>'; }).join('');
+    .map(p => { const k = key(p.type); return '<span class="ptag pt-' + k + (p.thumb || p.miss ? ' th' : '') + '">' + (p.thumb ? '<img class="pth" src="' + esc(p.thumb) + '" alt="" loading="lazy">' : p.miss ? '<span class="pph">图片待补</span>' : '<svg viewBox="0 0 16 16" aria-hidden="true">' + EXPO_I[k] + '</svg>') + '<i>' + esc(p.type) + '</i>' + esc(p.place) + (p.warn ? '<span class="pw' + (p.warn.length > 14 ? ' lw' : '') + '">' + esc(p.warn) + '</span>' : '') + '</span>'; }).join('');
   const bp = a.bannerPoint ? '<div class="ek ek2">Banner 卖点</div><div class="bp">' + esc(a.bannerPoint[0]) + (a.bannerPoint[1] ? '<small>' + esc(a.bannerPoint[1]) + '</small>' : '') + '</div>' : '';
   return '<div class="expo"><div class="ek">曝光位置</div><div class="ev">' + (tags || '<span class="none">暂无</span>') + '</div>' + bp + '</div>';
 }
@@ -970,6 +1032,89 @@ function renderLog() {
     '<div class="chips" role="group" aria-label="类型"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip' + ({ 上线: ' ty-new', 更新: ' ty-up', 下线: ' ty-off' }[t] || '') + '" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div></div></div><div id="logbody"></div>';
   renderLogBody();
 }
+/* ---------- Banner 曝光（按页面看 / 按活动看） ---------- */
+const BX_GROUPS = ['首页', '休闲', '真人', 'Casino', 'iOS', '侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
+const BX_PAGES = ['首页', '首页·非默认', '休闲首页', '真人首页', 'Casino首页·非默认', 'iOS 首页', 'iOS Casino'];
+const BX_GCOLS = ['侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
+const BS = { view: 'page', act: '' };
+const BXC = (D.bannerCards || []);
+const bxKey = t => (EXPO_T.find(x => x[0] === t) || [, 'other'])[1];
+const bxPg = e => e.place.replace(/\s*排序\d+$/, '');
+const bxShort = w => w.length > 14 ? '待确认' : w;
+function bxCards() {
+  const arr = BXC.map((c, i) => ({ ...c, i }));
+  const gi = c => { const k = BX_GROUPS.indexOf(c.g); return k < 0 ? 99 : k; };
+  const key = c => c.g === '首页' ? (c.t === '首页轮播' ? BX_PAGES.indexOf(c.pg) : 50) : (c.t === '首页轮播' ? Math.max(0, BX_PAGES.indexOf(c.pg)) : 0);
+  arr.sort((x, y) => gi(x) - gi(y) || key(x) - key(y) || (x.t === '首页轮播' && y.t === '首页轮播' ? (x.so || 0) - (y.so || 0) : 0) || x.i - y.i);
+  return arr;
+}
+function bxImgs(c) {
+  const f = (src, lab) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption>' + lab + '</figcaption></figure>';
+  if (!c.es && !c.en) return '<div class="bx-imgs"><figure><div class="bx-ph">图片待补</div></figure></div>';
+  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语') : '') + (c.en ? f(c.en, 'EN 英语') : '') + '</div>';
+}
+function bxCard(c) {
+  const k = bxKey(c.t), multi = c.as.length > 1;
+  const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
+  const bd = w => '<span class="pw">' + esc(w) + '</span>';
+  let badges = '';
+  if (!c.as.length) badges += bd('对应活动待确认');
+  if (c.wc) badges += bd(c.wc);
+  if (!multi) badges += Object.values(c.w || {}).filter((v, i, r) => r.indexOf(v) === i).map(bd).join('');
+  const sub = id => { const s = (c.sub || {})[id]; if (!s) return ''; return '<div class="bx-s2">' + (s.es ? '<img src="' + esc(s.es) + '" alt="" loading="lazy">' : '') + (s.en ? '<img src="' + esc(s.en) + '" alt="" loading="lazy">' : '') + '<span><b>子活动</b> ' + esc(s.te || '') + (s.tn && s.tn !== s.te ? ' / ' + esc(s.tn) : '') + '</span></div>'; };
+  const acts = c.as.length ? c.as.filter(id => BY[id]).map(id => '<div><a class="bx-an" href="#a-' + id + '" data-act="goto" data-v="' + id + '" title="在活动明细中查看">' + esc(BY[id].name) + '</a>' + sub(id) +
+    '<div class="bx-pt' + ((c.pt || {})[id] ? '' : ' no') + '"><b>卖点</b>' + esc((c.pt || {})[id] || '—') + '</div>' +
+    (multi && (c.w || {})[id] ? '<div class="bx-aw">' + bd(c.w[id]) + '</div>' : '') + '</div>').join('')
+    : '<div class="bx-none">未对应活动</div>' + (c.hint ? '<div class="bx-hint">' + esc(c.hint) + '</div>' : '');
+  return '<article class="bx-card">' + bxImgs(c) + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
+}
+const bxHas = c => !BS.act || (BS.act === '_none' ? !c.as.length : c.as.indexOf(BS.act) >= 0);
+function bxByPage() {
+  const cards = bxCards().filter(bxHas);
+  const used = BX_GROUPS.filter(g => cards.some(c => c.g === g));
+  if (!used.length) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
+  return used.map(g => {
+    const cs = cards.filter(c => c.g === g), pages = [...new Set(cs.map(c => c.pg))];
+    const body = pages.length > 1 && ['首页', '休闲', '真人', 'Casino', 'iOS'].indexOf(g) >= 0
+      ? pages.map(pg => '<div class="bx-sub">' + esc(pg) + '</div><div class="bx-list" style="margin-top:0">' + cs.filter(c => c.pg === pg).map(bxCard).join('') + '</div>').join('')
+      : '<div class="bx-list">' + cs.map(bxCard).join('') + '</div>';
+    return '<section class="bx-grp" id="bx-' + BX_GROUPS.indexOf(g) + '"><div class="dh"><h2>' + esc(g) + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + cs.length + '</span></h2></div>' + body + '</section>';
+  }).join('');
+}
+function bxMatrix() {
+  const rows = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length && (!BS.act || a.id === BS.act));
+  const loose = BS.act && BS.act !== '_none' ? [] : BXC.filter(c => !c.as.length);
+  if (!rows.length && !(BS.act === '_none' || !BS.act)) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
+  const ph = '<div class="bx-ph bx-mph">图片待补</div>';
+  const cell = (items, lab) => {
+    if (!items.length) return '<td class="emp">—</td>';
+    const first = items.find(x => x.img) || items[0], ws = [...new Set(items.map(x => x.w).filter(Boolean))];
+    return '<td>' + (first.img ? '<img src="' + esc(first.img) + '" alt="" loading="lazy">' : ph) + '<div class="s">' + lab(items) + '</div>' + ws.map(w => '<span class="pw" title="' + esc(w) + '">' + esc(bxShort(w)) + '</span>').join('') + '</td>';
+  };
+  const colsFor = items => BX_PAGES.map(pg => cell(items.filter(x => x.t === '首页轮播' && x.pg === pg || (pg === '首页' && x.t !== '首页轮播' && x.g === '首页')), l => l.length === 1 && l[0].t === '首页轮播' ? '排序 ' + l[0].so : l.length === 1 ? '组件' : l.length + ' 处'))
+    .concat(BX_GCOLS.map(g => cell(items.filter(x => x.t !== '首页轮播' && x.g === g), l => g === '线下活动列表' ? '已上架' : l.length + ' 处')));
+  const body = rows.map(a => {
+    const n = (a.exposure || []).filter(e => e.type === '首页轮播').length, pt = a.bannerPoint;
+    const items = (a.exposure || []).map(e => ({ t: e.type, g: e.g, pg: e.type === '首页轮播' ? bxPg(e) : '', so: (e.place.match(/排序(\d+)$/) || [])[1], img: e.thumb, w: e.warn }));
+    return '<tr><th scope="row"><a class="bx-an n" href="#a-' + a.id + '" data-act="goto" data-v="' + a.id + '">' + esc(a.name) + '</a><div class="c">' + esc(a.cat) + ' · ' + (a.exposure || []).length + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') + '</div></th>' +
+      colsFor(items).join('') + '<td class="pt">' + (pt ? esc(pt[0]) + (pt[1] ? '<small>' + esc(pt[1]) + '</small>' : '') : '—') + '</td></tr>';
+  }).join('');
+  const lrow = loose.length ? '<tr><th scope="row"><div class="n">未对应活动</div><div class="c">' + loose.length + ' 处，对应活动待确认</div></th>' +
+    colsFor(loose.map(c => ({ t: c.t, g: c.g, pg: c.pg, img: c.es, w: '对应活动待确认' }))).join('') + '<td class="pt">—</td></tr>' : '';
+  return '<div class="bx-mwrap"><table class="bx-m"><thead><tr><th>活动</th>' + BX_PAGES.map(c => '<th class="gp">' + esc(c) + '</th>').join('') + BX_GCOLS.map(c => '<th class="go">' + esc(c) + '</th>').join('') + '<th style="text-align:left">Banner 卖点</th></tr></thead><tbody>' + body + lrow + '</tbody></table></div>';
+}
+function renderBanners() {
+  const el = document.getElementById('banners'); if (!el) return;
+  const opts = ACTS.filter(a => a.status !== 'ended' && (a.exposure || []).length).map(a => '<option value="' + a.id + '"' + (BS.act === a.id ? ' selected' : '') + '>' + esc(a.name) + '</option>').join('') +
+    '<option value="_none"' + (BS.act === '_none' ? ' selected' : '') + '>未对应活动</option>';
+  el.innerHTML = '<div class="bx-tool"><div class="chips" role="group" aria-label="视图"><span>视图</span>' +
+    [['page', '按页面看'], ['act', '按活动看']].map(v => '<button class="fchip" data-act="bxv" data-v="' + v[0] + '" aria-pressed="' + (BS.view === v[0]) + '">' + v[1] + '</button>').join('') + '</div>' +
+    '<label class="srch"><span>活动</span><select id="bxsel" aria-label="按活动筛选"><option value="">全部活动</option>' + opts + '</select></label></div>' +
+    '<p class="bx-lead">只统计已发布页面的 Banner 和曝光位置；「排序」为后台排序号；点活动名可跳到活动明细。</p>' +
+    (BS.view === 'page' ? bxByPage() : bxMatrix());
+}
+document.addEventListener('change', e => { if (e.target.id === 'bxsel') { BS.act = e.target.value; const y = window.scrollY; renderBanners(); window.scrollTo(0, y); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-act=bxv]'); if (b) { BS.view = b.dataset.v; renderBanners(); } });
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
 
 /* ---------- 页面切换 ---------- */
@@ -1166,12 +1311,13 @@ function route() {
   else if ((m = h.match(/^#e-(.+)$/)) && LOG.some(e => e.id === m[1])) toLog(m[1]);
   else if ((m = h.match(/^#m-(\d{4}-\d{2})$/))) { setView('log'); if (months.includes(m[1])) { S.lm = m[1]; renderLog(); } window.scrollTo(0, 0); }
   else if (h === '#log') { setView('log'); window.scrollTo(0, 0); }
+  else if (h === '#banners') { setView('ban'); window.scrollTo(0, 0); }
   else if (h === '#ended' || h === '#upcoming') { setView('act'); S.open.clear(); S.st = h.slice(1); refresh(); document.getElementById('activities').scrollIntoView(); }
   else if (h === '' || h === '#' || h === '#overview') { setView('sum'); window.scrollTo(0, 0); }
   else { const was = VIEW; setView('act'); if (h === '#activities' && was !== 'act') window.scrollTo(0, 0); else if (h === '#activities') document.getElementById('activities').scrollIntoView(); }
 }
 window.addEventListener('hashchange', () => { route(); requestAnimationFrame(syncTopBtn); });
-renderStage(); renderOverview(); renderDoors(); renderTool(); renderDir(); renderLog(); renderFoot();
+renderStage(); renderOverview(); renderDoors(); renderTool(); renderDir(); renderLog(); renderBanners(); renderFoot();
 route();
 syncTopBtn();
 })();

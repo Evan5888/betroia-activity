@@ -819,6 +819,12 @@ window.BETROIA_DATA = {
      "thumb": "assets/banners/theme_newbie-es.webp"
     },
     {
+     "type": "图片资源",
+     "place": "登录页图",
+     "g": "注册登录",
+     "thumb": "assets/banners/res_login-es.webp"
+    },
+    {
      "type": "弹窗",
      "place": "新人福利弹窗",
      "g": "弹窗",
@@ -7500,11 +7506,14 @@ window.BETROIA_DATA = {
    "t": "图片资源",
    "pg": "充值弹窗",
    "pl": "充值弹窗 Banner（默认 / 未充值）",
-   "as": [],
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
    "es": "assets/banners/res_depbanner-es.webp",
    "en": "assets/banners/res_depbanner-en.webp",
-   "wc": "图写「最高 50% CASHBACK」，与现行返现活动对不上，待确认",
-   "hint": "图片资源管理「充值弹窗Banner图」，两张图都写 UP TO 50% CASHBACK，对应活动待确认",
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_depbanner-es.jpg",
@@ -7931,10 +7940,14 @@ window.BETROIA_DATA = {
    "t": "图片资源",
    "pg": "登录页",
    "pl": "登录页图",
-   "as": [],
+   "as": [
+    "cycle7"
+   ],
+   "pt": {
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
    "es": "assets/banners/res_login-es.webp",
    "en": "assets/banners/res_login-en.webp",
-   "hint": "图片资源管理「登录页」，内容为首存 50%，对应活动待确认（与注册页图同款）",
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_login-es.jpg",

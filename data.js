@@ -2876,7 +2876,7 @@ window.BETROIA_DATA = {
     ],
     [
      "活动位置",
-     "线下活动、首页 banner"
+     "线下活动"
     ],
     [
      "上线时间",
@@ -2895,13 +2895,6 @@ window.BETROIA_DATA = {
     ]
    ],
    "exposure": [
-    {
-     "type": "首页轮播",
-     "place": "Casino首页·非默认 排序5",
-     "g": "Casino",
-     "thumb": "assets/banners/b_4_5-es.webp",
-     "warn": "图与活动不符，待确认"
-    },
     {
      "type": "活动页",
      "place": "线下活动列表",
@@ -2961,6 +2954,12 @@ window.BETROIA_DATA = {
     ]
    ],
    "exposure": [
+    {
+     "type": "首页轮播",
+     "place": "Casino首页·非默认 排序5",
+     "g": "Casino",
+     "thumb": "assets/banners/b_4_5-es.webp"
+    },
     {
      "type": "活动页",
      "place": "线下活动列表",
@@ -6400,16 +6399,13 @@ window.BETROIA_DATA = {
    "pg": "Casino首页·非默认",
    "so": 5,
    "as": [
-    "sportsdaily"
+    "sportscombo"
    ],
    "pt": {
-    "sportsdaily": "指定投注赔率 +5%"
+    "sportscombo": "串关赔率最高 +50%"
    },
    "es": "assets/banners/b_4_5-es.webp",
    "en": "assets/banners/b_4_5-en.webp",
-   "w": {
-    "sportsdaily": "图与活动不符，待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_4_5-es.jpg",

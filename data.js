@@ -3096,7 +3096,7 @@ window.BETROIA_DATA = {
      "type": "其他",
      "place": "首页竞标赛组件",
      "g": "首页",
-     "miss": 1
+     "thumb": "assets/banners/home_competition-es.webp"
     },
     {
      "type": "弹窗",
@@ -7588,7 +7588,8 @@ window.BETROIA_DATA = {
    "pt": {
     "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
    },
-   "miss": 1
+   "es": "assets/banners/home_competition-es.webp",
+   "en": "assets/banners/home_competition-en.webp"
   }
  ]
 };

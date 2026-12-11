@@ -689,8 +689,12 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-lab{white-space:nowrap}
 .bx-imgs figcaption{flex-wrap:wrap;column-gap:8px}
 .bx-fd::before{content:'· ';}
+.bx-n3{font-style:normal;font-size:10.5px;color:var(--faint);background:#eef1f5;border-radius:4px;padding:0 4px;margin-left:4px;font-weight:500}
+.bx-1x{margin-left:2px}
 .bx-imgs figcaption .bx-fd{margin-left:-4px}
-@media(max-width:700px){.bx-imgs figcaption{row-gap:0;align-content:flex-start}.bx-imgs figcaption .bx-fd{order:3;flex-basis:100%;margin-left:0}.bx-fd::before{content:none}}
+.bx-imgs figure{container-type:inline-size}
+@container (max-width:400px){.bx-imgs figcaption{row-gap:0;align-content:flex-start}.bx-imgs figcaption .bx-fd{order:3;flex-basis:100%;margin-left:0}.bx-fd::before{content:none}.bx-imgs figcaption .bx-fd{white-space:normal}}
+.bx-1x,.bx-n3{white-space:nowrap}
 .bx-v .bx-dl{margin-left:0}
 .bx-bp{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;color:var(--faint);line-height:1.5;margin-top:-4px}
 .bx-bp b{font-weight:600;white-space:nowrap}
@@ -1100,14 +1104,20 @@ function bxName(c, lang, ext, extra, aid) {
 }
 const bxExt = p => (p.match(/\.[a-z0-9]+$/i) || [''])[0];
 const bxDl = (c, d, lang, txt, extra, aid) => '<a class="bx-dl" href="' + esc(d.p) + '" download="' + esc(bxName(c, lang, bxExt(d.p), extra, aid)) + '" title="下载后台原图（' + esc(d.s) + '）">' + txt + '</a>';
+function bxD1(d) {
+  const m = /^(\d+)×(\d+)$/.exec(d || '');
+  if (!m) return esc(d || '');
+  const w = +m[1], hh = +m[2];
+  return esc(d) + (w % 3 || hh % 3 ? '<i class="bx-n3">非3x</i>' : '（3x）<span class="bx-1x">· 后台 ' + w / 3 + '×' + hh / 3 + '</span>');
+}
 function bxVd(v) {
   const ds = ['es', 'en'].filter(L => v[L] && v[L].d).map(L => v[L].d);
   if (!ds.length) return '';
-  return '<span class="bx-dim">' + esc(ds.every(d => d === ds[0]) ? ds[0] : ds.join(' / ')) + '</span>';
+  return '<span class="bx-dim">' + (ds.every(d => d === ds[0]) ? bxD1(ds[0]) : ds.map(bxD1).join(' / ')) + '</span>';
 }
 function bxImgs(c) {
   const dl = c.dl || {};
-  const f = (src, lab, lang) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption><span class="bx-lab">' + lab + '</span>' + (dl[lang] && dl[lang].d ? '<span class="bx-dim bx-fd">' + esc(dl[lang].d) + '</span>' : '') + (dl[lang] ? bxDl(c, dl[lang], lang, '下载原图') : '') + '</figcaption></figure>';
+  const f = (src, lab, lang) => '<figure><img src="' + esc(src) + '" alt="' + esc(lab) + '" loading="lazy" data-act="zoom"><figcaption><span class="bx-lab">' + lab + '</span>' + (dl[lang] && dl[lang].d ? '<span class="bx-dim bx-fd">' + bxD1(dl[lang].d) + '</span>' : '') + (dl[lang] ? bxDl(c, dl[lang], lang, '下载原图') : '') + '</figcaption></figure>';
   if (!c.es && !c.en) return '<div class="bx-imgs"><figure><div class="bx-ph">图片待补</div></figure></div>';
   const vars = (c.vars || []).map(v => '<span class="bx-v"><b>' + esc(v.l) + '</b>' + bxVd(v) + ['es', 'en'].filter(L => v[L]).map(L => bxDl(c, v[L], L, L.toUpperCase(), v.l, v.a)).join('') + '</span>').join('');
   return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars"><span>其他版本</span>' + vars + '</div>' : '');

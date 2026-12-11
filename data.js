@@ -2634,15 +2634,13 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序1",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_1-es.webp",
-     "warn": "金额待确认"
+     "thumb": "assets/banners/b_5_1-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序8",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_8-es.webp",
-     "warn": "金额待确认"
+     "thumb": "assets/banners/b_6_8-es.webp"
     },
     {
      "type": "侧边栏",
@@ -6653,23 +6651,20 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_6_8-es.webp",
    "en": "assets/banners/b_6_8-en.webp",
-   "w": {
-    "invite": "金额待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_6_8-es.jpg",
-     "s": "776×432 · JPG · 350 KB",
+     "s": "776×432 · JPG · 135 KB",
      "d": "776×432"
     },
     "en": {
      "p": "assets/banners/orig/b_6_8-en.jpg",
-     "s": "776×432 · JPG · 350 KB",
+     "s": "776×432 · JPG · 135 KB",
      "d": "776×432"
     }
    },
    "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序8（西语/英语分别配置）",
-   "sp_zh": "邀请好友，每邀请一位最高赚 MX$37 奖励",
+   "sp_zh": "邀请好友，每邀请一位最高赚 MX$150 奖励",
    "iw": [
     "西语槽放的是英文图"
    ]
@@ -6688,23 +6683,20 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_5_1-es.webp",
    "en": "assets/banners/b_5_1-en.webp",
-   "w": {
-    "invite": "金额待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_5_1-es.jpg",
-     "s": "776×432 · JPG · 350 KB",
+     "s": "776×432 · JPG · 135 KB",
      "d": "776×432"
     },
     "en": {
      "p": "assets/banners/orig/b_5_1-en.jpg",
-     "s": "776×432 · JPG · 350 KB",
+     "s": "776×432 · JPG · 135 KB",
      "d": "776×432"
     }
    },
    "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "邀请好友，每邀请一位最高赚 MX$37 奖励",
+   "sp_zh": "邀请好友，每邀请一位最高赚 MX$150 奖励",
    "iw": [
     "西语槽放的是英文图"
    ]
@@ -7714,23 +7706,20 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/pop_invite-es.webp",
    "en": "assets/banners/pop_invite-en.webp",
-   "w": {
-    "invite": "图写「邀请每位最高 MX$37」，网站配置为邀请人 100 MXN，金额待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/pop_invite-es.jpg",
-     "s": "743×446 · JPG · 418 KB",
+     "s": "743×446 · JPG · 140 KB",
      "d": "743×446"
     },
     "en": {
      "p": "assets/banners/orig/pop_invite-en.jpg",
-     "s": "743×446 · JPG · 418 KB",
+     "s": "743×446 · JPG · 140 KB",
      "d": "743×446"
     }
    },
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 605双向邀请",
-   "sp_zh": "邀请好友，最高赢 $37 邀请奖励",
+   "sp_zh": "邀请好友，最高赢 $150 邀请奖励",
    "iw": [
     "英文槽放的是西语图"
    ],

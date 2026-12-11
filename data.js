@@ -951,8 +951,7 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "Casino首页·非默认 排序4",
      "g": "Casino",
-     "thumb": "assets/banners/b_4_4-es.webp",
-     "warn": "图与活动不符，待确认"
+     "thumb": "assets/banners/b_4_4-es.webp"
     },
     {
      "type": "活动页",
@@ -6377,9 +6376,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_4_4-es.webp",
    "en": "assets/banners/b_4_4-en.webp",
-   "w": {
-    "dailyloss": "图与活动不符，待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_4_4-es.jpg",
@@ -6388,15 +6384,12 @@ window.BETROIA_DATA = {
     },
     "en": {
      "p": "assets/banners/orig/b_4_4-en.jpg",
-     "s": "888×390 · JPG · 55 KB",
+     "s": "888×390 · JPG · 177 KB",
      "d": "888×390"
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "每日返现最高 $250",
-   "iw": [
-    "英文槽放的是串关加成图"
-   ]
+   "sp_zh": "每日返现最高 $250"
   },
   {
    "id": "b_4_5",
@@ -7831,7 +7824,7 @@ window.BETROIA_DATA = {
    "as": [],
    "es": "assets/banners/res_vipguest-es.webp",
    "en": "assets/banners/res_vipguest-en.webp",
-   "hint": "图片资源管理「VIP未登录」，图里无文字、不分语言（西语英语用同一张），可能与 VIP 系列活动相关，待确认",
+   "hint": "图片资源管理「VIP未登录」，图里无文字、不分语言（西语英语用同一张）",
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_vipguest-es.png",
@@ -7870,7 +7863,7 @@ window.BETROIA_DATA = {
    "pl": "下载页头图",
    "as": [],
    "es": "assets/banners/res_download-es.webp",
-   "hint": "图片资源管理「下载页」，后台只有西语版，可能与 APP下载登录奖励相关，待确认",
+   "hint": "图片资源管理「下载页」，后台只有西语版",
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_download-es.png",

@@ -4154,6 +4154,34 @@ window.BETROIA_DATA = {
    ]
   },
   {
+   "id": "ppweek",
+   "name": "PP圣诞周竞标赛（站外）",
+   "status": "ended",
+   "cfg": [],
+   "ledger": [],
+   "cat": "竞标赛",
+   "sub": "",
+   "closed": "2026-11-25 23:59",
+   "period": "已下线",
+   "start": "2026-11-19 00:00",
+   "end": "2026-11-25 23:59",
+   "summary": "活动页显示奖池 $270,000.00",
+   "wager": "—",
+   "wagerType": "",
+   "facts": [],
+   "props": [
+    [
+     "上线时间",
+     "2026-11-19 00:00（墨西哥时间）"
+    ],
+    [
+     "活动页显示奖池",
+     "$270,000.00"
+    ]
+   ],
+   "blocks": []
+  },
+  {
    "id": "ppxmas",
    "name": "PP圣诞嘉年华竞标赛",
    "status": "upcoming",
@@ -4734,10 +4762,10 @@ window.BETROIA_DATA = {
    "d": "2026-11-25",
    "tm": "23:59",
    "tag": "下线",
-   "acts": [],
-   "extra": [
-    "PP周竞标赛"
+   "acts": [
+    "ppweek"
    ],
+   "extra": [],
    "lines": [
     "下线活动：PP周竞标赛"
    ],
@@ -4856,10 +4884,10 @@ window.BETROIA_DATA = {
    "d": "2026-11-19",
    "tm": "00:00",
    "tag": "上线",
-   "acts": [],
-   "extra": [
-    "PP圣诞周竞标赛（站外）"
+   "acts": [
+    "ppweek"
    ],
+   "extra": [],
    "lines": [
     "上线活动：PP圣诞周竞标赛（站外）",
     "活动页显示奖池 $270,000.00"
@@ -9307,7 +9335,7 @@ window.BETROIA_DATA = {
    "pg": "Casino首页",
    "so": 2,
    "as": [
-    "ppxmas"
+    "ppweek"
    ],
    "es": "assets/banners/c_cas_2-es.webp",
    "en": "assets/banners/c_cas_2-en.webp",

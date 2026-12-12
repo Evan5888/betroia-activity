@@ -766,6 +766,10 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-card .pw.pw-off{color:#475569;background:#eef1f5;border-color:#cbd5e1}
 .bx-card .pw.pw-na{color:#1d5fd6;background:#eef4ff;border-color:#c7d7fb}
 .bx-card.off .bx-imgs img{opacity:.45;filter:grayscale(.5)}
+/*bypage_dir*/
+.bx-bypg{margin-top:8px}
+@media (min-width:1200px){.bx-bypg.has-dir{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;align-items:start}.bx-bypg.has-dir .bx-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}}
+/*/bypage_dir*/
 </style>
 </head>
 <body data-view="sum">
@@ -1124,7 +1128,7 @@ function renderLog() {
 const BX_GROUPS = ['首页', '休闲', '真人', 'Casino', 'iOS', '侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
 const BX_PAGES = ['首页', '首页·非默认', '休闲首页', '真人首页', 'Casino首页', 'Casino首页·非默认', 'iOS 首页', 'iOS Casino'];
 const BX_GCOLS = ['侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
-const BS = { view: 'act', act: '', dir: '' };
+const BS = { view: 'act', act: '', dir: '', pdir: '' };
 const BXC = (D.bannerCards || []);
 const bxKey = t => (EXPO_T.find(x => x[0] === t) || [, 'other'])[1];
 const bxPg = e => e.place.replace(/\s*排序\d+$/, '');
@@ -1183,13 +1187,21 @@ function bxByPage() {
   const cards = bxCards().filter(bxHas);
   const used = BX_GROUPS.filter(g => cards.some(c => c.g === g));
   if (!used.length) return '<p class="bx-empty">这个活动暂无 Banner 曝光位置。</p>';
-  return used.map(g => {
+  /* bypage_dir js */
+  const gid = g => String(BX_GROUPS.indexOf(g)), gon = g => cards.filter(c => c.g === g && !bxFold(c)).length;
+  const gx = used.filter(g => cards.filter(c => c.g === g).every(bxFold)), gl = used.filter(g => gx.indexOf(g) < 0);
+  if (BS.pdir && !used.some(g => gid(g) === BS.pdir)) BS.pdir = '';
+  const pi = (v, lab, n) => '<button type="button" class="bx-di" data-act="bxpj" data-v="' + v + '" aria-current="' + (BS.pdir === v) + '"><span>' + esc(lab) + '</span><b>' + n + '</b></button>';
+  const pdir = used.length > 1 ? '<nav class="bx-dir" aria-label="页面目录"><div class="bx-dirh">页面目录</div>' + pi('', '全部', cards.filter(c => !bxFold(c)).length) + gl.map(g => pi(gid(g), g, gon(g))).join('') +
+    (gx.length ? '<details class="bx-dirx"' + (gx.some(g => gid(g) === BS.pdir) ? ' open' : '') + '><summary><span class="bx-fa" aria-hidden="true"></span>未发布 / 已关闭 ' + gx.length + ' 处</summary>' + gx.map(g => pi(gid(g), g, gon(g))).join('') + '</details>' : '') + '</nav>' : '';
+  const shown = BS.pdir ? used.filter(g => gid(g) === BS.pdir) : gl.concat(gx);
+  return '<div class="bx-bypg' + (pdir ? ' has-dir' : '') + '">' + pdir + '<div class="bx-pbody">' + shown.map(g => {
     const cs = cards.filter(c => c.g === g), pages = [...new Set(cs.map(c => c.pg))];
     const body = pages.length > 1 && ['首页', '休闲', '真人', 'Casino', 'iOS'].indexOf(g) >= 0
       ? pages.map(pg => '<div class="bx-sub">' + esc(pg) + '</div><div class="bx-list" style="margin-top:0">' + cs.filter(c => c.pg === pg).map(bxCard).join('') + '</div>').join('')
       : '<div class="bx-list">' + cs.map(bxCard).join('') + '</div>';
     return '<section class="bx-grp" id="bx-' + BX_GROUPS.indexOf(g) + '"><div class="dh"><h2>' + esc(g) + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + cs.filter(c => !bxFold(c)).length + '</span></h2>' + (cs.some(bxFold) ? '<p>另有 ' + cs.filter(bxFold).length + ' 处已关闭 / 未发布</p>' : '') + '</div>' + body + '</section>';
-  }).join('');
+  }).join('') + '</div></div>';
 }
 /* BET-98 order+fold */
 const BX_FE = {"首页组件配置_new": 0, "休闲首页配置": 1, "真人首页配置配置": 2, "首页组件配置": 3, "Casino首页组件配置": 4, "IOS首页组件配置": 5, "IOS_Casino组件配置": 6};
@@ -1235,6 +1247,13 @@ function bxMatrix() {
 }
 function bxDirSpy() {}
 document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act=bxpj]'); if (!b) return;
+  BS.pdir = b.dataset.v; renderBanners();
+  const t = document.querySelector('.bx-bypg'); if (!t) return;
+  const y = t.getBoundingClientRect().top + window.scrollY - 64;
+  if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'instant' });
+});
+document.addEventListener('click', e => {
   const b = e.target.closest('[data-act=bxj]'); if (!b) return;
   BS.dir = b.dataset.v; renderBanners();
   const t = document.querySelector('.bx-byact'); if (!t) return;
@@ -1253,7 +1272,7 @@ function renderBanners() {
     (BS.view === 'page' ? bxByPage() : bxMatrix());
   bxDirSpy();
 }
-document.addEventListener('change', e => { if (e.target.id === 'bxsel') { BS.act = e.target.value; BS.dir = ''; const y = window.scrollY; renderBanners(); window.scrollTo(0, y); } });
+document.addEventListener('change', e => { if (e.target.id === 'bxsel') { BS.act = e.target.value; BS.dir = ''; BS.pdir = ''; const y = window.scrollY; renderBanners(); window.scrollTo(0, y); } });
 document.addEventListener('click', e => { const b = e.target.closest('[data-act=bxv]'); if (b) { BS.view = b.dataset.v; renderBanners(); } });
 function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betroia活动汇总</span><span>金额单位 MXN · 时间均为墨西哥时间</span>'; }
 

@@ -765,6 +765,7 @@ body:not([data-view=ban]) #banners{display:none}
 }
 .bx-card .pw.pw-off{color:#475569;background:#eef1f5;border-color:#cbd5e1}
 .bx-card .pw.pw-na{color:#1d5fd6;background:#eef4ff;border-color:#c7d7fb}
+.bx-card .pw.pw-up{color:#8a5a00;background:#fff6e0;border-color:#f1d9a0}
 .bx-card .pw.pw-dm{color:#6d3fc2;background:#f4efff;border-color:#d8c8f5}
 .bx-card.off .bx-imgs img{opacity:.45;filter:grayscale(.5)}
 /*bypage_dir*/
@@ -1172,7 +1173,7 @@ function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;
   const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
   const bd = w => '<span class="pw">' + esc(w) + '</span>';
-  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : '';
+  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : c.up ? '<span class="pw pw-up">待上线 · 尚未配置，不计入曝光</span>' : '';
   if (!c.as.length && c.na) badges += '<span class="pw pw-na">非活动入口</span>';
   if (c.wc) badges += bd(c.wc);
   if (c.dm) badges += '<span class="pw pw-dm">' + esc(c.dm) + '</span>';
@@ -1210,9 +1211,9 @@ const BX_FE = {"首页组件配置_new": 0, "休闲首页配置": 1, "真人首�
 const BX_UNPUB = ["体育首页配置"];
 const bxSegs = c => (c.bp || '').split('›').map(s => s.trim());
 const bxPage = c => { const s = bxSegs(c).find(x => x in BX_FE); return s == null ? null : s; };
-const bxFold = c => !!c.off || !!c.dr || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
+const bxFold = c => !!c.off || !!c.dr || !!c.up || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
 const bxDr = c => !!c.dr || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
-const bxFoldTxt = cs => { const x = cs.filter(c => bxFold(c) && !bxDr(c)).length, y = cs.filter(bxDr).length; return [x ? x + ' 处已关闭' : '', y ? y + ' 处未发布' : ''].filter(Boolean).join('、'); };
+const bxFoldTxt = cs => { const x = cs.filter(c => bxFold(c) && !bxDr(c) && !c.up).length, y = cs.filter(bxDr).length, z = cs.filter(c => c.up).length; return [x ? x + ' 处已关闭' : '', y ? y + ' 处未发布' : '', z ? z + ' 处待上线' : ''].filter(Boolean).join('、'); };
 const bxCat = c => c.t === '活动页' ? 1 : c.t === '首页轮播' ? 2 : c.t === '弹窗' ? 3 : (['侧边栏', '菜单栏', '顶部栏'].indexOf(c.t) >= 0 || c.g === '浮标' || /菜单栏|顶部栏|浮标/.test(c.pg || '')) ? 4 : c.t === '图片资源' ? 5 : 6;
 function bxOrder(cs) {
   const pr = c => { const p = bxPage(c); return p == null ? 99 : BX_FE[p]; };
@@ -1220,9 +1221,9 @@ function bxOrder(cs) {
     (bxCat(x) === 2 ? pr(x) - pr(y) || (x.so == null ? 999 : x.so) - (y.so == null ? 999 : y.so) : 0) || x.i - y.i);
 }
 function bxListFold(cs, st) {
-  const op = cs.filter(c => !bxFold(c)), cl = cs.filter(c => bxFold(c) && !bxDr(c)), dr = cs.filter(bxDr);
+  const op = cs.filter(c => !bxFold(c)), cl = cs.filter(c => bxFold(c) && !bxDr(c) && !c.up), dr = cs.filter(bxDr), up = cs.filter(c => c.up);
   const fd = (lab, xs, k) => xs.length ? '<details class="bx-fold" data-f="' + k + '"><summary><span class="bx-fa" aria-hidden="true"></span>' + lab + ' ' + xs.length + ' 处<span class="bx-fh">点击展开</span></summary><div class="bx-list">' + xs.map(bxCard).join('') + '</div></details>' : '';
-  return (op.length ? '<div class="bx-list"' + (st || '') + '>' + op.map(bxCard).join('') + '</div>' : '') + fd('已关闭', cl, 'off') + fd('未发布', dr, 'dr');
+  return (op.length ? '<div class="bx-list"' + (st || '') + '>' + op.map(bxCard).join('') + '</div>' : '') + fd('已关闭', cl, 'off') + fd('未发布', dr, 'dr') + fd('待上线', up, 'up');
 }
 function bxMatrix() {
   const all = bxCards();

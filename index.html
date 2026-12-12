@@ -395,6 +395,7 @@ dl.props dd{color:#1e293b;font-weight:500}
 .cat[data-c="VIP专属"],#tool .fchip[data-act=cat][data-v="VIP专属"]{--cc:#a16207;--cb:#fdf5d6;--cl:#ecd283}
 .cat[data-c="代理推广"],#tool .fchip[data-act=cat][data-v="代理推广"]{--cc:#a21caf;--cb:#fbeafc;--cl:#e6b0ec}
 .cat[data-c="体育活动"],#tool .fchip[data-act=cat][data-v="体育活动"]{--cc:#0f766e;--cb:#e2f5f2;--cl:#9fd8cf}
+.cat[data-c="社媒活动"],#tool .fchip[data-act=cat][data-v="社媒活动"]{--cc:#4338ca;--cb:#eef0ff;--cl:#c3c8f7}
 .cat[data-c="竞标赛"],#tool .fchip[data-act=cat][data-v="竞标赛"]{--cc:#be123c;--cb:#ffe8ed;--cl:#f5b0c0}
 .cat[data-c]{color:var(--cc);background:var(--cb);border-color:var(--cl);font-weight:700}
 #tool .fchip[data-act=cat][data-v]:not([data-v=all]){color:var(--cc);background:var(--cb);border-color:var(--cl);font-weight:700}
@@ -936,7 +937,7 @@ function renderStage() {
 const DOOR_SUB = {
   all: '长期、限时、待上线和已下线的全部活动',
   long: '常驻上线，无固定结束日期',
-  limited: '有明确的开始和结束日期',
+  limited: '有明确起止时间或不定时举办',
   ended: '已关闭或下架，保留配置和变更记录',
   upcoming: '已确定方案，尚未上线'
 };

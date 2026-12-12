@@ -390,6 +390,12 @@ window.BETROIA_DATA = {
      "thumb": "assets/banners/b_6_2-es-1211.webp"
     },
     {
+     "type": "首页轮播",
+     "place": "Casino首页 排序7",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_7-es.webp"
+    },
+    {
      "type": "活动页",
      "place": "线下活动列表",
      "g": "线下活动列表",
@@ -558,12 +564,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序5",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_5-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序5",
      "g": "休闲",
      "thumb": "assets/banners/b_2_5-es.webp"
@@ -585,6 +585,12 @@ window.BETROIA_DATA = {
      "place": "iOS Casino 排序3",
      "g": "iOS",
      "thumb": "assets/banners/b_6_3-es.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序8",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_8-es.webp"
     },
     {
      "type": "活动页",
@@ -1321,12 +1327,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序6",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_6-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序6",
      "g": "休闲",
      "thumb": "assets/banners/b_2_6-es.webp"
@@ -1354,6 +1354,12 @@ window.BETROIA_DATA = {
      "place": "iOS Casino 排序4",
      "g": "iOS",
      "thumb": "assets/banners/b_6_4-es.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序9",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_9-es-09a4ad.webp"
     },
     {
      "type": "活动页",
@@ -1522,12 +1528,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序4",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_4-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序4",
      "g": "休闲",
      "thumb": "assets/banners/b_2_4-es.webp"
@@ -1681,12 +1681,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序2",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_2-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序2",
      "g": "休闲",
      "thumb": "assets/banners/b_2_2-es.webp"
@@ -1708,6 +1702,12 @@ window.BETROIA_DATA = {
      "place": "iOS Casino 排序7",
      "g": "iOS",
      "thumb": "assets/banners/b_6_7-es.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序12",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_12-es.webp"
     },
     {
      "type": "活动页",
@@ -2057,12 +2057,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序1",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_1-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序1",
      "g": "休闲",
      "thumb": "assets/banners/b_2_1-es.webp"
@@ -2084,6 +2078,12 @@ window.BETROIA_DATA = {
      "place": "iOS Casino 排序6",
      "g": "iOS",
      "thumb": "assets/banners/b_6_6-es.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序11",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_11-es.webp"
     },
     {
      "type": "活动页",
@@ -2406,12 +2406,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "首页轮播",
-     "place": "首页·非默认 排序3",
-     "g": "首页",
-     "thumb": "assets/banners/b_1_3-es.webp"
-    },
-    {
-     "type": "首页轮播",
      "place": "休闲首页 排序3",
      "g": "休闲",
      "thumb": "assets/banners/b_2_3-es.webp"
@@ -2433,6 +2427,12 @@ window.BETROIA_DATA = {
      "place": "iOS Casino 排序5",
      "g": "iOS",
      "thumb": "assets/banners/b_6_5-es.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序10",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_10-es.webp"
     },
     {
      "type": "活动页",
@@ -2648,13 +2648,19 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序1",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_1-es.webp"
+     "thumb": "assets/banners/b_5_1-es-efd126.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序8",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_8-es.webp"
+     "thumb": "assets/banners/b_6_8-es-efd126.webp"
+    },
+    {
+     "type": "首页轮播",
+     "place": "Casino首页 排序13",
+     "g": "Casino",
+     "thumb": "assets/banners/c_cas_13-es.webp"
     },
     {
      "type": "侧边栏",
@@ -6335,7 +6341,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "首存奖金最高 50%"
+   "sp_zh": "首存奖金最高 50%",
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_4_2",
@@ -6364,7 +6371,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）",
-   "sp_zh": "7 天签到，5 次免费旋转"
+   "sp_zh": "7 天签到，5 次免费旋转",
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_4_3",
@@ -6397,7 +6405,8 @@ window.BETROIA_DATA = {
    "ttl": {
     "es": "Cofre del Tesoro por Referidos",
     "en": "Referral Treasure Chest"
-   }
+   },
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_4_4",
@@ -6426,7 +6435,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "每日返现最高 $250"
+   "sp_zh": "每日返现最高 $250",
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_4_5",
@@ -6455,7 +6465,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "串关加成最高 +50%"
+   "sp_zh": "串关加成最高 +50%",
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_4_6",
@@ -6484,7 +6495,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序6（西语/英语分别配置）",
-   "sp_zh": "幸运转盘最高 $777"
+   "sp_zh": "幸运转盘最高 $777",
+   "dm": "仅 storea.betroia.com"
   },
   {
    "id": "b_6_2",
@@ -6600,7 +6612,10 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "月薪最高 $7777.7"
+   "sp_zh": "月薪最高 $7777.7",
+   "iw": [
+    "金额写法不一致：$7777.7 / $7,777.70"
+   ]
   },
   {
    "id": "b_6_6",
@@ -6675,17 +6690,17 @@ window.BETROIA_DATA = {
    "pt": {
     "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
    },
-   "es": "assets/banners/b_6_8-es.webp",
-   "en": "assets/banners/b_6_8-en.webp",
+   "es": "assets/banners/b_6_8-es-efd126.webp",
+   "en": "assets/banners/b_6_8-en-efd126.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_6_8-es.jpg",
-     "s": "776×432 · JPG · 135 KB",
+     "p": "assets/banners/orig/b_6_8-es-efd126.jpg",
+     "s": "776×432 · JPG · 120 KB",
      "d": "776×432"
     },
     "en": {
-     "p": "assets/banners/orig/b_6_8-en.jpg",
-     "s": "776×432 · JPG · 135 KB",
+     "p": "assets/banners/orig/b_6_8-en-efd126.jpg",
+     "s": "776×432 · JPG · 120 KB",
      "d": "776×432"
     }
    },
@@ -6707,17 +6722,17 @@ window.BETROIA_DATA = {
    "pt": {
     "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
    },
-   "es": "assets/banners/b_5_1-es.webp",
-   "en": "assets/banners/b_5_1-en.webp",
+   "es": "assets/banners/b_5_1-es-efd126.webp",
+   "en": "assets/banners/b_5_1-en-efd126.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_5_1-es.jpg",
-     "s": "776×432 · JPG · 135 KB",
+     "p": "assets/banners/orig/b_5_1-es-efd126.jpg",
+     "s": "776×432 · JPG · 120 KB",
      "d": "776×432"
     },
     "en": {
-     "p": "assets/banners/orig/b_5_1-en.jpg",
-     "s": "776×432 · JPG · 135 KB",
+     "p": "assets/banners/orig/b_5_1-en-efd126.jpg",
+     "s": "776×432 · JPG · 120 KB",
      "d": "776×432"
     }
    },
@@ -7569,7 +7584,8 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
-   "sp_zh": "邀请赚钱，邀请收益可提现"
+   "sp_zh": "邀请赚钱，邀请收益可提现",
+   "dm": "仅 betroia.com / twa / playx"
   },
   {
    "id": "side_dl",
@@ -7646,7 +7662,8 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
-   "sp_zh": "下载 APP，领取专属奖金"
+   "sp_zh": "下载 APP，领取专属奖金",
+   "dm": "仅 betroia.com / twa / playx"
   },
   {
    "id": "res_depbanner",
@@ -7660,37 +7677,37 @@ window.BETROIA_DATA = {
    "pt": {
     "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
-   "es": "assets/banners/res_depbanner-es.webp",
-   "en": "assets/banners/res_depbanner-en.webp",
+   "es": "assets/banners/res_depbanner-es-3562f3.webp",
+   "en": "assets/banners/res_depbanner-en-aae72b.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_depbanner-es.jpg",
-     "s": "1125×510 · JPG · 130 KB",
+     "p": "assets/banners/orig/res_depbanner-es-3562f3.jpg",
+     "s": "1125×510 · JPG · 107 KB",
      "d": "1125×510"
     },
     "en": {
-     "p": "assets/banners/orig/res_depbanner-en.jpg",
-     "s": "1125×510 · JPG · 115 KB",
+     "p": "assets/banners/orig/res_depbanner-en-aae72b.jpg",
+     "s": "1125×510 · JPG · 94 KB",
      "d": "1125×510"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/res_depbanner-v1-es.jpg",
-      "s": "1125×510 · JPG · 130 KB",
+      "p": "assets/banners/orig/res_depbanner-v1-es-3562f3.jpg",
+      "s": "1125×510 · JPG · 107 KB",
       "d": "1125×510",
-      "t": "assets/banners/res_depbanner-v1-es.webp",
+      "t": "assets/banners/res_depbanner-v1-es-3562f3.webp",
       "ts": [
        480,
        218
       ]
      },
      "en": {
-      "p": "assets/banners/orig/res_depbanner-v1-en.jpg",
-      "s": "1125×510 · JPG · 115 KB",
+      "p": "assets/banners/orig/res_depbanner-v1-en-aae72b.jpg",
+      "s": "1125×510 · JPG · 94 KB",
       "d": "1125×510",
-      "t": "assets/banners/res_depbanner-v1-en.webp",
+      "t": "assets/banners/res_depbanner-v1-en-aae72b.webp",
       "ts": [
        480,
        218
@@ -7887,17 +7904,17 @@ window.BETROIA_DATA = {
    "pt": {
     "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
    },
-   "es": "assets/banners/pop_invite-es.webp",
-   "en": "assets/banners/pop_invite-en.webp",
+   "es": "assets/banners/pop_invite-es-b02647.webp",
+   "en": "assets/banners/pop_invite-en-b02647.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/pop_invite-es.jpg",
-     "s": "743×446 · JPG · 140 KB",
+     "p": "assets/banners/orig/pop_invite-es-b02647.jpg",
+     "s": "743×446 · JPG · 125 KB",
      "d": "743×446"
     },
     "en": {
-     "p": "assets/banners/orig/pop_invite-en.jpg",
-     "s": "743×446 · JPG · 140 KB",
+     "p": "assets/banners/orig/pop_invite-en-b02647.jpg",
+     "s": "743×446 · JPG · 125 KB",
      "d": "743×446"
     }
    },
@@ -8899,7 +8916,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序2（西语/英语分别配置）",
-   "sp_zh": "返现 20%"
+   "sp_zh": "返现 20%",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_3",
@@ -8928,7 +8946,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序3（西语/英语分别配置）",
-   "sp_zh": "升级 $100,000"
+   "sp_zh": "升级 $100,000",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_4",
@@ -8957,7 +8976,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "月度奖励最高 $7,777.70"
+   "sp_zh": "月度奖励最高 $7,777.70",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_5",
@@ -8986,7 +9006,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "扭蛋 MX$50"
+   "sp_zh": "扭蛋 MX$50",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_6",
@@ -9015,7 +9036,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序6（西语/英语分别配置）",
-   "sp_zh": "每日签到"
+   "sp_zh": "每日签到",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_7",
@@ -9044,7 +9066,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序7（西语/英语分别配置）",
-   "sp_zh": "幸运转盘"
+   "sp_zh": "幸运转盘",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_0_8",
@@ -9055,7 +9078,7 @@ window.BETROIA_DATA = {
    "as": [],
    "na": 1,
    "es": "assets/banners/b_0_8-es.webp",
-   "en": "assets/banners/b_0_8-en.webp",
+   "en": "assets/banners/b_0_8-en-41181b.webp",
    "hint": "首页活动轮播图排序8，WhatsApp VIP 频道入口，不属于任何活动",
    "dl": {
     "es": {
@@ -9064,13 +9087,14 @@ window.BETROIA_DATA = {
      "d": "888×390"
     },
     "en": {
-     "p": "assets/banners/orig/b_0_8-en.jpg",
-     "s": "888×390 · JPG · 64 KB",
+     "p": "assets/banners/orig/b_0_8-en-41181b.jpg",
+     "s": "888×390 · JPG · 63 KB",
      "d": "888×390"
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序8（西语/英语分别配置）",
-   "sp_zh": "加入 VIP，赢取惊喜！"
+   "sp_zh": "加入 VIP，赢取惊喜！",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_1_1",
@@ -9099,7 +9123,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "返现 20%"
+   "sp_zh": "返现 20%",
+   "off": 1
   },
   {
    "id": "b_1_2",
@@ -9128,7 +9153,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序2（西语/英语分别配置）",
-   "sp_zh": "升级 $100,000"
+   "sp_zh": "升级 $100,000",
+   "off": 1
   },
   {
    "id": "b_1_3",
@@ -9157,7 +9183,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序3（西语/英语分别配置）",
-   "sp_zh": "月度奖励最高 $7,777.70"
+   "sp_zh": "月度奖励最高 $7,777.70",
+   "off": 1
   },
   {
    "id": "b_1_4",
@@ -9186,7 +9213,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 MX$50"
+   "sp_zh": "扭蛋 MX$50",
+   "off": 1
   },
   {
    "id": "b_1_5",
@@ -9215,7 +9243,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "每日签到"
+   "sp_zh": "每日签到",
+   "off": 1
   },
   {
    "id": "b_1_6",
@@ -9244,7 +9273,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序6（西语/英语分别配置）",
-   "sp_zh": "幸运转盘"
+   "sp_zh": "幸运转盘",
+   "off": 1
   },
   {
    "id": "home_competition",
@@ -9326,7 +9356,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "TADA Jackpot 总奖池 MXN 20,000,000"
+   "sp_zh": "TADA Jackpot 总奖池 MXN 20,000,000",
+   "dr": 1
   },
   {
    "id": "c_cas_2",
@@ -9352,7 +9383,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序2（西语/英语分别配置）",
-   "sp_zh": "PP 圣诞嘉年华竞标赛，总奖池 MXN 270,000（11 月 19 日–12 月 31 日）"
+   "sp_zh": "PP 圣诞嘉年华竞标赛，总奖池 MXN 270,000（11 月 19 日–12 月 31 日）",
+   "dr": 1
   },
   {
    "id": "c_cas_3",
@@ -9377,7 +9409,8 @@ window.BETROIA_DATA = {
    },
    "hint": "Casino 默认页轮播，连续充值活动（未在活动汇总）；未发布页面，正式前台未展示",
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序3（西语/英语分别配置）",
-   "sp_zh": "连续充值，奖金最高 60%"
+   "sp_zh": "连续充值，奖金最高 60%",
+   "dr": 1
   },
   {
    "id": "c_cas_4",
@@ -9403,7 +9436,8 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "新玩家 7 天任务"
+   "sp_zh": "新玩家 7 天任务",
+   "dr": 1
   },
   {
    "id": "c_cas_5",
@@ -9432,7 +9466,90 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "邀请好友，赚取佣金"
+   "sp_zh": "邀请好友，赚取佣金",
+   "dr": 1
+  },
+  {
+   "id": "c_cas_6",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 6,
+   "as": [],
+   "es": "assets/banners/c_cas_6-es.webp",
+   "en": "assets/banners/c_cas_6-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_6-es.jpg",
+     "s": "1053×585 · JPG · 129 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_6-en.jpg",
+     "s": "1053×585 · JPG · 299 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序6（西语/英语分别配置）",
+   "sp_zh": "掀开卡片 + 邀请：最高赢 MX$120,000"
+  },
+  {
+   "id": "c_cas_7",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 7,
+   "as": [
+    "firstdep"
+   ],
+   "pt": {
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+   },
+   "es": "assets/banners/c_cas_7-es.webp",
+   "en": "assets/banners/c_cas_7-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_7-es.jpg",
+     "s": "1053×585 · JPG · 136 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_7-en.jpg",
+     "s": "1053×585 · JPG · 309 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序7（西语/英语分别配置）",
+   "sp_zh": "欢迎奖金：首存 50%"
+  },
+  {
+   "id": "c_cas_8",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 8,
+   "as": [
+    "signin7"
+   ],
+   "pt": {
+    "signin7": "新人前 7 天每日签到领奖"
+   },
+   "es": "assets/banners/c_cas_8-es.webp",
+   "en": "assets/banners/c_cas_8-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_8-es.jpg",
+     "s": "1053×585 · JPG · 121 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_8-en.jpg",
+     "s": "1053×585 · JPG · 277 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序8（西语/英语分别配置）",
+   "sp_zh": "7 天签到，每日领取奖励"
   },
   {
    "id": "c_cas_9",
@@ -9446,17 +9563,22 @@ window.BETROIA_DATA = {
    "pt": {
     "wheel": "每天 1 次免费转盘，最高赢 MX$777"
    },
-   "es": "assets/banners/c_cas_9-es.webp",
+   "es": "assets/banners/c_cas_9-es-09a4ad.webp",
+   "en": "assets/banners/c_cas_9-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/c_cas_9-es.jpg",
-     "s": "1053×585 · JPG · 133 KB",
+     "p": "assets/banners/orig/c_cas_9-es-09a4ad.jpg",
+     "s": "1053×585 · JPG · 143 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_9-en.jpg",
+     "s": "1053×585 · JPG · 310 KB",
      "d": "1053×585"
     }
    },
-   "off": 1,
-   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序9（仅西语）",
-   "sp_zh": "幸运转盘，最高赢 MX$777"
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序9（西语/英语分别配置）",
+   "sp_zh": "幸运转盘：转动赢取最高 MX$177.77"
   },
   {
    "id": "c_cas_10",
@@ -9465,22 +9587,114 @@ window.BETROIA_DATA = {
    "pg": "Casino首页",
    "so": 10,
    "as": [
-    "wheel"
+    "vipmonth"
    ],
    "pt": {
-    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
    },
-   "en": "assets/banners/c_cas_10-en.webp",
+   "es": "assets/banners/c_cas_10-es.webp",
+   "en": "assets/banners/c_cas_10-en-ce50a4.webp",
    "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_10-es.jpg",
+     "s": "1053×585 · JPG · 142 KB",
+     "d": "1053×585"
+    },
     "en": {
-     "p": "assets/banners/orig/c_cas_10-en.jpg",
-     "s": "1053×585 · JPG · 133 KB",
+     "p": "assets/banners/orig/c_cas_10-en-ce50a4.jpg",
+     "s": "1053×585 · JPG · 302 KB",
      "d": "1053×585"
     }
    },
-   "off": 1,
-   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序10（仅英语）",
-   "sp_zh": "幸运转盘，最高赢 MX$777"
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序10（西语/英语分别配置）",
+   "sp_zh": "每月奖金：最高 MX$7,777.70"
+  },
+  {
+   "id": "c_cas_11",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 11,
+   "as": [
+    "vipweek"
+   ],
+   "pt": {
+    "vipweek": "上周亏损按 VIP 等级返 1%–20%（VIP3 起，VIP15 才有 20%）"
+   },
+   "es": "assets/banners/c_cas_11-es.webp",
+   "en": "assets/banners/c_cas_11-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_11-es.jpg",
+     "s": "1053×585 · JPG · 150 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_11-en.jpg",
+     "s": "1053×585 · JPG · 328 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序11（西语/英语分别配置）",
+   "sp_zh": "每周返现：亏损最高返 20%"
+  },
+  {
+   "id": "c_cas_12",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 12,
+   "as": [
+    "vipup"
+   ],
+   "pt": {
+    "vipup": "VIP2–VIP15 升级领固定奖励，最高 MX$100,000"
+   },
+   "es": "assets/banners/c_cas_12-es.webp",
+   "en": "assets/banners/c_cas_12-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_12-es.jpg",
+     "s": "1053×585 · JPG · 151 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_12-en.jpg",
+     "s": "1053×585 · JPG · 328 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序12（西语/英语分别配置）",
+   "sp_zh": "升级奖励：最高 MX$100,000"
+  },
+  {
+   "id": "c_cas_13",
+   "g": "Casino",
+   "t": "首页轮播",
+   "pg": "Casino首页",
+   "so": 13,
+   "as": [
+    "invite"
+   ],
+   "pt": {
+    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
+   },
+   "es": "assets/banners/c_cas_13-es.webp",
+   "en": "assets/banners/c_cas_13-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/c_cas_13-es.jpg",
+     "s": "1053×585 · JPG · 145 KB",
+     "d": "1053×585"
+    },
+    "en": {
+     "p": "assets/banners/orig/c_cas_13-en.jpg",
+     "s": "1053×585 · JPG · 312 KB",
+     "d": "1053×585"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序13（西语/英语分别配置）",
+   "sp_zh": "邀请好友，每人自动赚 MX$37 佣金"
   },
   {
    "id": "pop_dead_login",
@@ -9673,7 +9887,8 @@ window.BETROIA_DATA = {
    },
    "off": 1,
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "TADA 每日竞标赛，15 天奖池 MXN$300,000"
+   "sp_zh": "TADA 每日竞标赛，15 天奖池 MXN$300,000",
+   "dm": "storea.betroia.com 不显示"
   },
   {
    "id": "b_5_2",
@@ -9685,7 +9900,7 @@ window.BETROIA_DATA = {
     "flipcard"
    ],
    "es": "assets/banners/b_5_2-es.webp",
-   "en": "assets/banners/b_5_2-en.webp",
+   "en": "assets/banners/b_5_2-en-86b999.webp",
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_5_2-es.jpg",
@@ -9693,8 +9908,8 @@ window.BETROIA_DATA = {
      "d": "1053×585"
     },
     "en": {
-     "p": "assets/banners/orig/b_5_2-en.jpg",
-     "s": "702×390 · JPG · 262 KB",
+     "p": "assets/banners/orig/b_5_2-en-86b999.jpg",
+     "s": "702×390 · JPG · 229 KB",
      "d": "702×390"
     }
    },
@@ -9712,7 +9927,7 @@ window.BETROIA_DATA = {
     "flipcard"
    ],
    "es": "assets/banners/b_6_1-es.webp",
-   "en": "assets/banners/b_6_1-en.webp",
+   "en": "assets/banners/b_6_1-en-690088.webp",
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_6_1-es.jpg",
@@ -9720,8 +9935,8 @@ window.BETROIA_DATA = {
      "d": "1053×585"
     },
     "en": {
-     "p": "assets/banners/orig/b_6_1-en.jpg",
-     "s": "970×540 · JPG · 450 KB",
+     "p": "assets/banners/orig/b_6_1-en-690088.jpg",
+     "s": "970×540 · JPG · 394 KB",
      "d": "970×540"
     }
    },

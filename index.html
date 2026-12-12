@@ -765,6 +765,7 @@ body:not([data-view=ban]) #banners{display:none}
 }
 .bx-card .pw.pw-off{color:#475569;background:#eef1f5;border-color:#cbd5e1}
 .bx-card .pw.pw-na{color:#1d5fd6;background:#eef4ff;border-color:#c7d7fb}
+.bx-card .pw.pw-dm{color:#6d3fc2;background:#f4efff;border-color:#d8c8f5}
 .bx-card.off .bx-imgs img{opacity:.45;filter:grayscale(.5)}
 /*bypage_dir*/
 .bx-bypg{margin-top:8px}
@@ -1171,16 +1172,17 @@ function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;
   const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
   const bd = w => '<span class="pw">' + esc(w) + '</span>';
-  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : '';
+  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : '';
   if (!c.as.length && c.na) badges += '<span class="pw pw-na">非活动入口</span>';
   if (c.wc) badges += bd(c.wc);
+  if (c.dm) badges += '<span class="pw pw-dm">' + esc(c.dm) + '</span>';
   if (!multi) badges += Object.values(c.w || {}).filter((v, i, r) => r.indexOf(v) === i).map(bd).join('');
   badges += (c.iw || []).map(w => '<span class="pw" title="' + esc(w) + '">' + esc(w) + '</span>').join('');
   const sub = id => { const s = (c.sub || {})[id]; if (!s) return ''; return '<div class="bx-s2">' + (s.es ? '<img src="' + esc(s.es) + '" alt="" loading="lazy">' : '') + (s.en ? '<img src="' + esc(s.en) + '" alt="" loading="lazy">' : '') + '<span><b>子活动</b> ' + esc(s.te || '') + (s.tn && s.tn !== s.te ? ' / ' + esc(s.tn) : '') + '</span></div>'; };
   const acts = c.as.length ? c.as.filter(id => BY[id]).map(id => '<div><a class="bx-an" href="#a-' + id + '" data-act="goto" data-v="' + id + '" title="在活动明细中查看">' + esc(BY[id].name) + '</a>' + sub(id) +
     (multi && (c.w || {})[id] ? '<div class="bx-aw">' + bd(c.w[id]) + '</div>' : '') + '</div>').join('')
     : '<div class="bx-none">其他弹窗</div>' + (c.hint ? '<div class="bx-hint">' + esc(c.hint) + '</div>' : '');
-  return '<article class="bx-card' + (c.off ? ' off' : '') + '">' + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + bxImgs(c) + '<div class="bx-pt' + (c.sp_zh ? '' : ' no') + '"><b>中文文案</b>' + esc(c.sp_zh || '—') + '</div>' + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
+  return '<article class="bx-card' + (c.off || c.dr ? ' off' : '') + '">' + '<div class="bx-meta">' + tag + badges + '</div>' + (c.pl && c.pl !== c.pg ? '<div class="bx-pl">' + esc(c.pl) + '</div>' : '') + bxImgs(c) + '<div class="bx-pt' + (c.sp_zh ? '' : ' no') + '"><b>中文文案</b>' + esc(c.sp_zh || '—') + '</div>' + (c.bp ? '<div class="bx-bp"><b>后台位置</b><span>' + esc(c.bp) + '</span><button class="cpi" type="button" data-act="copy" data-v="' + esc(c.bp) + '" aria-label="复制后台位置" title="复制">' + CPI + '</button></div>' : '') + '<div class="bx-acts">' + acts + '</div></article>';
 }
 const bxHas = c => !BS.act || (BS.act === '_none' ? !c.as.length : c.as.indexOf(BS.act) >= 0);
 function bxByPage() {
@@ -1205,10 +1207,10 @@ function bxByPage() {
 }
 /* BET-98 order+fold */
 const BX_FE = {"首页组件配置_new": 0, "休闲首页配置": 1, "真人首页配置配置": 2, "首页组件配置": 3, "Casino首页组件配置": 4, "IOS首页组件配置": 5, "IOS_Casino组件配置": 6};
-const BX_UNPUB = ["体育首页配置", "Casino组件配置"];
+const BX_UNPUB = ["体育首页配置"];
 const bxSegs = c => (c.bp || '').split('›').map(s => s.trim());
 const bxPage = c => { const s = bxSegs(c).find(x => x in BX_FE); return s == null ? null : s; };
-const bxFold = c => !!c.off || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
+const bxFold = c => !!c.off || !!c.dr || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
 const bxCat = c => c.t === '活动页' ? 1 : c.t === '首页轮播' ? 2 : c.t === '弹窗' ? 3 : (['侧边栏', '菜单栏', '顶部栏'].indexOf(c.t) >= 0 || c.g === '浮标' || /菜单栏|顶部栏|浮标/.test(c.pg || '')) ? 4 : c.t === '图片资源' ? 5 : 6;
 function bxOrder(cs) {
   const pr = c => { const p = bxPage(c); return p == null ? 99 : BX_FE[p]; };

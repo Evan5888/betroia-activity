@@ -381,15 +381,13 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序3",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_3-es-1211.webp",
-     "warn": "跳转活动待确认"
+     "thumb": "assets/banners/b_5_3-es-1211.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序2",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_2-es-1211.webp",
-     "warn": "跳转活动待确认"
+     "thumb": "assets/banners/b_6_2-es-1211.webp"
     },
     {
      "type": "活动页",
@@ -6474,9 +6472,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_6_2-es-1211.webp",
    "en": "assets/banners/b_6_2-en.webp",
-   "w": {
-    "firstdep": "跳转活动待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_6_2-es-1211.jpg",
@@ -6718,9 +6713,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_5_3-es-1211.webp",
    "en": "assets/banners/b_5_3-en.webp",
-   "w": {
-    "firstdep": "跳转活动待确认"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_5_3-es-1211.jpg",

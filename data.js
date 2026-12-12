@@ -5676,7 +5676,24 @@ window.BETROIA_DATA = {
    "lines": [
     "所有活动的奖金流水适用游戏类型：由原来的限制体育、老虎机改为不限制任何游戏"
    ],
-   "note": ""
+   "note": "",
+   "scope": [
+    "app",
+    "firstdep",
+    "cycle7",
+    "dailyloss",
+    "wheel",
+    "gacha",
+    "vipup",
+    "vipday",
+    "vipweek",
+    "vipsport",
+    "vipmonth",
+    "agent",
+    "invite",
+    "sportsdaily",
+    "sportscombo"
+   ]
   },
   {
    "id": "L28",

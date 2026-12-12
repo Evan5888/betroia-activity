@@ -815,7 +815,7 @@ const fmtT = e => e.d + (e.tm ? ' ' + e.tm : '') + MX;
 // 变更记录：按时间新→旧；同一时间保持 data.js 里的先后顺序
 const LOG = D.log.map((e, i) => ({...e, _i: i})).sort((a, b) => ((b.d + ' ' + (b.tm || '00:00')).localeCompare(a.d + ' ' + (a.tm || '00:00'))) || (a._i - b._i));
 const latest = id => LOG.find(e => (e.acts || []).includes(id));
-const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || (e.acts || []).includes('*'));
+const relOf = id => LOG.filter(e => (e.acts || []).includes(id) || ((e.acts || []).includes('*') && (!e.scope || e.scope.includes(id))));
 const S = { st: 'all', cat: 'all', q: '', open: new Set(), relOpen: new Set(), tab: {}, lq: '', lt: 'all', la: '', lm: 'all' };
 const ST = Object.fromEntries(D.statuses.map(s => [s.id, s]));
 const N = { long: 0, limited: 0, ended: 0, upcoming: 0 }; ACTS.forEach(a => N[a.status]++);

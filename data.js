@@ -32,6 +32,7 @@ window.BETROIA_DATA = {
  "cats": [
   "新人活动",
   "日常活动",
+  "节日活动",
   "VIP专属",
   "代理推广",
   "体育活动",
@@ -2648,13 +2649,13 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "iOS 首页 排序1",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_1-es-efd126.webp"
+     "thumb": "assets/banners/b_5_1-es-e80458.webp"
     },
     {
      "type": "首页轮播",
      "place": "iOS Casino 排序8",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_8-es-efd126.webp"
+     "thumb": "assets/banners/b_6_8-es-e80458.webp"
     },
     {
      "type": "首页轮播",
@@ -4443,7 +4444,7 @@ window.BETROIA_DATA = {
    "status": "upcoming",
    "cfg": [],
    "ledger": [],
-   "cat": "日常活动",
+   "cat": "节日活动",
    "sub": "西语名称 Luces de Fiesta · 免费起始＋每日任务＋奖励挂饰＋节日充值能量 · 圣诞树 12 盏灯、元旦烟花 9 组",
    "period": "2026-12-14 00:00 – 2027-01-03 23:59:59（墨西哥时间）",
    "start": "2026-12-14 00:00",
@@ -7190,12 +7191,12 @@ window.BETROIA_DATA = {
    "pt": {
     "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
    },
-   "es": "assets/banners/b_6_8-es-efd126.webp",
+   "es": "assets/banners/b_6_8-es-e80458.webp",
    "en": "assets/banners/b_6_8-en-efd126.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_6_8-es-efd126.jpg",
-     "s": "776×432 · JPG · 120 KB",
+     "p": "assets/banners/orig/b_6_8-es-e80458.jpg",
+     "s": "776×432 · JPG · 134 KB",
      "d": "776×432"
     },
     "en": {
@@ -7222,12 +7223,12 @@ window.BETROIA_DATA = {
    "pt": {
     "invite": "邀请人每位 100 MXN，被邀请人 50 MXN"
    },
-   "es": "assets/banners/b_5_1-es-efd126.webp",
+   "es": "assets/banners/b_5_1-es-e80458.webp",
    "en": "assets/banners/b_5_1-en-efd126.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_5_1-es-efd126.jpg",
-     "s": "776×432 · JPG · 120 KB",
+     "p": "assets/banners/orig/b_5_1-es-e80458.jpg",
+     "s": "776×432 · JPG · 134 KB",
      "d": "776×432"
     },
     "en": {
@@ -7938,7 +7939,7 @@ window.BETROIA_DATA = {
     "app": "下载 APP 并登录领 5 MXN"
    },
    "es": "assets/banners/sportside_dl-es.webp",
-   "en": "assets/banners/sportside_dl-en.webp",
+   "en": "assets/banners/sportside_dl-en-a77b74.webp",
    "dl": {
     "es": {
      "p": "assets/banners/orig/sportside_dl-es.png",
@@ -7946,8 +7947,8 @@ window.BETROIA_DATA = {
      "d": "663×285"
     },
     "en": {
-     "p": "assets/banners/orig/sportside_dl-en.png",
-     "s": "663×285 · PNG · 66 KB",
+     "p": "assets/banners/orig/sportside_dl-en-a77b74.png",
+     "s": "663×285 · PNG · 65 KB",
      "d": "663×285"
     }
    },
@@ -7964,10 +7965,10 @@ window.BETROIA_DATA = {
       ]
      },
      "en": {
-      "p": "assets/banners/orig/sportside_dl-v1-en.png",
-      "s": "1053×243 · PNG · 80 KB",
+      "p": "assets/banners/orig/sportside_dl-v1-en-902441.png",
+      "s": "1053×243 · PNG · 93 KB",
       "d": "1053×243",
-      "t": "assets/banners/sportside_dl-v1-en.webp",
+      "t": "assets/banners/sportside_dl-v1-en-902441.webp",
       "ts": [
        480,
        111

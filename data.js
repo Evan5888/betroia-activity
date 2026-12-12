@@ -422,7 +422,8 @@ window.BETROIA_DATA = {
     {
      "type": "弹窗",
      "place": "已登录弹窗·[13]首次充值活动",
-     "g": "弹窗"
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_firstdep_act-es.webp"
     },
     {
      "type": "主题页",
@@ -2058,8 +2059,7 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "首页·非默认 排序1",
      "g": "首页",
-     "thumb": "assets/banners/b_1_1-es.webp",
-     "warn": "西语槽位放的是英文图（已知，暂不改）"
+     "thumb": "assets/banners/b_1_1-es.webp"
     },
     {
      "type": "首页轮播",
@@ -9058,9 +9058,6 @@ window.BETROIA_DATA = {
    },
    "es": "assets/banners/b_1_1-es.webp",
    "en": "assets/banners/b_1_1-en.webp",
-   "w": {
-    "vipweek": "西语槽位放的是英文图（已知，暂不改）"
-   },
    "dl": {
     "es": {
      "p": "assets/banners/orig/b_1_1-es.jpg",
@@ -9569,8 +9566,31 @@ window.BETROIA_DATA = {
    "pt": {
     "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
-   "noimg": 1,
-   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 活动弹窗 › [13]首次充值活动"
+   "es": "assets/banners/pop_firstdep_act-es.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_firstdep_act-es.png",
+     "s": "1142×1771 · PNG · 691 KB",
+     "d": "1142×1771"
+    }
+   },
+   "vars": [
+    {
+     "l": "奖励表下半",
+     "es": {
+      "p": "assets/banners/orig/pop_firstdep_act-v1-es.png",
+      "s": "564×875 · PNG · 272 KB",
+      "d": "564×875",
+      "t": "assets/banners/pop_firstdep_act-v1-es.webp",
+      "ts": [
+       232,
+       360
+      ]
+     }
+    }
+   ],
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 活动弹窗 › [13]首次充值活动",
+   "sp_zh": "首存奖励表，最高 50%"
   },
   {
    "id": "res_homefloat",

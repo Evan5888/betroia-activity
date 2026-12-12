@@ -1200,9 +1200,9 @@ function bxByPage() {
   return '<div class="bx-bypg' + (pdir ? ' has-dir' : '') + '">' + pdir + '<div class="bx-pbody">' + shown.map(g => {
     const cs = cards.filter(c => c.g === g), pages = [...new Set(cs.map(c => c.pg))];
     const body = pages.length > 1 && ['首页', '休闲', '真人', 'Casino', 'iOS'].indexOf(g) >= 0
-      ? pages.map(pg => '<div class="bx-sub">' + esc(pg) + '</div><div class="bx-list" style="margin-top:0">' + cs.filter(c => c.pg === pg).map(bxCard).join('') + '</div>').join('')
-      : '<div class="bx-list">' + cs.map(bxCard).join('') + '</div>';
-    return '<section class="bx-grp" id="bx-' + BX_GROUPS.indexOf(g) + '"><div class="dh"><h2>' + esc(g) + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + cs.filter(c => !bxFold(c)).length + '</span></h2>' + (cs.some(bxFold) ? '<p>另有 ' + cs.filter(bxFold).length + ' 处已关闭 / 未发布</p>' : '') + '</div>' + body + '</section>';
+      ? pages.map(pg => '<div class="bx-sub">' + esc(pg) + '</div>' + bxListFold(cs.filter(c => c.pg === pg), ' style="margin-top:0"')).join('')
+      : bxListFold(cs);
+    return '<section class="bx-grp" id="bx-' + BX_GROUPS.indexOf(g) + '"><div class="dh"><h2>' + esc(g) + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + cs.filter(c => !bxFold(c)).length + '</span></h2>' + (cs.some(bxFold) ? '<p>另有 ' + bxFoldTxt(cs) + '</p>' : '') + '</div>' + body + '</section>';
   }).join('') + '</div></div>';
 }
 /* BET-98 order+fold */
@@ -1211,16 +1211,18 @@ const BX_UNPUB = ["体育首页配置"];
 const bxSegs = c => (c.bp || '').split('›').map(s => s.trim());
 const bxPage = c => { const s = bxSegs(c).find(x => x in BX_FE); return s == null ? null : s; };
 const bxFold = c => !!c.off || !!c.dr || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
+const bxDr = c => !!c.dr || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);
+const bxFoldTxt = cs => { const x = cs.filter(c => bxFold(c) && !bxDr(c)).length, y = cs.filter(bxDr).length; return [x ? x + ' 处已关闭' : '', y ? y + ' 处未发布' : ''].filter(Boolean).join('、'); };
 const bxCat = c => c.t === '活动页' ? 1 : c.t === '首页轮播' ? 2 : c.t === '弹窗' ? 3 : (['侧边栏', '菜单栏', '顶部栏'].indexOf(c.t) >= 0 || c.g === '浮标' || /菜单栏|顶部栏|浮标/.test(c.pg || '')) ? 4 : c.t === '图片资源' ? 5 : 6;
 function bxOrder(cs) {
   const pr = c => { const p = bxPage(c); return p == null ? 99 : BX_FE[p]; };
   return cs.slice().sort((x, y) => (bxFold(x) - bxFold(y)) || bxCat(x) - bxCat(y) ||
     (bxCat(x) === 2 ? pr(x) - pr(y) || (x.so == null ? 999 : x.so) - (y.so == null ? 999 : y.so) : 0) || x.i - y.i);
 }
-function bxListFold(cs) {
-  const op = cs.filter(c => !bxFold(c)), fd = cs.filter(bxFold);
-  return (op.length ? '<div class="bx-list">' + op.map(bxCard).join('') + '</div>' : '') +
-    (fd.length ? '<details class="bx-fold"><summary><span class="bx-fa" aria-hidden="true"></span>已关闭 / 未发布 ' + fd.length + ' 处<span class="bx-fh">点击展开</span></summary><div class="bx-list">' + fd.map(bxCard).join('') + '</div></details>' : '');
+function bxListFold(cs, st) {
+  const op = cs.filter(c => !bxFold(c)), cl = cs.filter(c => bxFold(c) && !bxDr(c)), dr = cs.filter(bxDr);
+  const fd = (lab, xs, k) => xs.length ? '<details class="bx-fold" data-f="' + k + '"><summary><span class="bx-fa" aria-hidden="true"></span>' + lab + ' ' + xs.length + ' 处<span class="bx-fh">点击展开</span></summary><div class="bx-list">' + xs.map(bxCard).join('') + '</div></details>' : '';
+  return (op.length ? '<div class="bx-list"' + (st || '') + '>' + op.map(bxCard).join('') + '</div>' : '') + fd('已关闭', cl, 'off') + fd('未发布', dr, 'dr');
 }
 function bxMatrix() {
   const all = bxCards();
@@ -1239,7 +1241,7 @@ function bxMatrix() {
     (offl.length ? '<details class="bx-dirx"' + (offl.some(r => r.id === BS.dir) ? ' open' : '') + '><summary><span class="bx-fa" aria-hidden="true"></span>已下线活动 ' + offl.length + ' 个</summary>' + offl.map(r => di(r.id, name(r), r.on)).join('') + '</details>' : '') + '</nav>' : '';
   const sec = r => {
     const a = r.a, k = r.cs.length - r.on, n = r.cs.filter(c => c.t === '首页轮播' && !bxFold(c)).length, pt = a && (r.cs[0] || {}).sp_zh;
-    const sub = (a ? esc(a.cat) + ' · ' + r.on + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') : r.on + ' 处') + (k ? ' · 另有 ' + k + ' 处已关闭 / 未发布' : '');
+    const sub = (a ? esc(a.cat) + ' · ' + r.on + ' 处曝光' + (n ? '（Banner ' + n + '）' : '') : r.on + ' 处') + (k ? ' · 另有 ' + bxFoldTxt(r.cs) : '');
     return '<section class="bx-grp" id="bxa-' + r.id + '"><div class="dh"><h2>' + (a ? '<a class="bx-an" href="#a-' + a.id + '" data-act="goto" data-v="' + a.id + '" title="在活动明细中查看">' + esc(a.name) + '</a>' : '其他弹窗') + '<span class="gc" style="color:var(--long);background:var(--long-bg)">' + r.on + '</span></h2><p>' + sub + '</p>' + '</div>' + bxListFold(r.cs) + '</section>';
   };
   const offN = new Set(offl.flatMap(r => r.cs.map(c => c.id))).size;

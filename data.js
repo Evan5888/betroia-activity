@@ -2574,12 +2574,6 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "侧边栏",
-     "place": "侧边栏菜单代理图",
-     "g": "侧边栏",
-     "thumb": "assets/banners/side_agent-es.webp"
-    },
-    {
-     "type": "侧边栏",
      "place": "体育侧边栏代理邀请",
      "g": "侧边栏",
      "thumb": "assets/banners/sportside_agent-es.webp"
@@ -2678,12 +2672,6 @@ window.BETROIA_DATA = {
      "place": "Casino首页 排序13",
      "g": "Casino",
      "thumb": "assets/banners/c_cas_13-es.webp"
-    },
-    {
-     "type": "侧边栏",
-     "place": "侧边栏菜单代理图",
-     "g": "侧边栏",
-     "thumb": "assets/banners/side_agent-es.webp"
     },
     {
      "type": "侧边栏",
@@ -2859,12 +2847,6 @@ window.BETROIA_DATA = {
      "place": "Casino首页·非默认 排序3",
      "g": "Casino",
      "thumb": "assets/banners/b_4_3-es.webp"
-    },
-    {
-     "type": "侧边栏",
-     "place": "侧边栏菜单代理图",
-     "g": "侧边栏",
-     "thumb": "assets/banners/side_agent-es.webp"
     },
     {
      "type": "侧边栏",
@@ -5110,7 +5092,50 @@ window.BETROIA_DATA = {
      }
     ]
    ],
-   "exposure": [],
+   "exposure": [
+    {
+     "type": "首页轮播",
+     "place": "首页 排序1",
+     "g": "首页",
+     "thumb": "assets/banners/b_0_1x-es-x317.webp"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表",
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-xmasny-es-x317.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边栏菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_xmas-es-x317.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边菜单栏_安卓 菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_and_xmas-es-x317.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边菜单栏_IOS 菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_ios_xmas-es-x317.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边菜单栏_安卓Lite 菜单代理图",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_lite_xmas-es-x317.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "系统弹窗·已登录 + 未登录",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_xmasny-es-x317.webp"
+    }
+   ],
    "wagerType": "奖励打码"
   }
  ],
@@ -8216,52 +8241,48 @@ window.BETROIA_DATA = {
    ]
   },
   {
-   "id": "side_agent",
+   "id": "side_xmas",
    "g": "侧边栏",
    "t": "侧边栏",
    "pg": "侧边菜单栏",
    "so": 0,
    "as": [
-    "agent",
-    "invite",
-    "chest"
+    "xmasny"
    ],
    "pt": {
-    "agent": "邀请好友赚收益，收益可提现",
-    "invite": "邀请人每位 100 MXN，被邀请人 50 MXN",
-    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
    },
-   "es": "assets/banners/side_agent-es.webp",
-   "en": "assets/banners/side_agent-en.webp",
+   "es": "assets/banners/side_xmas-es-x317.webp",
+   "en": "assets/banners/side_xmas-en-x317.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/side_agent-es.png",
-     "s": "648×231 · PNG · 75 KB",
-     "d": "648×231"
+     "p": "assets/banners/orig/side_xmas-es-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
     },
     "en": {
-     "p": "assets/banners/orig/side_agent-en.png",
-     "s": "648×231 · PNG · 74 KB",
-     "d": "648×231"
+     "p": "assets/banners/orig/side_xmas-en-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/side_agent-v1-es.png",
-      "s": "1053×240 · PNG · 108 KB",
+      "p": "assets/banners/orig/side_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
       "d": "1053×240",
-      "t": "assets/banners/side_agent-v1-es.webp",
+      "t": "assets/banners/side_xmas-v1-es-x317.webp",
       "ts": [
        480,
        109
       ]
      },
      "en": {
-      "p": "assets/banners/orig/side_agent-v1-en.png",
-      "s": "1053×240 · PNG · 110 KB",
+      "p": "assets/banners/orig/side_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
       "d": "1053×240",
-      "t": "assets/banners/side_agent-v1-en.webp",
+      "t": "assets/banners/side_xmas-v1-en-x317.webp",
       "ts": [
        480,
        109
@@ -8271,20 +8292,20 @@ window.BETROIA_DATA = {
     },
     {
      "es": {
-      "p": "assets/banners/orig/side_agent-v2-es.png",
-      "s": "126×150 · PNG · 15 KB",
+      "p": "assets/banners/orig/side_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
       "d": "126×150",
-      "t": "assets/banners/side_agent-v2-es.webp",
+      "t": "assets/banners/side_xmas-v2-es-x317.webp",
       "ts": [
        126,
        150
       ]
      },
      "en": {
-      "p": "assets/banners/orig/side_agent-v2-en.png",
-      "s": "126×150 · PNG · 15 KB",
+      "p": "assets/banners/orig/side_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
       "d": "126×150",
-      "t": "assets/banners/side_agent-v2-en.webp",
+      "t": "assets/banners/side_xmas-v2-en-x317.webp",
       "ts": [
        126,
        150
@@ -8293,9 +8314,243 @@ window.BETROIA_DATA = {
      "l": "收起态小图"
     }
    ],
-   "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
-   "sp_zh": "邀请赚钱，邀请收益可提现",
-   "dm": "仅 betroia.com / twa / playx"
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
+   "sp_zh": "圣诞彩灯：100 次免费旋转 + MX$80 免费",
+   "dm": "仅 betroia.com / playx"
+  },
+  {
+   "id": "side_and_xmas",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏_安卓",
+   "so": 0,
+   "as": [
+    "xmasny"
+   ],
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/side_and_xmas-es-x317.webp",
+   "en": "assets/banners/side_and_xmas-en-x317.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/side_and_xmas-es-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    },
+    "en": {
+     "p": "assets/banners/orig/side_and_xmas-en-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/side_and_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_and_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_and_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_and_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "l": "H5"
+    },
+    {
+     "es": {
+      "p": "assets/banners/orig/side_and_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_and_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_and_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_and_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "l": "收起态小图"
+    }
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
+   "sp_zh": "圣诞彩灯：100 次免费旋转 + MX$80 免费",
+   "dm": "仅 storea.betroia.com"
+  },
+  {
+   "id": "side_ios_xmas",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏_IOS",
+   "so": 0,
+   "as": [
+    "xmasny"
+   ],
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/side_ios_xmas-es-x317.webp",
+   "en": "assets/banners/side_ios_xmas-en-x317.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/side_ios_xmas-es-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    },
+    "en": {
+     "p": "assets/banners/orig/side_ios_xmas-en-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/side_ios_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ios_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ios_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ios_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "l": "H5"
+    },
+    {
+     "es": {
+      "p": "assets/banners/orig/side_ios_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_ios_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ios_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_ios_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "l": "收起态小图"
+    }
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏_IOS › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
+   "sp_zh": "圣诞彩灯：100 次免费旋转 + MX$80 免费",
+   "dm": "仅 storex.betroia.com"
+  },
+  {
+   "id": "side_lite_xmas",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏_安卓Lite",
+   "so": 0,
+   "as": [
+    "xmasny"
+   ],
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/side_lite_xmas-es-x317.webp",
+   "en": "assets/banners/side_lite_xmas-en-x317.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/side_lite_xmas-es-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    },
+    "en": {
+     "p": "assets/banners/orig/side_lite_xmas-en-x317.jpg",
+     "s": "648×300 · JPG · 35 KB",
+     "d": "648×300"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/side_lite_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_lite_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_lite_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "l": "H5"
+    },
+    {
+     "es": {
+      "p": "assets/banners/orig/side_lite_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_lite_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_lite_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "l": "收起态小图"
+    }
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
+   "sp_zh": "圣诞彩灯：100 次免费旋转 + MX$80 免费",
+   "dm": "仅 twa.betroia.com"
   },
   {
    "id": "side_dl",
@@ -8373,7 +8628,7 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
    "sp_zh": "下载 APP，领取专属奖金",
-   "dm": "仅 betroia.com / twa / playx"
+   "dm": "仅 betroia.com / playx"
   },
   {
    "id": "res_depbanner",
@@ -9144,6 +9399,34 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序6（西语/英语分别配置）",
    "sp_zh": "幸运转盘"
+  },
+  {
+   "id": "off-xmasny",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "xmasny"
+   ],
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/off-xmasny-es-x317.webp",
+   "en": "assets/banners/off-xmasny-en-x317.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-xmasny-es-x317.jpg",
+     "s": "1053×510 · JPG · 111 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-xmasny-en-x317.jpg",
+     "s": "1053×510 · JPG · 111 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 2026圣诞点灯（排序1，2026-12-15 00:00 – 12-27 23:59:59）",
+   "sp_zh": "这个圣诞 100 次免费旋转 + MX$80 免费"
   },
   {
    "id": "off-sportsdaily",
@@ -10573,31 +10856,33 @@ window.BETROIA_DATA = {
    "sp_zh": "首存 +50%"
   },
   {
-   "id": "b_0_1",
+   "id": "b_0_1x",
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
    "so": 1,
    "as": [
-    "tadadaily"
+    "xmasny"
    ],
-   "es": "assets/banners/b_0_1-es.webp",
-   "en": "assets/banners/b_0_1-en.webp",
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/b_0_1x-es-x317.webp",
+   "en": "assets/banners/b_0_1x-en-x317.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/b_0_1-es.jpg",
-     "s": "888×390 · JPG · 53 KB",
+     "p": "assets/banners/orig/b_0_1x-es-x317.jpg",
+     "s": "888×390 · JPG · 82 KB",
      "d": "888×390"
     },
     "en": {
-     "p": "assets/banners/orig/b_0_1-en.jpg",
-     "s": "888×390 · JPG · 53 KB",
+     "p": "assets/banners/orig/b_0_1x-en-x317.jpg",
+     "s": "888×390 · JPG · 82 KB",
      "d": "888×390"
     }
    },
-   "off": 1,
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语/英语分别配置）",
-   "sp_zh": "TADA 每日竞标赛，15 天奖池 MXN$300,000",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语/英语分别配置；点击打开内部弹窗）",
+   "sp_zh": "圣诞彩灯",
    "dm": "storea.betroia.com 不显示"
   },
   {
@@ -10655,158 +10940,32 @@ window.BETROIA_DATA = {
    "sp_zh": "翻卡赢最高 $100,000"
   },
   {
-   "id": "x_xmas_off",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "xmasny"
-   ],
-   "es": "assets/banners/x_xmas_off-es.webp",
-   "en": "assets/banners/x_xmas_off-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/x_xmas_off-es.jpg",
-     "s": "1053×510 · JPG · 99 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/x_xmas_off-en.jpg",
-     "s": "1053×510 · JPG · 102 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "线下活动（待配置）",
-   "sp_zh": "节日期间最高 245 次免费旋转",
-   "up": 1
-  },
-  {
-   "id": "x_xmas_1",
-   "g": "首页",
-   "t": "首页轮播",
-   "pg": "首页",
-   "as": [
-    "xmasny"
-   ],
-   "es": "assets/banners/x_xmas_1-es.webp",
-   "en": "assets/banners/x_xmas_1-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/x_xmas_1-es.jpg",
-     "s": "888×390 · JPG · 82 KB",
-     "d": "888×390"
-    },
-    "en": {
-     "p": "assets/banners/orig/x_xmas_1-en.jpg",
-     "s": "888×390 · JPG · 82 KB",
-     "d": "888×390"
-    }
-   },
-   "vars": [
-    {
-     "l": "竖版",
-     "es": {
-      "p": "assets/banners/orig/x_xmas_1-v1-es.jpg",
-      "s": "1170×2532 · JPG · 340 KB",
-      "d": "1170×2532",
-      "t": "assets/banners/x_xmas_1-v1-es.webp",
-      "ts": [
-       166,
-       360
-      ]
-     },
-     "en": {
-      "p": "assets/banners/orig/x_xmas_1-v1-en.jpg",
-      "s": "1170×2532 · JPG · 341 KB",
-      "d": "1170×2532",
-      "t": "assets/banners/x_xmas_1-v1-en.webp",
-      "ts": [
-       166,
-       360
-      ]
-     }
-    }
-   ],
-   "bp": "首页轮播图（待配置）",
-   "sp_zh": "圣诞彩灯",
-   "up": 1
-  },
-  {
-   "id": "x_xmas_2",
-   "g": "首页",
-   "t": "首页轮播",
-   "pg": "首页",
-   "as": [
-    "xmasny"
-   ],
-   "es": "assets/banners/x_xmas_2-es.webp",
-   "en": "assets/banners/x_xmas_2-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/x_xmas_2-es.jpg",
-     "s": "888×390 · JPG · 62 KB",
-     "d": "888×390"
-    },
-    "en": {
-     "p": "assets/banners/orig/x_xmas_2-en.jpg",
-     "s": "888×390 · JPG · 61 KB",
-     "d": "888×390"
-    }
-   },
-   "vars": [
-    {
-     "l": "竖版",
-     "es": {
-      "p": "assets/banners/orig/x_xmas_2-v1-es.jpg",
-      "s": "1170×2532 · JPG · 227 KB",
-      "d": "1170×2532",
-      "t": "assets/banners/x_xmas_2-v1-es.webp",
-      "ts": [
-       166,
-       360
-      ]
-     },
-     "en": {
-      "p": "assets/banners/orig/x_xmas_2-v1-en.jpg",
-      "s": "1170×2532 · JPG · 221 KB",
-      "d": "1170×2532",
-      "t": "assets/banners/x_xmas_2-v1-en.webp",
-      "ts": [
-       166,
-       360
-      ]
-     }
-    }
-   ],
-   "bp": "首页轮播图（待配置）",
-   "sp_zh": "元旦烟花",
-   "up": 1
-  },
-  {
-   "id": "x_xmas_pop",
+   "id": "pop_xmasny",
    "g": "弹窗",
    "t": "弹窗",
-   "pg": "系统弹窗·已登录",
+   "pg": "系统弹窗·已登录 + 未登录",
    "as": [
     "xmasny"
    ],
-   "es": "assets/banners/x_xmas_pop-es.webp",
-   "en": "assets/banners/x_xmas_pop-en.webp",
+   "pt": {
+    "xmasny": "集雪花点亮圣诞树 12 盏灯，每盏一份奖励（12-16 ~ 12-27）"
+   },
+   "es": "assets/banners/pop_xmasny-es-x317.webp",
+   "en": "assets/banners/pop_xmasny-en-x317.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/x_xmas_pop-es.png",
-     "s": "1500×1984 · PNG · 1.2 MB",
-     "d": "1500×1984"
+     "p": "assets/banners/orig/pop_xmasny-es-x317.png",
+     "s": "750×992 · PNG · 457 KB",
+     "d": "750×992"
     },
     "en": {
-     "p": "assets/banners/orig/x_xmas_pop-en.png",
-     "s": "1500×1984 · PNG · 1.2 MB",
-     "d": "1500×1984"
+     "p": "assets/banners/orig/pop_xmasny-en-x317.png",
+     "s": "750×992 · PNG · 449 KB",
+     "d": "750×992"
     }
    },
-   "bp": "已登录系统弹窗（待配置）",
-   "sp_zh": "节日期间最高赢 245 次免费旋转",
-   "up": 1
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗（每日一次）、未登录弹窗（每次弹出） › 系统弹窗 › 2026圣诞点灯（按钮 Light it up！，打开内部弹窗）",
+   "sp_zh": "100 次免费旋转 + MX$80 免费投注"
   }
  ]
 };

@@ -1245,7 +1245,7 @@ function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;
   const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
   const bd = w => '<span class="pw">' + esc(w) + '</span>';
-  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : c.up ? '<span class="pw pw-up">待上线 · 尚未配置，不计入曝光</span>' : '';
+  let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示' + (c.ot ? ' · 下线时间 ' + esc(c.ot) : '') + '</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : c.up ? '<span class="pw pw-up">待上线 · 尚未配置，不计入曝光</span>' : '';
   if (!c.as.length && c.na) badges += '<span class="pw pw-na">非活动入口</span>';
   if (c.wc) badges += bd(c.wc);
   if (c.dm) badges += '<span class="pw pw-dm">' + esc(c.dm) + '</span>';

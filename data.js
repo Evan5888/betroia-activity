@@ -1363,48 +1363,6 @@ window.BETROIA_DATA = {
    ],
    "exposure": [
     {
-     "type": "首页轮播",
-     "place": "首页 排序7",
-     "g": "首页",
-     "thumb": "assets/banners/b_0_7-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "休闲首页 排序6",
-     "g": "休闲",
-     "thumb": "assets/banners/b_2_6-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "真人首页 排序6",
-     "g": "真人",
-     "thumb": "assets/banners/b_3_6-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "Casino首页·非默认 排序6",
-     "g": "Casino",
-     "thumb": "assets/banners/b_4_6-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "iOS 首页 排序5",
-     "g": "iOS",
-     "thumb": "assets/banners/b_5_5-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "iOS Casino 排序4",
-     "g": "iOS",
-     "thumb": "assets/banners/b_6_4-es.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "Casino首页 排序9",
-     "g": "Casino",
-     "thumb": "assets/banners/c_cas_9-es-09a4ad.webp"
-    },
-    {
      "type": "活动页",
      "place": "线下活动列表",
      "g": "线下活动列表",
@@ -5168,6 +5126,56 @@ window.BETROIA_DATA = {
  ],
  "log": [
   {
+   "id": "L55",
+   "d": "2026-12-16",
+   "tm": "07:15",
+   "tag": "更新",
+   "acts": [],
+   "extra": [
+    "BETROIA 基础设置"
+   ],
+   "lines": [
+    "余额小于等于 MX$3 时，若领取彩金或储值，其打码量要求清空"
+   ],
+   "note": "",
+   "tables": []
+  },
+  {
+   "id": "L54",
+   "d": "2026-12-16",
+   "tm": "06:07",
+   "tag": "更新",
+   "acts": [
+    "wheel"
+   ],
+   "extra": [],
+   "lines": [
+    "幸运转盘首页轮播图下线：首页、休闲首页、真人首页、Casino首页、iOS 首页、iOS Casino",
+    "下线时间：2026-12-16 06:07（墨西哥时间）"
+   ],
+   "note": "仅下线轮播图，活动仍在线",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "活动",
+      "items": [
+       {
+        "k": "更新活动",
+        "t": "幸运转盘 首页轮播图下线"
+       },
+       {
+        "t": "位置：首页、休闲首页、真人首页、Casino首页、iOS 首页、iOS Casino"
+       },
+       {
+        "t": "活动仍在线"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "L53",
    "d": "2026-12-16",
    "tm": "04:50",
@@ -7367,7 +7375,9 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序6（西语/英语分别配置）",
    "sp_zh": "幸运转盘最高 $777",
-   "dm": "仅 storea.betroia.com"
+   "dm": "仅 storea.betroia.com",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "b_6_2",
@@ -7454,7 +7464,9 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "幸运转盘最高赢 $777"
+   "sp_zh": "幸运转盘最高赢 $777",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "b_6_5",
@@ -7698,7 +7710,9 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序5（西语/英语分别配置）",
-   "sp_zh": "幸运转盘最高赢 $777"
+   "sp_zh": "幸运转盘最高赢 $777",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "b_5_6",
@@ -8213,7 +8227,9 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序6（西语/英语分别配置）",
-   "sp_zh": "幸运转盘"
+   "sp_zh": "幸运转盘",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "sportside_agent",
@@ -9531,7 +9547,9 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序6（西语/英语分别配置）",
-   "sp_zh": "幸运转盘"
+   "sp_zh": "幸运转盘",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "off-xmasny",
@@ -10193,7 +10211,9 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序7（西语/英语分别配置）",
    "sp_zh": "幸运转盘",
-   "dm": "storea.betroia.com 不显示"
+   "off": 1,
+   "dm": "storea.betroia.com 不显示",
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "b_0_8",
@@ -10400,7 +10420,8 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序6（西语/英语分别配置）",
    "sp_zh": "幸运转盘",
-   "off": 1
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "home_competition",
@@ -10704,7 +10725,9 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序9（西语/英语分别配置）",
-   "sp_zh": "幸运转盘：转动赢取最高 MX$177.77"
+   "sp_zh": "幸运转盘：转动赢取最高 MX$177.77",
+   "off": 1,
+   "hint": "下线时间：2026-12-16 06:07（墨西哥时间）"
   },
   {
    "id": "c_cas_10",

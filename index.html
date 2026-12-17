@@ -855,9 +855,7 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-di[data-c="竞标赛"]{--cc:#be123c;--cb:#ffe8ed;--cl:#f5b0c0}
 .bx-di[data-c]>span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cc);margin-right:7px;vertical-align:1px}
 .bx-di[data-c]:not([aria-current=true]) b{color:var(--cc);background:var(--cb)}
-.bx-leg{display:flex;flex-wrap:wrap;gap:4px;flex-basis:100%;margin-bottom:2px}
-.bx-leg .cat{font-size:11px;padding:0 7px}
-@media (min-width:1200px){.bx-leg{padding:0 8px 8px;margin:0 0 4px;border-bottom:1px dashed var(--line2)}.bx-di[data-c][aria-current=true]{background:var(--cb);color:var(--cc)}.bx-di[data-c][aria-current=true] b{background:var(--cc);color:#fff}}
+@media (min-width:1200px){.bx-di[data-c][aria-current=true]{background:var(--cb);color:var(--cc)}.bx-di[data-c][aria-current=true] b{background:var(--cc);color:#fff}}
 </style>
 </head>
 <body data-view="sum">
@@ -1327,9 +1325,7 @@ function bxMatrix() {
   if (BS.dir && !rows.some(r => r.id === BS.dir)) BS.dir = '';
   const tot = new Set(rows.filter(r => !r.x).flatMap(r => r.cs.filter(c => !bxFold(c)).map(c => c.id))).size;
   const di = (v, lab, n, c) => '<button type="button" class="bx-di" data-act="bxj" data-v="' + v + '"' + (c ? ' data-c="' + esc(c) + '"' : '') + ' aria-current="' + (BS.dir === v) + '"><span>' + esc(lab) + '</span><b>' + n + '</b></button>';
-  const legCats = [...new Set(rows.filter(r => !r.x && r.a).map(r => r.a.cat))];
-  const leg = legCats.length ? '<div class="bx-leg" aria-label="类型图例">' + legCats.map(c => '<span class="cat" data-c="' + esc(c) + '">' + esc(c) + '</span>').join('') + '</div>' : '';
-  const dir = rows.length > 1 ? '<nav class="bx-dir" aria-label="活动目录"><div class="bx-dirh">活动目录</div>' + leg + di('', '全部', tot) + rows.filter(r => !r.x).map(r => di(r.id, name(r), r.on, r.a && r.a.cat)).join('') +
+  const dir = rows.length > 1 ? '<nav class="bx-dir" aria-label="活动目录"><div class="bx-dirh">活动目录</div>' + di('', '全部', tot) + rows.filter(r => !r.x).map(r => di(r.id, name(r), r.on, r.a && r.a.cat)).join('') +
     (offl.length ? '<details class="bx-dirx"' + (offl.some(r => r.id === BS.dir) ? ' open' : '') + '><summary><span class="bx-fa" aria-hidden="true"></span>已下线活动 ' + offl.length + ' 个</summary>' + offl.map(r => di(r.id, name(r), r.on)).join('') + '</details>' : '') + '</nav>' : '';
   const sec = r => {
     const a = r.a, k = r.cs.length - r.on, n = r.cs.filter(c => c.t === '首页轮播' && !bxFold(c)).length, pt = a && (r.cs[0] || {}).sp_zh;

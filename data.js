@@ -5145,25 +5145,12 @@ window.BETROIA_DATA = {
    "d": "2026-12-16",
    "tm": "23:52",
    "tag": "更新",
-   "acts": [
-    "app",
-    "firstdep",
-    "signin7",
-    "newloss",
-    "wheel",
-    "gacha",
-    "dailyloss",
-    "vipup",
-    "vipday",
-    "vipweek",
-    "vipmonth",
-    "vipsport"
-   ],
+   "acts": [],
    "extra": [
-    "系统活动排序"
+    "系统活动前台排序调整"
    ],
    "lines": [
-    "系统活动前台排序调整：APP下载登录奖励排第一，其后为新用户活动、常规活动和 VIP 活动"
+    "APP下载登录奖励排第一，其后为新用户活动、常规活动和 VIP 活动"
    ],
    "note": "",
    "tables": [
@@ -5244,7 +5231,7 @@ window.BETROIA_DATA = {
       "c": "排序",
       "items": [
        {
-        "t": "系统活动前台排序调整：APP下载登录奖励排第一，其后为新用户活动、常规活动和 VIP 活动"
+        "t": "APP下载登录奖励排第一，其后为新用户活动、常规活动和 VIP 活动"
        }
       ]
      }
@@ -5256,30 +5243,12 @@ window.BETROIA_DATA = {
    "d": "2026-12-16",
    "tm": "23:45",
    "tag": "更新",
-   "acts": [
-    "xmasny",
-    "jackpot",
-    "firstdep",
-    "signin7",
-    "newloss",
-    "cycle7",
-    "wheel",
-    "gacha",
-    "dailyloss",
-    "vipweek",
-    "vipup",
-    "vipday",
-    "vipmonth",
-    "sportsdaily",
-    "sportscombo",
-    "vipsport",
-    "chest"
-   ],
+   "acts": [],
    "extra": [
-    "线下活动排序"
+    "线下活动前台排序调整"
    ],
    "lines": [
-    "线下活动前台排序调整：按玩家从进站到留存的顺序排列，新用户活动靠前",
+    "按玩家从进站到留存的顺序排列，新用户活动靠前",
     "7、11 预留给后续新活动"
    ],
    "note": "",
@@ -5372,7 +5341,7 @@ window.BETROIA_DATA = {
       "c": "排序",
       "items": [
        {
-        "t": "线下活动前台排序调整：按玩家从进站到留存的顺序排列，新用户活动靠前"
+        "t": "按玩家从进站到留存的顺序排列，新用户活动靠前"
        },
        {
         "t": "7、11 预留给后续新活动"

@@ -11487,9 +11487,9 @@ window.BETROIA_DATA = {
   "vipsport",
   "sportsdaily",
   "sportscombo",
+  "chest",
   "invite",
   "agent",
-  "chest",
   "smboost",
   "smtg"
  ]

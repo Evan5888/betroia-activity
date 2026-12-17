@@ -583,7 +583,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "首页 排序6",
+     "place": "首页 排序7",
      "g": "首页",
      "thumb": "assets/banners/b_0_6-es.webp"
     },
@@ -1523,7 +1523,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "首页 排序5",
+     "place": "首页 排序6",
      "g": "首页",
      "thumb": "assets/banners/b_0_5-es.webp"
     },
@@ -1676,7 +1676,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "首页 排序3",
+     "place": "首页 排序4",
      "g": "首页",
      "thumb": "assets/banners/b_0_3-es.webp"
     },
@@ -2052,7 +2052,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "首页 排序2",
+     "place": "首页 排序3",
      "g": "首页",
      "thumb": "assets/banners/b_0_2-es.webp"
     },
@@ -2401,7 +2401,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "首页 排序4",
+     "place": "首页 排序5",
      "g": "首页",
      "thumb": "assets/banners/b_0_4-es.webp"
     },
@@ -4857,7 +4857,14 @@ window.BETROIA_DATA = {
      }
     ]
    ],
-   "exposure": []
+   "exposure": [
+    {
+     "type": "首页轮播",
+     "place": "首页 排序2",
+     "g": "首页",
+     "thumb": "assets/banners/b_0_2p-es-pp80.webp"
+    }
+   ]
   },
   {
    "id": "xmasny",
@@ -5133,6 +5140,21 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L58",
+   "d": "2026-12-16",
+   "tm": "23:13",
+   "tag": "更新",
+   "acts": [
+    "ppxmas"
+   ],
+   "extra": [],
+   "lines": [
+    "PP圣诞嘉年华竞标赛轮播图上线：首页 排序2（首页组件配置_new 首页活动轮播图，西语/英语）"
+   ],
+   "note": "",
+   "tables": []
+  },
   {
    "id": "L57",
    "d": "2026-12-16",
@@ -10099,11 +10121,42 @@ window.BETROIA_DATA = {
    "sp_zh": "新用户首存最高 50%"
   },
   {
-   "id": "b_0_2",
+   "id": "b_0_2p",
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
    "so": 2,
+   "as": [
+    "ppxmas"
+   ],
+   "pt": {
+    "ppxmas": "PP 圣诞嘉年华竞标赛，两周现金总奖池 80,000 MXN（12-17 ~ 12-30）"
+   },
+   "es": "assets/banners/b_0_2p-es-pp80.webp",
+   "en": "assets/banners/b_0_2p-en-pp80.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_0_2p-es-pp80.jpg",
+     "s": "888×390 · JPG · 63 KB",
+     "d": "888×390"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_0_2p-en-pp80.jpg",
+     "s": "888×390 · JPG · 63 KB",
+     "d": "888×390"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序2（西语/英语分别配置；点击跳转厂商游戏列表）",
+   "sp_zh": "PP 圣诞嘉年华，总奖池 MXN 80,000（12 月 17–30 日）",
+   "dm": "storea.betroia.com 不显示",
+   "lt": "2026-12-16 23:13（墨西哥时间）"
+  },
+  {
+   "id": "b_0_2",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 3,
    "as": [
     "vipweek"
    ],
@@ -10124,7 +10177,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序2（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序3（西语/英语分别配置）",
    "sp_zh": "返现 20%",
    "dm": "storea.betroia.com 不显示"
   },
@@ -10133,7 +10186,7 @@ window.BETROIA_DATA = {
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
-   "so": 3,
+   "so": 4,
    "as": [
     "vipup"
    ],
@@ -10154,7 +10207,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序3（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序4（西语/英语分别配置）",
    "sp_zh": "升级 $100,000",
    "dm": "storea.betroia.com 不显示"
   },
@@ -10163,7 +10216,7 @@ window.BETROIA_DATA = {
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
-   "so": 4,
+   "so": 5,
    "as": [
     "vipmonth"
    ],
@@ -10184,7 +10237,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序4（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序5（西语/英语分别配置）",
    "sp_zh": "月度奖励最高 $7,777.70",
    "dm": "storea.betroia.com 不显示"
   },
@@ -10193,7 +10246,7 @@ window.BETROIA_DATA = {
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
-   "so": 5,
+   "so": 6,
    "as": [
     "gacha"
    ],
@@ -10214,7 +10267,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序5（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序6（西语/英语分别配置）",
    "sp_zh": "扭蛋 MX$50",
    "dm": "storea.betroia.com 不显示"
   },
@@ -10223,7 +10276,7 @@ window.BETROIA_DATA = {
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
-   "so": 6,
+   "so": 7,
    "as": [
     "signin7"
    ],
@@ -10244,7 +10297,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序6（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序7（西语/英语分别配置）",
    "sp_zh": "每日签到",
    "dm": "storea.betroia.com 不显示"
   },
@@ -10253,7 +10306,7 @@ window.BETROIA_DATA = {
    "g": "首页",
    "t": "首页轮播",
    "pg": "首页",
-   "so": 7,
+   "so": 9,
    "as": [
     "wheel"
    ],
@@ -10274,7 +10327,7 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序7（西语/英语分别配置）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序9（西语/英语分别配置）",
    "sp_zh": "幸运转盘",
    "off": 1,
    "ot": "2026-12-16 06:07（墨西哥时间）",

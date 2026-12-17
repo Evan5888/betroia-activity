@@ -843,6 +843,7 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-bypg{margin-top:8px}
 @media (min-width:1200px){.bx-bypg.has-dir{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;align-items:start}.bx-bypg.has-dir .bx-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}}
 /*/bypage_dir*/
+.pw.pw-lt{color:#15803d;background:#ecfdf3;border-color:#a7e3bf}
 </style>
 </head>
 <body data-view="sum">
@@ -1246,6 +1247,7 @@ function bxCard(c) {
   const tag = '<span class="ptag pt-' + k + '"><i>' + esc(c.t) + '</i>' + esc(c.pg) + (c.so != null && c.t === '首页轮播' ? ' 排序' + c.so : (c.so ? ' 排序' + c.so : '')) + '</span>';
   const bd = w => '<span class="pw">' + esc(w) + '</span>';
   let badges = c.off ? '<span class="pw pw-off">已关闭 · 未对外展示' + (c.ot ? ' · 下线时间 ' + esc(c.ot) : '') + '</span>' : c.dr ? '<span class="pw pw-off">草稿未发布，不计入曝光</span>' : c.up ? '<span class="pw pw-up">待上线 · 尚未配置，不计入曝光</span>' : '';
+  if (c.lt && !c.off) badges += '<span class="pw pw-lt">上线时间 ' + esc(c.lt) + '</span>';
   if (!c.as.length && c.na) badges += '<span class="pw pw-na">非活动入口</span>';
   if (c.wc) badges += bd(c.wc);
   if (c.dm) badges += '<span class="pw pw-dm">' + esc(c.dm) + '</span>';

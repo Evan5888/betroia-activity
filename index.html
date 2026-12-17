@@ -1014,6 +1014,7 @@ const DOOR_SUB = {
 };
 function renderOverview() {
   const live = D.statuses.filter(s => s.id === 'long' || s.id === 'limited').flatMap(s => ACTS.filter(a => a.status === s.id));
+  if (D.liveOrder) { const ix = id => { const k = D.liveOrder.indexOf(id); return k < 0 ? 1e4 : k; }; live.sort((a, b) => ix(a.id) - ix(b.id)); }
   const endOf = a => { const m = String(a.period || '').match(/[–-]\s*\d{4}-(\d{2}-\d{2}(?: \d{2}:\d{2})?)/); return m ? '至 ' + m[1] : ''; };
   document.getElementById('ov').innerHTML = '<div class="ov-h"><h2>进行中活动<span class="gc">' + live.length + '</span></h2></div>' +
     '<table class="ovt"><thead><tr><th>活动</th><th>类别</th><th>类型</th><th>核心内容</th><th>最近更新（墨西哥时间）</th></tr></thead><tbody>' +

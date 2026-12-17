@@ -11468,5 +11468,29 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗（每日一次）、未登录弹窗（每次弹出） › 系统弹窗 › 2026圣诞点灯（按钮 Light it up！，打开内部弹窗）",
    "sp_zh": "100 次免费旋转 + MX$80 免费投注"
   }
+ ],
+ "liveOrder": [
+  "app",
+  "firstdep",
+  "signin7",
+  "newloss",
+  "wheel",
+  "gacha",
+  "dailyloss",
+  "xmasny",
+  "ppxmas",
+  "jackpot",
+  "smboost",
+  "smtg",
+  "vipup",
+  "vipday",
+  "vipweek",
+  "vipmonth",
+  "vipsport",
+  "sportsdaily",
+  "sportscombo",
+  "invite",
+  "agent",
+  "chest"
  ]
 };

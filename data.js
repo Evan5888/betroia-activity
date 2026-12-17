@@ -11470,6 +11470,9 @@ window.BETROIA_DATA = {
   }
  ],
  "liveOrder": [
+  "xmasny",
+  "ppxmas",
+  "jackpot",
   "app",
   "firstdep",
   "signin7",
@@ -11477,11 +11480,6 @@ window.BETROIA_DATA = {
   "wheel",
   "gacha",
   "dailyloss",
-  "xmasny",
-  "ppxmas",
-  "jackpot",
-  "smboost",
-  "smtg",
   "vipup",
   "vipday",
   "vipweek",
@@ -11491,6 +11489,8 @@ window.BETROIA_DATA = {
   "sportscombo",
   "invite",
   "agent",
-  "chest"
+  "chest",
+  "smboost",
+  "smtg"
  ]
 };

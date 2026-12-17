@@ -422,7 +422,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序4",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-firstdep-es.webp"
     },
@@ -619,7 +619,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序5",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-signin7-es.webp"
     },
@@ -705,7 +705,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序6",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-newloss-es.webp"
     },
@@ -865,7 +865,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序8",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-cycle7-es.webp"
     },
@@ -1014,7 +1014,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序12",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-dailyloss-es.webp"
     }
@@ -1364,7 +1364,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序9",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-wheel-es.webp"
     }
@@ -1547,7 +1547,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序10",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-gacha-es.webp"
     }
@@ -1712,7 +1712,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序14",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-vipup-es.webp"
     }
@@ -1877,7 +1877,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序15",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-vipday-es.webp"
     }
@@ -2088,7 +2088,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序13",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-vipweek-es.webp"
     }
@@ -2256,7 +2256,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序19",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-vipsport-es.webp"
     }
@@ -2437,7 +2437,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序16",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-vipmonth-es.webp"
     }
@@ -2840,7 +2840,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序20",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-chest-es.webp"
     }
@@ -2899,7 +2899,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序17",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-sportsdaily-es.webp"
     }
@@ -2964,7 +2964,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序18",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-sportscombo-es.webp"
     }
@@ -3085,7 +3085,7 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序2",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-jackpot-es.webp"
     },
@@ -5101,7 +5101,7 @@ window.BETROIA_DATA = {
     },
     {
      "type": "活动页",
-     "place": "线下活动列表",
+     "place": "线下活动列表 排序1",
      "g": "线下活动列表",
      "thumb": "assets/banners/off-xmasny-es-x317.webp"
     },
@@ -5140,6 +5140,221 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L60",
+   "d": "2026-12-16",
+   "tm": "23:52",
+   "tag": "更新",
+   "acts": [
+    "app",
+    "firstdep",
+    "signin7",
+    "newloss",
+    "wheel",
+    "gacha",
+    "dailyloss",
+    "vipup",
+    "vipday",
+    "vipweek",
+    "vipmonth",
+    "vipsport"
+   ],
+   "extra": [
+    "系统活动排序"
+   ],
+   "lines": [
+    "系统活动前台排序调整：APP下载登录奖励排第一，其后为新用户活动、常规活动和 VIP 活动"
+   ],
+   "note": "",
+   "tables": [
+    {
+     "caption": "系统活动排序（调整后）",
+     "cols": [
+      "排序",
+      "活动ID",
+      "活动"
+     ],
+     "rows": [
+      [
+       "1",
+       "26",
+       "APP下载登录奖励"
+      ],
+      [
+       "2",
+       "13",
+       "新首充活动"
+      ],
+      [
+       "3",
+       "47",
+       "新人七日签到"
+      ],
+      [
+       "4",
+       "94",
+       "新用户日亏损返现"
+      ],
+      [
+       "5",
+       "5",
+       "幸运转盘"
+      ],
+      [
+       "6",
+       "20",
+       "扭蛋活动"
+      ],
+      [
+       "7",
+       "16",
+       "日亏损返现"
+      ],
+      [
+       "8",
+       "31",
+       "VIP-升级奖励"
+      ],
+      [
+       "9",
+       "27",
+       "VIP-日投注返利"
+      ],
+      [
+       "10",
+       "42",
+       "VIP-周亏损返利"
+      ],
+      [
+       "11",
+       "25",
+       "VIP-月固定工资"
+      ],
+      [
+       "12",
+       "76",
+       "VIP活动-体育周返利"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L59",
+   "d": "2026-12-16",
+   "tm": "23:45",
+   "tag": "更新",
+   "acts": [
+    "xmasny",
+    "jackpot",
+    "firstdep",
+    "signin7",
+    "newloss",
+    "cycle7",
+    "wheel",
+    "gacha",
+    "dailyloss",
+    "vipweek",
+    "vipup",
+    "vipday",
+    "vipmonth",
+    "sportsdaily",
+    "sportscombo",
+    "vipsport",
+    "chest"
+   ],
+   "extra": [
+    "线下活动排序"
+   ],
+   "lines": [
+    "线下活动前台排序调整：按玩家从进站到留存的顺序排列，新用户活动靠前",
+    "7、11 预留给后续新活动"
+   ],
+   "note": "",
+   "tables": [
+    {
+     "caption": "线下活动排序（调整后）",
+     "cols": [
+      "排序",
+      "活动"
+     ],
+     "rows": [
+      [
+       "1",
+       "2026圣诞点灯"
+      ],
+      [
+       "2",
+       "TADA竞标赛 jackpot"
+      ],
+      [
+       "3",
+       "PP圣诞竞标赛2026"
+      ],
+      [
+       "4",
+       "新首充活动"
+      ],
+      [
+       "5",
+       "新人七日签到"
+      ],
+      [
+       "6",
+       "新用户日亏损返现"
+      ],
+      [
+       "8",
+       "7日循环签到"
+      ],
+      [
+       "9",
+       "幸运转盘"
+      ],
+      [
+       "10",
+       "扭蛋活动"
+      ],
+      [
+       "12",
+       "日亏损返现"
+      ],
+      [
+       "13",
+       "周亏损返利"
+      ],
+      [
+       "14",
+       "VIP升级奖励"
+      ],
+      [
+       "15",
+       "VIP日投注返利"
+      ],
+      [
+       "16",
+       "VIP月固定工资"
+      ],
+      [
+       "17",
+       "体育每日赔率"
+      ],
+      [
+       "18",
+       "体育串关活动"
+      ],
+      [
+       "19",
+       "体育周返利"
+      ],
+      [
+       "20",
+       "代理宝箱"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "id": "L58",
    "d": "2026-12-16",
@@ -9664,119 +9879,66 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "活动中心 › 线下活动 › 2026圣诞点灯（排序1，2026-12-15 00:00 – 12-27 23:59:59）",
-   "sp_zh": "这个圣诞 100 次免费旋转 + MX$80 免费"
+   "sp_zh": "这个圣诞 100 次免费旋转 + MX$80 免费",
+   "so": 1
   },
   {
-   "id": "off-sportsdaily",
+   "id": "off-jackpot",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "sportsdaily"
+    "jackpot"
    ],
    "pt": {
-    "sportsdaily": "指定投注赔率 +5%"
+    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
    },
-   "es": "assets/banners/off-sportsdaily-es.webp",
-   "en": "assets/banners/off-sportsdaily-en.webp",
+   "es": "assets/banners/off-jackpot-es.webp",
+   "en": "assets/banners/off-jackpot-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-sportsdaily-es.jpg",
-     "s": "1053×510 · JPG · 76 KB",
+     "p": "assets/banners/orig/off-jackpot-es.jpg",
+     "s": "1053×510 · JPG · 105 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-sportsdaily-en.jpg",
-     "s": "1053×510 · JPG · 74 KB",
+     "p": "assets/banners/orig/off-jackpot-en.jpg",
+     "s": "1053×510 · JPG · 104 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › 体育每日赔率",
-   "sp_zh": "每日赔率提升 +5%"
+   "bp": "活动中心 › 线下活动 › TADA竞标赛 jackpot",
+   "sp_zh": "TADA Jackpot 总奖池 MXN20,000,000",
+   "so": 2
   },
   {
-   "id": "off-sportscombo",
+   "id": "off-firstdep",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "sportscombo"
+    "firstdep"
    ],
    "pt": {
-    "sportscombo": "串关赔率最高 +50%"
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
-   "es": "assets/banners/off-sportscombo-es.webp",
-   "en": "assets/banners/off-sportscombo-en.webp",
+   "es": "assets/banners/off-firstdep-es.webp",
+   "en": "assets/banners/off-firstdep-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-sportscombo-es.jpg",
-     "s": "1053×510 · JPG · 83 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/off-sportscombo-en.jpg",
-     "s": "1053×510 · JPG · 80 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "活动中心 › 线下活动 › 体育串关活动",
-   "sp_zh": "串关加成最高 +50%"
-  },
-  {
-   "id": "off-wheel",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "wheel"
-   ],
-   "pt": {
-    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
-   },
-   "es": "assets/banners/off-wheel-es.webp",
-   "en": "assets/banners/off-wheel-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/off-wheel-es.jpg",
-     "s": "1053×510 · JPG · 130 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/off-wheel-en.jpg",
-     "s": "1053×510 · JPG · 108 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "活动中心 › 线下活动 › 幸运转盘",
-   "sp_zh": "幸运转盘最高赢 $777"
-  },
-  {
-   "id": "off-vipday",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "vipday"
-   ],
-   "pt": {
-    "vipday": "老虎机日投注返利 0.20%–1.00%，最高 MX$10,000"
-   },
-   "es": "assets/banners/off-vipday-es.webp",
-   "en": "assets/banners/off-vipday-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/off-vipday-es.jpg",
+     "p": "assets/banners/orig/off-firstdep-es.jpg",
      "s": "1053×510 · JPG · 79 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-vipday-en.jpg",
-     "s": "1053×510 · JPG · 74 KB",
+     "p": "assets/banners/orig/off-firstdep-en.jpg",
+     "s": "1053×510 · JPG · 78 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › VIP日投注返利",
-   "sp_zh": "VIP 每日返水，最高赢 $10,000"
+   "bp": "活动中心 › 线下活动 › 新首充活动",
+   "sp_zh": "新用户首存最高 50%",
+   "so": 4
   },
   {
    "id": "off-signin7",
@@ -9804,38 +9966,153 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "活动中心 › 线下活动 › 新人七日签到",
-   "sp_zh": "新用户 7 天奖励"
+   "sp_zh": "新用户 7 天奖励",
+   "so": 5
   },
   {
-   "id": "off-vipmonth",
+   "id": "off-newloss",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "vipmonth"
+    "newloss"
    ],
    "pt": {
-    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN"
    },
-   "es": "assets/banners/off-vipmonth-es.webp",
-   "en": "assets/banners/off-vipmonth-en.webp",
+   "es": "assets/banners/off-newloss-es.webp",
+   "en": "assets/banners/off-newloss-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-vipmonth-es.jpg",
-     "s": "1053×510 · JPG · 71 KB",
+     "p": "assets/banners/orig/off-newloss-es.jpg",
+     "s": "1053×510 · JPG · 85 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-vipmonth-en.jpg",
-     "s": "1053×510 · JPG · 70 KB",
+     "p": "assets/banners/orig/off-newloss-en.jpg",
+     "s": "1053×510 · JPG · 84 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › VIP月固定工资",
-   "sp_zh": "月薪最高 $7777.7",
-   "iw": [
-    "金额写法不一致 $7777.7 / $7,777.70"
-   ]
+   "bp": "活动中心 › 线下活动 › 新用户日亏损返现",
+   "sp_zh": "新用户奖金每日 10%",
+   "so": 6
+  },
+  {
+   "id": "off-cycle7",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "cycle7"
+   ],
+   "pt": {
+    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+   },
+   "es": "assets/banners/off-cycle7-es.webp",
+   "en": "assets/banners/off-cycle7-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-cycle7-es.jpg",
+     "s": "1053×510 · JPG · 115 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-cycle7-en.jpg",
+     "s": "1053×510 · JPG · 112 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 7日循环签到",
+   "sp_zh": "7 天注册奖励：只需下注 MX$1，即得 5 次免费旋转",
+   "so": 8
+  },
+  {
+   "id": "off-wheel",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "wheel"
+   ],
+   "pt": {
+    "wheel": "每天 1 次免费转盘，最高赢 MX$777"
+   },
+   "es": "assets/banners/off-wheel-es.webp",
+   "en": "assets/banners/off-wheel-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-wheel-es.jpg",
+     "s": "1053×510 · JPG · 130 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-wheel-en.jpg",
+     "s": "1053×510 · JPG · 108 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 幸运转盘",
+   "sp_zh": "幸运转盘最高赢 $777",
+   "so": 9
+  },
+  {
+   "id": "off-gacha",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "gacha"
+   ],
+   "pt": {
+    "gacha": "集齐 5 张不同卡片兑换 MX$50"
+   },
+   "es": "assets/banners/off-gacha-es.webp",
+   "en": "assets/banners/off-gacha-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-gacha-es.jpg",
+     "s": "1053×510 · JPG · 67 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-gacha-en.jpg",
+     "s": "1053×510 · JPG · 65 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 扭蛋活动",
+   "sp_zh": "玩扭蛋赢 $50",
+   "so": 10
+  },
+  {
+   "id": "off-dailyloss",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "dailyloss"
+   ],
+   "pt": {
+    "dailyloss": "前一日亏损返固定 3–250 MXN"
+   },
+   "es": "assets/banners/off-dailyloss-es.webp",
+   "en": "assets/banners/off-dailyloss-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-dailyloss-es.jpg",
+     "s": "1053×510 · JPG · 98 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-dailyloss-en.jpg",
+     "s": "1053×510 · JPG · 94 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 日亏损返现",
+   "sp_zh": "每日亏损返现最高 $250",
+   "so": 12
   },
   {
    "id": "off-vipweek",
@@ -9866,7 +10143,8 @@ window.BETROIA_DATA = {
    "sp_zh": "每周亏损返还 20%",
    "iw": [
     "西语 20%，英文 UP TO 20%"
-   ]
+   ],
+   "so": 13
   },
   {
    "id": "off-vipup",
@@ -9894,91 +10172,127 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "活动中心 › 线下活动 › VIP升级奖励",
-   "sp_zh": "升级奖励最高 $100,000"
+   "sp_zh": "升级奖励最高 $100,000",
+   "so": 14
   },
   {
-   "id": "off-chest",
+   "id": "off-vipday",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "chest"
+    "vipday"
    ],
    "pt": {
-    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
+    "vipday": "老虎机日投注返利 0.20%–1.00%，最高 MX$10,000"
    },
-   "es": "assets/banners/off-chest-es.webp",
-   "en": "assets/banners/off-chest-en.webp",
+   "es": "assets/banners/off-vipday-es.webp",
+   "en": "assets/banners/off-vipday-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-chest-es.jpg",
-     "s": "1053×510 · JPG · 156 KB",
+     "p": "assets/banners/orig/off-vipday-es.jpg",
+     "s": "1053×510 · JPG · 79 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-chest-en.jpg",
-     "s": "1053×510 · JPG · 153 KB",
+     "p": "assets/banners/orig/off-vipday-en.jpg",
+     "s": "1053×510 · JPG · 74 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › 代理宝箱",
-   "sp_zh": "邀请宝箱，总奖励 MXN$1,276,360"
+   "bp": "活动中心 › 线下活动 › VIP日投注返利",
+   "sp_zh": "VIP 每日返水，最高赢 $10,000",
+   "so": 15
   },
   {
-   "id": "off-jackpot",
+   "id": "off-vipmonth",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "jackpot"
+    "vipmonth"
    ],
    "pt": {
-    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+    "vipmonth": "每月 1 日发工资 7.7–7,777.7 MXN，VIP5 起"
    },
-   "es": "assets/banners/off-jackpot-es.webp",
-   "en": "assets/banners/off-jackpot-en.webp",
+   "es": "assets/banners/off-vipmonth-es.webp",
+   "en": "assets/banners/off-vipmonth-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-jackpot-es.jpg",
-     "s": "1053×510 · JPG · 105 KB",
+     "p": "assets/banners/orig/off-vipmonth-es.jpg",
+     "s": "1053×510 · JPG · 71 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-jackpot-en.jpg",
-     "s": "1053×510 · JPG · 104 KB",
+     "p": "assets/banners/orig/off-vipmonth-en.jpg",
+     "s": "1053×510 · JPG · 70 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › TADA竞标赛 jackpot",
-   "sp_zh": "TADA Jackpot 总奖池 MXN20,000,000"
+   "bp": "活动中心 › 线下活动 › VIP月固定工资",
+   "sp_zh": "月薪最高 $7777.7",
+   "iw": [
+    "金额写法不一致 $7777.7 / $7,777.70"
+   ],
+   "so": 16
   },
   {
-   "id": "off-dailyloss",
+   "id": "off-sportsdaily",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "dailyloss"
+    "sportsdaily"
    ],
    "pt": {
-    "dailyloss": "前一日亏损返固定 3–250 MXN"
+    "sportsdaily": "指定投注赔率 +5%"
    },
-   "es": "assets/banners/off-dailyloss-es.webp",
-   "en": "assets/banners/off-dailyloss-en.webp",
+   "es": "assets/banners/off-sportsdaily-es.webp",
+   "en": "assets/banners/off-sportsdaily-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-dailyloss-es.jpg",
-     "s": "1053×510 · JPG · 98 KB",
+     "p": "assets/banners/orig/off-sportsdaily-es.jpg",
+     "s": "1053×510 · JPG · 76 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-dailyloss-en.jpg",
-     "s": "1053×510 · JPG · 94 KB",
+     "p": "assets/banners/orig/off-sportsdaily-en.jpg",
+     "s": "1053×510 · JPG · 74 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › 日亏损返现",
-   "sp_zh": "每日亏损返现最高 $250"
+   "bp": "活动中心 › 线下活动 › 体育每日赔率",
+   "sp_zh": "每日赔率提升 +5%",
+   "so": 17
+  },
+  {
+   "id": "off-sportscombo",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "sportscombo"
+   ],
+   "pt": {
+    "sportscombo": "串关赔率最高 +50%"
+   },
+   "es": "assets/banners/off-sportscombo-es.webp",
+   "en": "assets/banners/off-sportscombo-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-sportscombo-es.jpg",
+     "s": "1053×510 · JPG · 83 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-sportscombo-en.jpg",
+     "s": "1053×510 · JPG · 80 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 体育串关活动",
+   "sp_zh": "串关加成最高 +50%",
+   "so": 18
   },
   {
    "id": "off-vipsport",
@@ -10006,119 +10320,37 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "活动中心 › 线下活动 › 体育周返利",
-   "sp_zh": "VIP 体育每周返水，最高 $20000"
+   "sp_zh": "VIP 体育每周返水，最高 $20000",
+   "so": 19
   },
   {
-   "id": "off-newloss",
+   "id": "off-chest",
    "g": "线下活动列表",
    "t": "活动页",
    "pg": "线下活动列表",
    "as": [
-    "newloss"
+    "chest"
    ],
    "pt": {
-    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN"
+    "chest": "邀请好友开宝箱，单个宝箱 50–300,000 MXN"
    },
-   "es": "assets/banners/off-newloss-es.webp",
-   "en": "assets/banners/off-newloss-en.webp",
+   "es": "assets/banners/off-chest-es.webp",
+   "en": "assets/banners/off-chest-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/off-newloss-es.jpg",
-     "s": "1053×510 · JPG · 85 KB",
+     "p": "assets/banners/orig/off-chest-es.jpg",
+     "s": "1053×510 · JPG · 156 KB",
      "d": "1053×510"
     },
     "en": {
-     "p": "assets/banners/orig/off-newloss-en.jpg",
-     "s": "1053×510 · JPG · 84 KB",
+     "p": "assets/banners/orig/off-chest-en.jpg",
+     "s": "1053×510 · JPG · 153 KB",
      "d": "1053×510"
     }
    },
-   "bp": "活动中心 › 线下活动 › 新用户日亏损返现",
-   "sp_zh": "新用户奖金每日 10%"
-  },
-  {
-   "id": "off-cycle7",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "cycle7"
-   ],
-   "pt": {
-    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
-   },
-   "es": "assets/banners/off-cycle7-es.webp",
-   "en": "assets/banners/off-cycle7-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/off-cycle7-es.jpg",
-     "s": "1053×510 · JPG · 115 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/off-cycle7-en.jpg",
-     "s": "1053×510 · JPG · 112 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "活动中心 › 线下活动 › 7日循环签到",
-   "sp_zh": "7 天注册奖励：只需下注 MX$1，即得 5 次免费旋转"
-  },
-  {
-   "id": "off-gacha",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "gacha"
-   ],
-   "pt": {
-    "gacha": "集齐 5 张不同卡片兑换 MX$50"
-   },
-   "es": "assets/banners/off-gacha-es.webp",
-   "en": "assets/banners/off-gacha-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/off-gacha-es.jpg",
-     "s": "1053×510 · JPG · 67 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/off-gacha-en.jpg",
-     "s": "1053×510 · JPG · 65 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "活动中心 › 线下活动 › 扭蛋活动",
-   "sp_zh": "玩扭蛋赢 $50"
-  },
-  {
-   "id": "off-firstdep",
-   "g": "线下活动列表",
-   "t": "活动页",
-   "pg": "线下活动列表",
-   "as": [
-    "firstdep"
-   ],
-   "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
-   },
-   "es": "assets/banners/off-firstdep-es.webp",
-   "en": "assets/banners/off-firstdep-en.webp",
-   "dl": {
-    "es": {
-     "p": "assets/banners/orig/off-firstdep-es.jpg",
-     "s": "1053×510 · JPG · 79 KB",
-     "d": "1053×510"
-    },
-    "en": {
-     "p": "assets/banners/orig/off-firstdep-en.jpg",
-     "s": "1053×510 · JPG · 78 KB",
-     "d": "1053×510"
-    }
-   },
-   "bp": "活动中心 › 线下活动 › 新首充活动",
-   "sp_zh": "新用户首存最高 50%"
+   "bp": "活动中心 › 线下活动 › 代理宝箱",
+   "sp_zh": "邀请宝箱，总奖励 MXN$1,276,360",
+   "so": 20
   },
   {
    "id": "b_0_2p",

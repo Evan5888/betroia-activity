@@ -856,6 +856,55 @@ body:not([data-view=ban]) #banners{display:none}
 .bx-di[data-c]>span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cc);margin-right:7px;vertical-align:1px}
 .bx-di[data-c]:not([aria-current=true]) b{color:var(--cc);background:var(--cb)}
 @media (min-width:1200px){.bx-di[data-c][aria-current=true]{background:var(--cb);color:var(--cc)}.bx-di[data-c][aria-current=true] b{background:var(--cc);color:#fff}}
+/* ---------- 变更记录：日历日期选择器 ---------- */
+.lcal-wrap{position:relative;display:inline-flex}
+.lcal-pill{display:inline-flex;align-items:stretch;border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:30px;color:var(--dim);transition:border-color .15s}
+.lcal-pill:hover{border-color:var(--dim)}
+.lcal-pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.lcal-pill.open{border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.lgtool .lcal-btn{appearance:none;cursor:pointer;border:0;background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px;padding:4px 12px 4px 11px;border-radius:999px;min-height:28px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lgtool .lcal-pill.hasx .lcal-btn{padding-right:6px}
+.lcal-btn svg{flex:none}
+.lcal-btn .lcal-cv{font-size:10px;opacity:.7;margin-left:1px;transition:transform .15s}
+.lcal-pill.open .lcal-cv{transform:rotate(180deg)}
+.lgtool .lcal-x{appearance:none;cursor:pointer;border:0;background:transparent;color:inherit;font:inherit;font-size:15px;line-height:1;padding:0 10px 0 4px;border-radius:0 999px 999px 0;opacity:.8}
+.lgtool .lcal-x:hover{opacity:1}
+.lcal-btn:focus-visible,.lcal-x:focus-visible,.lcal button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.lcal{position:absolute;top:calc(100% + 8px);left:0;z-index:45;width:312px;max-width:calc(100vw - 24px);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(16,24,40,.16),0 2px 6px rgba(16,24,40,.06);padding:12px 12px 10px;color:var(--ink)}
+.lcal[hidden]{display:none}
+.lcal-hd{display:flex;align-items:center;justify-content:space-between;padding:2px 4px 10px}
+.lcal-tt{font-size:15px;font-weight:700;letter-spacing:.2px}
+.lcal-nav{display:flex;gap:2px}
+.lcal-nav button{appearance:none;cursor:pointer;width:30px;height:30px;border:0;border-radius:8px;background:transparent;color:var(--dim);display:inline-flex;align-items:center;justify-content:center;padding:0}
+.lcal-nav button:hover:not(:disabled){background:var(--sunk);color:var(--ink)}
+.lcal-nav button:disabled{color:#d3d9e2;cursor:not-allowed}
+.lcal-wk,.lcal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.lcal-wk{border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px}
+.lcal-wk span{text-align:center;font-size:12px;font-weight:600;color:var(--faint)}
+.lcal-grid{row-gap:3px}
+.lcal-d{position:relative;appearance:none;border:0;background:transparent;padding:0;height:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;border-radius:10px;font-variant-numeric:tabular-nums}
+.lcal-d .n{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;line-height:1}
+.lcal-d.has{cursor:pointer;color:var(--ink);font-weight:600}
+.lcal-d.has:hover{background:#eef4fb}
+.lcal-d.has .mk{display:flex;gap:2px;height:4px;align-items:center}
+.lcal-d.has .mk i{width:4px;height:4px;border-radius:50%;background:var(--blue);display:block}
+.lcal-d.none,.lcal-d.out{cursor:not-allowed;font-weight:400}
+.lcal-d.none{color:#b8c0cc}
+.lcal-d.out{color:#dde2e9}
+.lcal-d.latest:not(.sel) .n{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.lcal-d.sel .n{background:var(--ink);color:#fff;font-weight:700}
+.lcal-d.sel .mk i{background:var(--ink)}
+.lcal-d.msel:not(.sel){background:#eef2f7}
+.lcal-ft{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding:8px 2px 0;border-top:1px solid var(--line)}
+.lcal-ft button{appearance:none;cursor:pointer;border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:500;color:var(--blue);padding:5px 8px;border-radius:8px;font-variant-numeric:tabular-nums}
+.lcal-ft button:hover:not(:disabled){background:#eef4fb}
+.lcal-ft button.on{background:var(--ink);color:#fff}
+.lcal-ft button:disabled{color:#b8c0cc;cursor:not-allowed}
+.lcal-lg{display:flex;align-items:center;gap:12px;padding:8px 6px 0;font-size:11.5px;color:var(--faint)}
+.lcal-lg span{display:inline-flex;align-items:center;gap:5px}
+.lcal-lg i{width:5px;height:5px;border-radius:50%;background:var(--blue);display:inline-block}
+.lcal-lg b{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink);display:inline-block;font-weight:400}
+.empty .lreset{margin-left:10px;vertical-align:middle}
 </style>
 </head>
 <body data-view="sum">
@@ -1196,19 +1245,120 @@ function logEntry(e) {
   const foot = notes.map(t => '<div class="cl-keep"><span class="cl-kt">备注</span>' + esc(t) + '</div>').join('') + keeps.map(t => '<div class="cl-keep"><span class="cl-kt">未变动</span>' + esc(t) + '</div>').join('');
   return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div></div></div>';
 }
+/* ---------- 变更记录：日历日期选择器 ----------
+   S.lm：'all' 全部日期 / 'YYYY-MM' 整月 / 'YYYY-MM-DD' 单日（logRows 用 startsWith 匹配，三种写法兼容）。
+   日历中某日是否可选、条数，按当前右侧「类型」筛选统计。 */
+const CAL = { open: false, ym: '' };
+const CAL_LATEST_M = months[0], CAL_EARLIEST_M = months[months.length - 1];
+const CAL_LATEST_D = LOG.length ? LOG[0].d : '';
+const calPad = n => String(n).padStart(2, '0');
+const calYmAdd = (ym, k) => { const t = Number(ym.slice(0, 4)) * 12 + Number(ym.slice(5)) - 1 + k; return Math.floor(t / 12) + '-' + calPad(t % 12 + 1); };
+const calYmName = ym => ym.slice(0, 4) + '年' + Number(ym.slice(5)) + '月';
+const calTypeOk = e => S.lt === 'all' || e.tag.includes(S.lt);
+function calCount(key) { return key === 'all' ? LOG.filter(calTypeOk).length : LOG.filter(e => e.d.startsWith(key) && calTypeOk(e)).length; }
+const CAL_CH_L = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>', CAL_CH_R = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>';
+const CAL_ICON = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3.2" width="12" height="10.6" rx="2"/><path d="M2 6.6h12M5.3 1.8v2.6M10.7 1.8v2.6"/></svg>';
+function calBtnLabel() {
+  if (S.lm === 'all') return '选择日期';
+  if (S.lm.length === 7) return calYmName(S.lm) + '（' + calCount(S.lm) + '项）';
+  return S.lm + '（' + calCount(S.lm) + '项）';
+}
+function calToolbar() {
+  const sel = S.lm !== 'all';
+  return '<div class="chips ldate" role="group" aria-label="日期"><span>日期</span>' +
+    '<button class="fchip" data-act="lm" data-v="all" aria-pressed="' + (S.lm === 'all') + '">全部</button>' +
+    '<div class="lcal-wrap" id="lcalwrap"><span class="lcal-pill' + (sel ? ' on hasx' : '') + (CAL.open ? ' open' : '') + '" id="lcalpill">' +
+    '<button type="button" class="lcal-btn" id="lcalbtn" data-act="lcal-toggle" aria-haspopup="dialog" aria-expanded="' + CAL.open + '" aria-controls="lcal">' + CAL_ICON + '<span id="lcallab">' + esc(calBtnLabel()) + '</span><span class="lcal-cv" aria-hidden="true">▾</span></button>' +
+    (sel ? '<button type="button" class="lcal-x" data-act="lcal-clear" aria-label="清除日期筛选" title="清除日期筛选">×</button>' : '') +
+    '</span><div class="lcal" id="lcal" role="dialog" aria-label="选择日期" hidden></div></div></div>';
+}
+function calDefaultYm() {
+  if (S.lm !== 'all') return S.lm.slice(0, 7);
+  return CAL_LATEST_M;
+}
+function calRender() {
+  const pop = document.getElementById('lcal'); if (!pop) return;
+  const ym = CAL.ym || (CAL.ym = calDefaultYm());
+  const y = Number(ym.slice(0, 4)), m = Number(ym.slice(5));
+  const first = (new Date(y, m - 1, 1).getDay() + 6) % 7;
+  const dim = new Date(y, m, 0).getDate(), pdim = new Date(y, m - 1, 0).getDate();
+  const total = Math.ceil((first + dim) / 7) * 7;
+  const selDay = S.lm.length === 10 ? S.lm : '', selMon = S.lm.length === 7 ? S.lm : '';
+  let cells = '';
+  for (let i = 0; i < total; i++) {
+    const dn = i - first + 1;
+    if (dn < 1 || dn > dim) {
+      const od = dn < 1 ? pdim + dn : dn - dim;
+      cells += '<span class="lcal-d out" aria-hidden="true"><span class="n">' + od + '</span></span>';
+      continue;
+    }
+    const d = ym + '-' + calPad(dn), n = calCount(d), sel = d === selDay;
+    const cls = ['lcal-d', n ? 'has' : 'none', sel ? 'sel' : '', d === CAL_LATEST_D ? 'latest' : '', selMon === ym && n ? 'msel' : ''].filter(Boolean).join(' ');
+    const tip = d + '：' + n + ' 项记录' + (d === CAL_LATEST_D ? '（最新记录日）' : '');
+    cells += n
+      ? '<button type="button" class="' + cls + '" data-act="lcal-day" data-v="' + d + '" title="' + tip + '" aria-label="' + tip + '" aria-pressed="' + sel + '"><span class="n">' + dn + '</span><span class="mk" aria-hidden="true">' + Array.from({ length: Math.min(n, 3) }, () => '<i></i>').join('') + '</span></button>'
+      : '<button type="button" class="' + cls + '" disabled aria-disabled="true" title="' + d + '：无记录" aria-label="' + d + '：无记录"><span class="n">' + dn + '</span></button>';
+  }
+  const mc = calCount(ym);
+  pop.innerHTML = '<div class="lcal-hd"><div class="lcal-tt" id="lcaltt">' + calYmName(ym) + '</div><div class="lcal-nav">' +
+    '<button type="button" data-act="lcal-prev" aria-label="上个月" title="上个月"' + (ym <= CAL_EARLIEST_M ? ' disabled' : '') + '>' + CAL_CH_L + '</button>' +
+    '<button type="button" data-act="lcal-next" aria-label="下个月" title="下个月"' + (ym >= CAL_LATEST_M ? ' disabled' : '') + '>' + CAL_CH_R + '</button></div></div>' +
+    '<div class="lcal-wk" aria-hidden="true">' + ['一', '二', '三', '四', '五', '六', '日'].map(w => '<span>' + w + '</span>').join('') + '</div>' +
+    '<div class="lcal-grid">' + cells + '</div>' +
+    '<div class="lcal-ft"><button type="button" data-act="lcal-month" data-v="' + ym + '" class="' + (selMon === ym ? 'on' : '') + '"' + (mc ? '' : ' disabled') + '>本月全部（' + mc + ' 项）</button>' +
+    '<button type="button" data-act="lcal-all">查看全部日期</button></div>' +
+    '<div class="lcal-lg"><span><i></i>有变更记录（可选）</span><span><b></b>最新记录日</span></div>';
+}
+function calPlace() {
+  const pop = document.getElementById('lcal'), wrap = document.getElementById('lcalwrap'); if (!pop || !wrap || pop.hidden) return;
+  pop.style.left = '0px';
+  const wr = wrap.getBoundingClientRect(), w = pop.offsetWidth, vw = document.documentElement.clientWidth;
+  const pad = vw <= 640 ? 8 : 12;
+  let left = 0;
+  if (wr.left + w > vw - pad) left = vw - pad - w - wr.left;
+  if (wr.left + left < pad) left = pad - wr.left;
+  pop.style.left = Math.round(left) + 'px';
+}
+function calOpen() {
+  const pop = document.getElementById('lcal'); if (!pop) return;
+  if (typeof DD !== 'undefined') DD.close();
+  CAL.ym = calDefaultYm(); CAL.open = true; calRender(); pop.hidden = false;
+  const btn = document.getElementById('lcalbtn'); if (btn) btn.setAttribute('aria-expanded', 'true');
+  const pill = document.getElementById('lcalpill'); if (pill) pill.classList.add('open');
+  calPlace();
+}
+function calClose(focus) {
+  CAL.open = false;
+  const pop = document.getElementById('lcal'); if (pop) pop.hidden = true;
+  const btn = document.getElementById('lcalbtn'); if (btn) { btn.setAttribute('aria-expanded', 'false'); if (focus) btn.focus(); }
+  const pill = document.getElementById('lcalpill'); if (pill) pill.classList.remove('open');
+}
+function calSync() {
+  const all = document.querySelector('#log .fchip[data-act=lm][data-v=all]'); if (all) all.setAttribute('aria-pressed', S.lm === 'all');
+  const lab = document.getElementById('lcallab'); if (lab) lab.textContent = calBtnLabel();
+  const pill = document.getElementById('lcalpill'), wrap = document.getElementById('lcalwrap');
+  if (pill && wrap) {
+    const sel = S.lm !== 'all', x = pill.querySelector('.lcal-x');
+    pill.classList.toggle('on', sel); pill.classList.toggle('hasx', sel);
+    if (sel && !x) pill.insertAdjacentHTML('beforeend', '<button type="button" class="lcal-x" data-act="lcal-clear" aria-label="清除日期筛选" title="清除日期筛选">×</button>');
+    if (!sel && x) x.remove();
+  }
+  if (CAL.open) { calRender(); calPlace(); }
+}
+function calSet(v) { S.lm = v; renderLogBody(); calSync(); }
 function renderLogBody() {
   const rs = logRows();
   document.getElementById('logbody').innerHTML = rs.length ? months.map(m => {
     const ms = rs.filter(e => e.d.startsWith(m)); if (!ms.length) return '';
     return '<div class="cl-top"><div class="cl-m" id="m-' + m + '">' + m.slice(0, 4) + '年' + Number(m.slice(5)) + '月<small>' + ms.length + ' 项</small></div>' + '</div><div class="cl-tl">' + ms.map(logEntry).join('') + '</div>';
-  }).join('') : '<div class="empty">没有符合条件的记录。</div>';
+  }).join('') : '<div class="empty">没有符合条件的记录。' + ((S.lm !== 'all' || S.lt !== 'all' || S.lq || S.la) ? '<button type="button" class="fchip lreset" data-act="lcal-reset">清除筛选</button>' : '') + '</div>';
   const c = document.getElementById('lcnt'); if (c) c.textContent = rs.length + ' / ' + LOG.length + ' 项';
 }
 function renderLog() {
   const types = ['上线', '更新', '下线'];
   document.getElementById('log').innerHTML = '<div class="ch"><h2>变更记录</h2><p>共 ' + LOG.length + ' 项，最新在前，时间均为墨西哥时间。点击活动名可跳到该活动的配置。</p></div>' +
     '<div class="lgtool"><div class="lgrow lgrow1"><div class="srch"><span>搜索</span><div class="sbox"><input id="lq" type="search" placeholder="活动名或关键词" value="' + esc(S.la && BY[S.la] ? BY[S.la].name : S.lq) + '" autocomplete="off" aria-label="搜索变更记录" role="combobox" aria-controls="lqdd" aria-expanded="false" aria-autocomplete="list"><div class="dd" id="lqdd" role="listbox" hidden></div></div></div><span class="cnt" id="lcnt"></span></div>' +
-    '<div class="lgrow lgrow2"><div class="chips" role="group" aria-label="月份"><span>月份</span>' + ['all'].concat(months).map(m => '<button class="fchip" data-act="lm" data-v="' + m + '" aria-pressed="' + (S.lm === m) + '">' + (m === 'all' ? '全部' : mname(m) + '<b>' + LOG.filter(e => e.d.startsWith(m)).length + '</b>') + '</button>').join('') + '</div>' +
+    '<div class="lgrow lgrow2">' + calToolbar() +
     '<div class="chips" role="group" aria-label="类型"><span>类型</span>' + ['all'].concat(types).map(t => '<button class="fchip' + ({ 上线: ' ty-new', 更新: ' ty-up', 下线: ' ty-off' }[t] || '') + '" data-act="lt" data-v="' + t + '" aria-pressed="' + (S.lt === t) + '">' + (t === 'all' ? '全部' : t) + '</button>').join('') + '</div></div></div><div id="logbody"></div>';
   renderLogBody();
 }
@@ -1371,7 +1521,7 @@ function renderFoot() { document.getElementById('foot').innerHTML = '<span>Betro
 /* ---------- 页面切换 ---------- */
 let VIEW = 'sum';
 function setView(v) {
-  VIEW = v; document.body.dataset.view = v; if (typeof DD !== 'undefined') DD.close();
+  VIEW = v; document.body.dataset.view = v; if (typeof DD !== 'undefined') DD.close(); if (typeof calClose === 'function') calClose();
   document.querySelectorAll('#nav a').forEach(a => { const on = a.dataset.s === v; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
 }
 
@@ -1385,7 +1535,7 @@ function openAct(id) {
 }
 function toLog(id) {
   setView('log');
-  S.lq = ''; S.la = ''; S.lt = 'all'; S.lm = 'all'; renderLog();
+  S.lq = ''; S.la = ''; S.lt = 'all'; S.lm = 'all'; CAL.open = false; renderLog();
   const el = document.getElementById('e-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); const cd = el.querySelector('.cl-card') || el; cd.style.background = '#fff8dc'; setTimeout(() => cd.style.background = '', 1800); }
 }
 document.addEventListener('input', e => {
@@ -1445,6 +1595,9 @@ const DD = {
 };
 document.addEventListener('focusin', e => { if (e.target.id === 'q' || e.target.id === 'lq') DD.open(e.target.id); });
 document.addEventListener('mousedown', e => { if (DD.cur && !e.target.closest('.sbox')) DD.close(); });
+document.addEventListener('mousedown', e => { if (CAL.open && !e.target.closest('.lcal-wrap')) calClose(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && CAL.open) { calClose(true); } });
+window.addEventListener('resize', () => { if (CAL.open) calPlace(); });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-pick]');
   if (b) { e.preventDefault(); e.stopPropagation(); DD.pick(b.dataset.k, b.dataset.pick); return; }
@@ -1562,7 +1715,14 @@ document.addEventListener('click', e => {
   if (a === 'goto') { e.preventDefault(); if (el.closest('#log')) S.relOpen.add(v); history.replaceState(null, '', '#a-' + v); openAct(v); return; }
   if (a === 'relt') { e.preventDefault(); const r = el.closest('.rel'), on = !r.classList.contains('open'); r.classList.toggle('open', on); el.setAttribute('aria-expanded', on); if (on) S.relOpen.add(v); else S.relOpen.delete(v); return; }
   if (a === 'logto') { e.preventDefault(); history.replaceState(null, '', '#e-' + v); toLog(v); return; }
-  if (a === 'lm') { S.lm = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lm)); return; }
+  if (a === 'lm') { calClose(); calSet(v); return; }
+  if (a === 'lcal-toggle') { CAL.open ? calClose() : calOpen(); return; }
+  if (a === 'lcal-clear') { calClose(); calSet('all'); return; }
+  if (a === 'lcal-prev' || a === 'lcal-next') { if (el.disabled) return; CAL.ym = calYmAdd(CAL.ym, a === 'lcal-prev' ? -1 : 1); calRender(); calPlace(); return; }
+  if (a === 'lcal-day') { calSet(v); calClose(true); return; }
+  if (a === 'lcal-month') { if (el.disabled) return; calSet(v); calClose(true); return; }
+  if (a === 'lcal-all') { calSet('all'); calClose(true); return; }
+  if (a === 'lcal-reset') { S.lq = ''; S.la = ''; S.lt = 'all'; S.lm = 'all'; calClose(); renderLog(); return; }
   if (a === 'goto-log') { return; }
   if (a === 'open') { toggleCard(v, KB || !el.classList.contains('ia') && document.activeElement === el); return; }
   const y = window.scrollY;
@@ -1571,7 +1731,7 @@ document.addEventListener('click', e => {
   else if (a === 'open') { S.open.has(v) ? S.open.delete(v) : S.open.add(v); }
   else if (a === 'all') { const rs = visible(), all = rs.every(x => S.open.has(x.id)); rs.forEach(x => all ? S.open.delete(x.id) : S.open.add(x.id)); }
   else if (a === 'tab') { S.tab[el.dataset.k] = +v; }
-  else if (a === 'lt') { S.lt = v; renderLogBody(); document.querySelectorAll('#log .fchip[data-act=lt]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lt)); return; }
+  else if (a === 'lt') { S.lt = v; renderLogBody(); calSync(); document.querySelectorAll('#log .fchip[data-act=lt]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === S.lt)); return; }
   else return;
   refresh(); window.scrollTo(0, y);
 });

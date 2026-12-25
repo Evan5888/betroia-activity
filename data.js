@@ -1246,12 +1246,6 @@ window.BETROIA_DATA = {
      "thumb": "assets/banners/off-cycle7-es.webp"
     },
     {
-     "type": "主题页",
-     "place": "新人活动集中展示页",
-     "g": "主题页",
-     "thumb": "assets/banners/theme_newbie-es.webp"
-    },
-    {
      "type": "图片资源",
      "place": "登录页图",
      "g": "注册登录",
@@ -5517,6 +5511,23 @@ window.BETROIA_DATA = {
  ],
  "log": [
   {
+   "id": "L61",
+   "d": "2026-12-25",
+   "tm": "09:54",
+   "tag": "更新",
+   "acts": [
+    "cycle7"
+   ],
+   "extra": [],
+   "lines": [
+    "关闭「循环七日签到」在新人活动集中展示页的曝光"
+   ],
+   "note": "",
+   "tables": [],
+   "backendOp": "",
+   "larkOp": "Evan"
+  },
+  {
    "id": "L60",
    "d": "2026-12-16",
    "tm": "23:52",
@@ -8672,14 +8683,12 @@ window.BETROIA_DATA = {
     "app",
     "signin7",
     "newloss",
-    "cycle7",
     "firstdep"
    ],
    "pt": {
     "app": "下载 APP 并登录领 5 MXN",
     "signin7": "新人前 7 天每日签到领奖",
     "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
-    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环",
     "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
    "es": "assets/banners/theme_newbie-es.webp",
@@ -8793,30 +8802,6 @@ window.BETROIA_DATA = {
      "l": "子活动4",
      "a": "app"
     },
-    {
-     "es": {
-      "p": "assets/banners/orig/theme_newbie-v5-es.png",
-      "s": "231×231 · PNG · 104 KB",
-      "d": "231×231",
-      "t": "assets/banners/theme_newbie-v5-es.webp",
-      "ts": [
-       231,
-       231
-      ]
-     },
-     "en": {
-      "p": "assets/banners/orig/theme_newbie-v5-en.png",
-      "s": "231×231 · PNG · 104 KB",
-      "d": "231×231",
-      "t": "assets/banners/theme_newbie-v5-en.webp",
-      "ts": [
-       231,
-       231
-      ]
-     },
-     "l": "子活动5",
-     "a": "cycle7"
-    }
    ],
    "sub": {
     "app": {

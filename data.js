@@ -461,6 +461,12 @@ window.BETROIA_DATA = {
      "place": "新人活动集中展示页",
      "g": "主题页",
      "thumb": "assets/banners/theme_newbie-es.webp"
+    },
+    {
+     "type": "弹窗",
+     "place": "新用户活动聚合页弹窗",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_agg_login-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1256,12 +1262,6 @@ window.BETROIA_DATA = {
      "place": "新人福利弹窗",
      "g": "弹窗",
      "thumb": "assets/banners/pop_newbie_nologin-es.webp"
-    },
-    {
-     "type": "弹窗",
-     "place": "新用户活动聚合页弹窗",
-     "g": "弹窗",
-     "thumb": "assets/banners/pop_agg_login-es.webp"
     }
    ],
    "bannerPoint": [
@@ -8835,7 +8835,7 @@ window.BETROIA_DATA = {
      "tn": "100+ FREE SPINS"
     }
    },
-   "bp": "活动中心 › 主题页活动配置 › 新人活动集中展示（主图 + 子活动 1–5）",
+   "bp": "活动中心 › 主题页活动配置 › 新人活动集中展示（主图 + 子活动 1–4；由「运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 新用户活动聚合页」点击按钮跳转）",
    "sp_zh": "4 项新人奖励，总奖励 MXN$5,777+"
   },
   {
@@ -9736,13 +9736,13 @@ window.BETROIA_DATA = {
     "app",
     "signin7",
     "newloss",
-    "cycle7"
+    "firstdep"
    ],
    "pt": {
     "app": "下载 APP 并登录领 5 MXN",
     "signin7": "新人前 7 天每日签到领奖",
     "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
-    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
    "es": "assets/banners/pop_agg_login-es.webp",
    "en": "assets/banners/pop_agg_login-en.webp",

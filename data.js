@@ -8801,7 +8801,7 @@ window.BETROIA_DATA = {
      },
      "l": "子活动4",
      "a": "app"
-    },
+    }
    ],
    "sub": {
     "app": {

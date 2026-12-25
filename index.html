@@ -538,6 +538,23 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 .tk span{display:flex;justify-content:space-between;gap:10px;font-size:13px}
 .tk i{font-style:normal;color:#64748b}
 .tk b{font-weight:700;color:#1e293b;text-align:right}
+/* 新版新人七日签到：信息网格长文本铺满整行，避免右侧留白 */
+#a-signin7v2 dl.info>.ic2.s3{grid-column:1/-1}
+@media (min-width:721px){#a-signin7v2 dl.info{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){#a-signin7v2 dl.info>.ic2:not(.idc):not(.s2):not(.s3){grid-column:1/-1}}
+/* 新版新人七日签到：逐日任务按天切换（复用转盘档位卡片样式） */
+.tiers.days{grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.tiers.days .tier{padding:10px 12px 9px;gap:4px;border-radius:10px}
+.tiers.days .tn{font-size:17px}
+.tiers.days .tk span{font-size:12px;gap:6px}.tiers.days .tn,.tiers.days .tk i,.tiers.days .tk b{white-space:nowrap}
+.daysum{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin:0 0 4px;padding:9px 14px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;font-size:13.5px;color:#475569}
+.daysum b{color:#0f172a;font-weight:800}
+.daysum .ds-t{margin-left:auto;font-variant-numeric:tabular-nums}
+.daysum .ds-t b{color:#1d4ed8}
+.daysum.total{margin:0 0 16px;background:#f1f5f9}.daysum.total .ds-t{margin-left:0}.daysum.total .ds-t:first-of-type{margin-left:auto}
+@media (max-width:720px){.daysum.total .ds-t:first-of-type{margin-left:0}}
+@media (max-width:900px){.tiers.days{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:720px){.tiers.days .tier{padding:8px 6px 7px;align-items:center;text-align:center}.tiers.days .tk{width:100%}.tiers.days .tk span{flex-direction:column;align-items:center;gap:0}.tiers.days .tk b{text-align:center}.tiers.days .tn{font-size:15px}.tiers.days .tk i{font-size:11px}.daysum{padding:8px 10px;gap:3px 10px}.daysum .ds-t{margin-left:0}}
 .idc.lbd ul{flex-direction:column;gap:6px}
 .idc li.lbl{display:flex;align-items:center;gap:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:3px 4px 3px 10px;width:fit-content}
 .idc li.lbl .il{font-size:13px;color:#334155;font-weight:600;margin:0}
@@ -1034,7 +1051,22 @@ function info(a) {
   return '<dl class="info">' + idCell('活动ID', (a.cfg || []).filter(isActId).map(x => ({id: x.id}))) + idCell('账变ID', a.ledger) +
     ps.map(p => '<div class="ic2' + spanOf(p[1]) + '"><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>';
 }
+function dayTabs(a, t, bi) {
+  const k = a.id + ':' + bi, groups = [], sums = [];
+  t.rows.forEach(r => { if (/合计/.test(r[0])) { sums.push(r); return; } let g = groups.find(x => x.label === r[0]); if (!g) { g = { label: r[0], rows: [] }; groups.push(g); } g.rows.push(r); });
+  const cur = Math.min(S.tab[k] || 0, groups.length - 1), g = groups[cur], di = t.cols.indexOf('当日合计（MXN）');
+  const total = di >= 0 ? (g.rows.map(r => r[di]).find(v => v && v !== '—') || '—') : '—';
+  const cols = t.cols.filter((_, j) => j !== 0 && j !== di);
+  const rows = g.rows.map(r => r.filter((_, j) => j !== 0 && j !== di));
+  return (t.caption ? '<div class="label">' + esc(t.caption) + '</div>' : '') +
+    '<div class="tiers days" role="tablist">' + groups.map((x, i) => { const tv = di >= 0 ? (x.rows.map(r => r[di]).find(v => v && v !== '—') || '—') : '—';
+      return '<button class="tier" type="button" role="tab" aria-selected="' + (i === cur) + '" data-act="tab" data-k="' + k + '" data-v="' + i + '"><span class="tn">' + esc(x.label) + '</span><span class="tk"><span><i>当日合计</i><b>' + esc(tv) + '</b></span></span></button>'; }).join('') + '</div>' +
+    '<div class="daysum"><span><b>' + esc(g.label) + '</b> · ' + g.rows.length + ' 个任务</span><span class="ds-t">当日合计（MXN）：<b>' + esc(total) + '</b></span></div>' +
+    table({ cols, rows }, (PIDS[a.id] || {})[t.caption || '']) +
+    sums.map(r => '<div class="daysum total"><span><b>' + esc(r[0]) + '</b> · ' + esc(r[1]) + '</span><span class="ds-t">' + esc(t.cols[3]) + '：<b>' + esc(r[3]) + '</b></span><span class="ds-t">' + esc(t.cols[4]) + '：<b>' + esc(r[4]) + '</b></span></div>').join('');
+}
 function block(a, b, bi) {
+  if (b[0] === 'table' && a.id === 'signin7v2' && /^方案 B 逐日任务/.test(b[1].caption || '')) return dayTabs(a, b[1], bi);
   if (b[0] === 'table') return (b[1].caption ? '<div class="label">' + esc(b[1].caption) + '</div>' : '') + table(b[1], (PIDS[a.id] || {})[b[1].caption || '']);
   if (b[0] === 'tabs') {
     const k = a.id + ':' + bi, cur = S.tab[k] || 0;

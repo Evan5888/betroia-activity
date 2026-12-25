@@ -5612,7 +5612,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": ""
   },
   {
    "id": "L59",
@@ -5725,7 +5727,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": ""
   },
   {
    "id": "L58",
@@ -5740,7 +5744,9 @@ window.BETROIA_DATA = {
     "PP圣诞嘉年华竞标赛轮播图上线：首页 排序2（首页组件配置_new 首页活动轮播图，西语/英语）"
    ],
    "note": "",
-   "tables": []
+   "tables": [],
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L57",
@@ -5757,7 +5763,9 @@ window.BETROIA_DATA = {
     "两期每周独立排名，每期前 200 名，现金总奖池 80,000 MXN"
    ],
    "note": "",
-   "tables": []
+   "tables": [],
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L56",
@@ -5797,7 +5805,10 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "backendOpCandidate": true,
+   "larkOp": "Evan"
   },
   {
    "id": "L55",
@@ -5812,7 +5823,9 @@ window.BETROIA_DATA = {
     "余额小于等于 MX$3 时，若领取彩金或储值，其打码量要求清空"
    ],
    "note": "",
-   "tables": []
+   "tables": [],
+   "backendOp": "",
+   "larkOp": "Reagan"
   },
   {
    "id": "L54",
@@ -5847,7 +5860,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": ""
   },
   {
    "id": "L53",
@@ -5881,7 +5896,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPReagan",
+   "larkOp": "Reagan"
   },
   {
    "id": "L52",
@@ -5921,7 +5938,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L50",
@@ -5938,7 +5957,9 @@ window.BETROIA_DATA = {
     "集雪花按顺序点亮 12 盏灯；雪花来自 6 个每日任务和 12 天签到"
    ],
    "note": "只做圣诞，元旦烟花部分不做",
-   "tables": []
+   "tables": [],
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L51",
@@ -5973,7 +5994,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L49",
@@ -6008,7 +6031,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L47",
@@ -6118,7 +6143,9 @@ window.BETROIA_DATA = {
     "万能卡：20张普通卡兑换改为30张普通卡兑换",
     "活动说明、活动内容（西语、英语）：第2步下新增「每次扭蛋必中奖」说明"
    ],
-   "afterNote": "两次集齐最短间隔 72 小时、奖池和图片不变"
+   "afterNote": "两次集齐最短间隔 72 小时、奖池和图片不变",
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L46",
@@ -6133,7 +6160,9 @@ window.BETROIA_DATA = {
     "弹窗由上线中改为已下线",
     "活动入口：弹窗、线下活动改为线下活动"
    ],
-   "note": "仅下线弹窗，活动仍在线"
+   "note": "仅下线弹窗，活动仍在线",
+   "backendOp": "TOPReagan",
+   "larkOp": ""
   },
   {
    "id": "L45",
@@ -6150,7 +6179,9 @@ window.BETROIA_DATA = {
     "最低投注门槛：高于4/10/45/60改为达到4/6/20/50",
     "基础奖金：200/1,000/10,000/50,000改为200/600/20,000/100,000"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L44",
@@ -6164,7 +6195,9 @@ window.BETROIA_DATA = {
    "lines": [
     "每日免费旋转次数由10次调整为5次（单次价值仍为0.5）"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   },
   {
    "id": "L43",
@@ -6282,7 +6315,9 @@ window.BETROIA_DATA = {
       ]
      ]
     }
-   ]
+   ],
+   "backendOp": "TOPLerry",
+   "larkOp": "Lerry"
   },
   {
    "id": "L42",
@@ -6297,7 +6332,9 @@ window.BETROIA_DATA = {
     "上线活动：TADA日竞标赛",
     "每日奖池 20,000 MXN，每日前 50 名按奖金表发现金"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": "Lerry"
   },
   {
    "id": "L41",
@@ -6311,7 +6348,9 @@ window.BETROIA_DATA = {
    "lines": [
     "下线活动：PP周竞标赛"
    ],
-   "note": "下线原因：厂商不愿给预算"
+   "note": "下线原因：厂商不愿给预算",
+   "backendOp": "TOPLerry",
+   "larkOp": "Lerry"
   },
   {
    "id": "L40",
@@ -6326,7 +6365,9 @@ window.BETROIA_DATA = {
     "原充值50，流水300改为充值0，流水300",
     "游戏老虎机、体育改为老虎机、体育、休闲"
    ],
-   "note": "更新设置：有效邀请"
+   "note": "更新设置：有效邀请",
+   "backendOp": "TOPReagan",
+   "larkOp": "Lerry"
   },
   {
    "id": "L39",
@@ -6342,7 +6383,9 @@ window.BETROIA_DATA = {
     "聚合页展示 4 项新人活动：新用户首存（48 小时内最高 50% 奖励，上限 5,000 MXN）、新用户日亏损（注册后 3 天，10% 返现）、新人七日签到、APP 下载奖励（5 MXN）",
     "页面展示总奖励 MXN$5,777+"
    ],
-   "note": "上线原因：通过新增新人专属弹窗，将4项新人活动集中展示，形成统一的新人福利入口。用户进入聚合页即可了解平台提供的新人奖励，并直接跳转至对应活动详情页，减少活动查找步骤，提高活动曝光度及参与转化。（只对注册前3天的用户展示）"
+   "note": "上线原因：通过新增新人专属弹窗，将4项新人活动集中展示，形成统一的新人福利入口。用户进入聚合页即可了解平台提供的新人奖励，并直接跳转至对应活动详情页，减少活动查找步骤，提高活动曝光度及参与转化。（只对注册前3天的用户展示）",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L38",
@@ -6419,7 +6462,10 @@ window.BETROIA_DATA = {
       ]
      ]
     }
-   ]
+   ],
+   "backendOp": "TOPLerry",
+   "backendOpCandidate": true,
+   "larkOp": ""
   },
   {
    "id": "L37",
@@ -6434,7 +6480,9 @@ window.BETROIA_DATA = {
     "上线活动：PP圣诞周竞标赛（站外）",
     "活动页显示奖池 $270,000.00"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPevan",
+   "larkOp": ""
   },
   {
    "id": "L36",
@@ -6453,7 +6501,9 @@ window.BETROIA_DATA = {
     "同IP参与数量限制和同设备参与限制由原来的0改为1",
     "适用游戏由原来的不限制，改为只限体育、老虎机、休闲、自研"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L35",
@@ -6467,7 +6517,9 @@ window.BETROIA_DATA = {
    "lines": [
     "100档位由原来返现5MXN改成返现7MXN"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L34",
@@ -6481,7 +6533,9 @@ window.BETROIA_DATA = {
    "lines": [
     "删除体育投注奖励"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L33",
@@ -6567,7 +6621,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L32",
@@ -6581,7 +6637,9 @@ window.BETROIA_DATA = {
    "lines": [
     "重新上线：新用户日亏损返现"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L31",
@@ -6595,7 +6653,9 @@ window.BETROIA_DATA = {
    "lines": [
     "重新上线：新人七日签到"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L30",
@@ -6697,7 +6757,9 @@ window.BETROIA_DATA = {
    "after": [
     "奖池「1.00~5.00 随机金额」权重由0改为2"
    ],
-   "afterNote": "其他权重不变：卡片 70、Lucky Wheel × 1 道具 30、谢谢惠顾 0"
+   "afterNote": "其他权重不变：卡片 70、Lucky Wheel × 1 道具 30、谢谢惠顾 0",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L29",
@@ -6728,7 +6790,10 @@ window.BETROIA_DATA = {
     "invite",
     "sportsdaily",
     "sportscombo"
-   ]
+   ],
+   "backendOp": "TOPLerry / TOPevan",
+   "backendOpCandidate": true,
+   "larkOp": ""
   },
   {
    "id": "L28",
@@ -6742,7 +6807,9 @@ window.BETROIA_DATA = {
    "lines": [
     "奖励打码由原来的8倍流水改为1倍流水"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L27",
@@ -6859,7 +6926,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L26",
@@ -6876,7 +6945,9 @@ window.BETROIA_DATA = {
    "lines": [
     "下线活动：新人转盘、新用户日亏损返现、7天新手任务、幸运翻卡"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L25",
@@ -6893,7 +6964,9 @@ window.BETROIA_DATA = {
     "流水倍数由15倍调整为20倍",
     "奖金流水适用游戏类型由老虎机，改为所有游戏均可参与"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L24",
@@ -6907,7 +6980,9 @@ window.BETROIA_DATA = {
    "lines": [
     "重新上线：新首存活动"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L23",
@@ -6923,7 +6998,9 @@ window.BETROIA_DATA = {
     "下线活动：亡灵节活动、连续充值",
     "活动更改：日亏损加倍（改回原数值）、双向邀请加码（改回原数值）"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L22",
@@ -6939,7 +7016,9 @@ window.BETROIA_DATA = {
    "lines": [
     "下线活动：老虎机日竞标赛、老虎机周竞标赛、投充比救济金"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L21",
@@ -6953,7 +7032,9 @@ window.BETROIA_DATA = {
    "lines": [
     "下线活动：RG日竞标赛"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPcollin",
+   "larkOp": ""
   },
   {
    "id": "L20",
@@ -6969,7 +7050,9 @@ window.BETROIA_DATA = {
     "上线活动：7日循环签到",
     "下线活动：新人7日签到"
    ],
-   "note": "更新原因：配合亡灵节活动上线，同时下线新人七日签到（亡灵节活动结束再重新上线），避免用户重复领取奖励"
+   "note": "更新原因：配合亡灵节活动上线，同时下线新人七日签到（亡灵节活动结束再重新上线），避免用户重复领取奖励",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L19",
@@ -6986,7 +7069,9 @@ window.BETROIA_DATA = {
     "上线活动：连续充值活动",
     "下线活动：新首存活动"
    ],
-   "note": "更新原因：配合亡灵节活动上线，同时下线新首存活动（亡灵节活动结束再重新上线），避免用户重复领取奖励"
+   "note": "更新原因：配合亡灵节活动上线，同时下线新首存活动（亡灵节活动结束再重新上线），避免用户重复领取奖励",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L18",
@@ -7004,7 +7089,9 @@ window.BETROIA_DATA = {
     "双向邀请奖励由原来的邀请人37、被邀请人7，改成邀请人150、被邀请人80",
     "日亏损奖励在原来的基础上全部加一倍"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L17",
@@ -7019,7 +7106,9 @@ window.BETROIA_DATA = {
     "开启同设备参与限制【1】",
     "开启同IP参与数量限制【1】"
    ],
-   "note": "更新原因：降低活动套利风险"
+   "note": "更新原因：降低活动套利风险",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L16",
@@ -7033,7 +7122,9 @@ window.BETROIA_DATA = {
    "lines": [
     "开启同设备参与限制【1】"
    ],
-   "note": "更新原因：降低活动套利风险"
+   "note": "更新原因：降低活动套利风险",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L15",
@@ -7047,7 +7138,9 @@ window.BETROIA_DATA = {
    "lines": [
     "第一天签到新增【20%存款优惠】，去除VIP积分50"
    ],
-   "note": "更新原因：让玩家在第一天就有承接意识"
+   "note": "更新原因：让玩家在第一天就有承接意识",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L14",
@@ -7061,7 +7154,9 @@ window.BETROIA_DATA = {
    "lines": [
     "第二天签到新增【20%存款优惠】，去除VIP积分50"
    ],
-   "note": "更新原因：刺激玩家次日留存"
+   "note": "更新原因：刺激玩家次日留存",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L13",
@@ -7075,7 +7170,9 @@ window.BETROIA_DATA = {
    "lines": [
     "原有奖励打码（固定金额+道具奖励）改为存款+奖励打码（固定充值比例）"
    ],
-   "note": ""
+   "note": "",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L12",
@@ -7089,7 +7186,9 @@ window.BETROIA_DATA = {
    "lines": [
     "被邀请人开启KYC认证"
    ],
-   "note": "更新原因：KYC接口已接好"
+   "note": "更新原因：KYC接口已接好",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L11",
@@ -7103,7 +7202,9 @@ window.BETROIA_DATA = {
    "lines": [
     "去除老虎机免费旋转和存款优惠道具"
    ],
-   "note": "更新原因：降低奖励，目前此活动约43%的玩家，单日同时获得7天新手任务和7天签到的奖励"
+   "note": "更新原因：降低奖励，目前此活动约43%的玩家，单日同时获得7天新手任务和7天签到的奖励",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L10",
@@ -7117,7 +7218,9 @@ window.BETROIA_DATA = {
    "lines": [
     "增加充值要求（10 MXN）"
    ],
-   "note": "更新原因：没有门槛导致用户容易白嫖，充值一次可以领取7天"
+   "note": "更新原因：没有门槛导致用户容易白嫖，充值一次可以领取7天",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L09",
@@ -7132,7 +7235,9 @@ window.BETROIA_DATA = {
    "lines": [
     "上线活动：体育串关活动、体育赔率活动"
    ],
-   "note": "更新位置：线下活动、首页banner"
+   "note": "更新位置：线下活动、首页banner",
+   "backendOp": "TOPLerry",
+   "larkOp": ""
   },
   {
    "id": "L08",
@@ -7146,7 +7251,10 @@ window.BETROIA_DATA = {
    "lines": [
     "增加道具奖励"
    ],
-   "note": "更新原因：测试有道具奖励的活动效果是否会更好"
+   "note": "更新原因：测试有道具奖励的活动效果是否会更好",
+   "backendOp": "TOPLerry / jeff",
+   "backendOpCandidate": true,
+   "larkOp": ""
   },
   {
    "id": "L07",
@@ -7162,7 +7270,9 @@ window.BETROIA_DATA = {
     "VIP8 奖励权重更新：10%存款优惠权重30升至100；20%存款优惠权重5升至30",
     "VIP12 奖励权重更新：10%存款优惠权重30升至100"
    ],
-   "note": "更新原因：测试活动效果不佳，次日留存有下降的趋势"
+   "note": "更新原因：测试活动效果不佳，次日留存有下降的趋势",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L06",
@@ -7176,7 +7286,9 @@ window.BETROIA_DATA = {
    "lines": [
     "新增有效邀请最低充值 50 MXN"
    ],
-   "note": "更新原因：降低套利风险"
+   "note": "更新原因：降低套利风险",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L05",
@@ -7192,7 +7304,9 @@ window.BETROIA_DATA = {
     "VIP8 奖励权重更新：1*5老虎机免费旋转80降至60；1*10老虎机免费旋转40降至10；10%存款优惠100降至30；20%存款优惠10降至5",
     "VIP12 奖励权重更新：2*5老虎机免费旋转80降至60；2*10老虎机免费旋转40降至10；10%存款优惠100降至30"
    ],
-   "note": "更新原因：降低奖励，测试活动效果"
+   "note": "更新原因：降低奖励，测试活动效果",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L04",
@@ -7209,7 +7323,9 @@ window.BETROIA_DATA = {
     "轻量包：7、8、9、10、17、21、22、1003",
     "原始包：2、3、4、5、6、18、19、1002"
    ],
-   "note": "更新原因：降低奖励，测试活动效果"
+   "note": "更新原因：降低奖励，测试活动效果",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L03",
@@ -7226,7 +7342,9 @@ window.BETROIA_DATA = {
     "适用游戏类型调整为老虎机",
     "启用必须充值"
    ],
-   "note": "调整原因：赠送占比较高，适当调低观察效果"
+   "note": "调整原因：赠送占比较高，适当调低观察效果",
+   "backendOp": "TOPFelix1",
+   "larkOp": ""
   },
   {
    "id": "L02",
@@ -7262,7 +7380,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L01",
@@ -7279,7 +7399,9 @@ window.BETROIA_DATA = {
     "有效流水游戏范围调整为仅限老虎机",
     "奖励从百分比优化为固定金额"
    ],
-   "note": "更新原因：休闲游戏、自研游戏有套利风险，玩家能快速完成指定流水"
+   "note": "更新原因：休闲游戏、自研游戏有套利风险，玩家能快速完成指定流水",
+   "backendOp": "jeff",
+   "larkOp": ""
   },
   {
    "id": "L48",
@@ -7855,7 +7977,9 @@ window.BETROIA_DATA = {
       ]
      }
     ]
-   }
+   },
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
   }
  ],
  "notes": {

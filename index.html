@@ -638,6 +638,12 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
 .cl-t .dash{color:#c9cdd4}
 .cl-t td{min-width:96px}.cl-t td.bf,.cl-t td.af{white-space:nowrap}.cl-t td.kc{width:30%;white-space:nowrap}.cl-t.rk td.kc{width:12%;min-width:60px}
 .cl-cnt{color:#86909c;font-size:12px;margin:0 0 6px}
+.cl-op{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-top:12px;padding-top:10px;border-top:1px dashed #ebedf0;font-size:12px;color:#4e5969}
+.cl-opi{display:inline-flex;align-items:baseline;gap:6px;min-width:0}
+.cl-opk{flex:none;color:#86909c}
+.cl-opv{font-weight:600;color:#1f2329;overflow-wrap:anywhere}
+.cl-opv.na{font-weight:400;color:#c9cdd4}
+.cl-opc{flex:none;font-size:10.5px;line-height:16px;height:16px;padding:0 6px;border-radius:8px;background:#fff7e6;color:#b45309;border:1px solid #fde3b0}
 @media (max-width:720px){
   .cl-tl{padding-left:20px}.cl-tl:before{left:5px}.cl-dot{left:-20px;width:10px;height:10px;top:18px;border-width:2px}
   .cl-card{padding:14px 14px}
@@ -645,6 +651,7 @@ dl.info{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(auto-
   .cl-gl span{display:inline-block;padding:0 10px}
   .cl-top{flex-wrap:wrap}
   .cl-nm{margin-left:0}
+  .cl-op{gap:4px 18px}
 }
 /* 顶部页签：选中项蓝色下划线 */
 .tabbar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
@@ -1243,7 +1250,17 @@ function logEntry(e) {
   const notes = [], keeps = [];
   [e.note, e.afterNote].filter(Boolean).forEach(t => (/不变/.test(t) ? keeps.push(t.replace(/不变$/, '')) : notes.push(t)));
   const foot = notes.map(t => '<div class="cl-keep"><span class="cl-kt">备注</span>' + esc(t) + '</div>').join('') + keeps.map(t => '<div class="cl-keep"><span class="cl-kt">未变动</span>' + esc(t) + '</div>').join('');
-  return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div></div></div>';
+  const ops = logOps(e);
+  return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div>' + ops + '</div></div>';
+}
+/* 变更记录：调整人（后台账号 / 飞书发帖人 两列独立展示；未记录显示 —；仅有 operator 时显示 调整人） */
+function logOps(e) {
+  const has = k => Object.prototype.hasOwnProperty.call(e, k);
+  const val = v => (v == null ? '' : String(v).trim());
+  const cell = (k, v, cand) => '<span class="cl-opi"><span class="cl-opk">' + k + '</span><span class="cl-opv' + (v ? '' : ' na') + '">' + esc(v || '—') + '</span>' + (v && cand ? '<span class="cl-opc">候选</span>' : '') + '</span>';
+  if (has('backendOp') || has('larkOp')) return '<div class="cl-op">' + cell('后台账号', val(e.backendOp), e.backendOpCandidate === true) + cell('飞书发帖人', val(e.larkOp), false) + '</div>';
+  if (val(e.operator)) return '<div class="cl-op">' + cell('调整人', val(e.operator), false) + '</div>';
+  return '';
 }
 /* ---------- 变更记录：日历日期选择器 ----------
    S.lm：'all' 全部日期 / 'YYYY-MM' 整月 / 'YYYY-MM-DD' 单日（logRows 用 startsWith 匹配，三种写法兼容）。

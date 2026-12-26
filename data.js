@@ -5,7 +5,7 @@ window.BETROIA_DATA = {
  "site": {
   "title": "Betroia活动汇总",
   "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。",
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  },
  "statuses": [
   {
@@ -437,6 +437,12 @@ window.BETROIA_DATA = {
      "place": "注册页图",
      "g": "注册登录",
      "thumb": "assets/banners/res_register-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "登录页图",
+     "g": "注册登录",
+     "thumb": "assets/banners/res_login-es.webp"
     },
     {
      "type": "图片资源",
@@ -1238,32 +1244,7 @@ window.BETROIA_DATA = {
      }
     ]
    ],
-   "exposure": [
-    {
-     "type": "首页轮播",
-     "place": "Casino首页·非默认 排序2",
-     "g": "Casino",
-     "thumb": "assets/banners/b_4_2-es.webp"
-    },
-    {
-     "type": "活动页",
-     "place": "线下活动列表 排序8",
-     "g": "线下活动列表",
-     "thumb": "assets/banners/off-cycle7-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "登录页图",
-     "g": "注册登录",
-     "thumb": "assets/banners/res_login-es.webp"
-    },
-    {
-     "type": "弹窗",
-     "place": "新人福利弹窗",
-     "g": "弹窗",
-     "thumb": "assets/banners/pop_newbie_nologin-es.webp"
-    }
-   ],
+   "exposure": [],
    "bannerPoint": [
     "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
    ],
@@ -5511,6 +5492,28 @@ window.BETROIA_DATA = {
  ],
  "log": [
   {
+   "id": "L62",
+   "d": "2026-12-26",
+   "tm": "05:18",
+   "tag": "更新",
+   "acts": [
+    "cycle7",
+    "firstdep"
+   ],
+   "extra": [],
+   "lines": [
+    "关闭「循环七日签到」在 Casino首页（非默认）首页轮播排序 2 的曝光（西语、英语）",
+    "关闭「循环七日签到」在线下活动列表排序 8 的曝光",
+    "关闭「循环七日签到」已登录、未登录弹窗的曝光",
+    "未登录新人福利弹窗更换为不含「循环七日签到」的通用新人福利图",
+    "登录页图（H5 / PC，西语 / 英语）由「循环七日签到」更换为「新首充活动」首存奖金最高 50%"
+   ],
+   "note": "",
+   "tables": [],
+   "backendOp": "TOPevan",
+   "larkOp": "Evan"
+  },
+  {
    "id": "L61",
    "d": "2026-12-25",
    "tm": "09:54",
@@ -8060,7 +8063,8 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）",
    "sp_zh": "7 天签到，5 次免费旋转",
-   "dm": "仅 storea.betroia.com"
+   "dm": "仅 storea.betroia.com",
+   "off": 1
   },
   {
    "id": "b_4_3",
@@ -9888,14 +9892,12 @@ window.BETROIA_DATA = {
    "as": [
     "app",
     "signin7",
-    "newloss",
-    "cycle7"
+    "newloss"
    ],
    "pt": {
     "app": "下载 APP 并登录领 5 MXN",
     "signin7": "新人前 7 天每日签到领奖",
-    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
-    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN"
    },
    "es": "assets/banners/pop_newbie_nologin-es.webp",
    "en": "assets/banners/pop_newbie_nologin-en.webp",
@@ -10058,22 +10060,22 @@ window.BETROIA_DATA = {
    "pg": "登录页",
    "pl": "登录页图",
    "as": [
-    "cycle7"
+    "firstdep"
    ],
    "pt": {
-    "cycle7": "每天 5 次免费旋转（MX$0.5 × 5），7 天循环"
+    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
    },
    "es": "assets/banners/res_login-es.webp",
    "en": "assets/banners/res_login-en.webp",
    "dl": {
     "es": {
      "p": "assets/banners/orig/res_login-es.jpg",
-     "s": "1125×510 · JPG · 69 KB",
+     "s": "1125×510 · JPG · 259 KB",
      "d": "1125×510"
     },
     "en": {
      "p": "assets/banners/orig/res_login-en.jpg",
-     "s": "1125×510 · JPG · 66 KB",
+     "s": "1125×510 · JPG · 119 KB",
      "d": "1125×510"
     }
    },
@@ -10081,7 +10083,7 @@ window.BETROIA_DATA = {
     {
      "es": {
       "p": "assets/banners/orig/res_login-v1-es.jpg",
-      "s": "1140×1800 · JPG · 173 KB",
+      "s": "1140×1800 · JPG · 229 KB",
       "d": "1140×1800",
       "t": "assets/banners/res_login-v1-es.webp",
       "ts": [
@@ -10091,7 +10093,7 @@ window.BETROIA_DATA = {
      },
      "en": {
       "p": "assets/banners/orig/res_login-v1-en.jpg",
-      "s": "1140×1800 · JPG · 168 KB",
+      "s": "1140×1800 · JPG · 223 KB",
       "d": "1140×1800",
       "t": "assets/banners/res_login-v1-en.webp",
       "ts": [
@@ -10103,7 +10105,7 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 登录页 › 登录页H5 / 登录页PC（西语/英语各一张）",
-   "sp_zh": "7 天签到，5 次免费旋转"
+   "sp_zh": "首存奖金最高 50%"
   },
   {
    "id": "res_float",
@@ -10506,7 +10508,8 @@ window.BETROIA_DATA = {
    },
    "bp": "活动中心 › 线下活动 › 7日循环签到",
    "sp_zh": "7 天注册奖励：只需下注 MX$1，即得 5 次免费旋转",
-   "so": 8
+   "so": 8,
+   "off": 1
   },
   {
    "id": "off-wheel",

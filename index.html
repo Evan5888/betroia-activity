@@ -1422,7 +1422,7 @@ function renderLog() {
   renderLogBody();
 }
 /* ---------- Banner 曝光（按页面看 / 按活动看） ---------- */
-const BX_GROUPS = ['首页', '休闲', '真人', 'Casino', 'iOS', '侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
+const BX_GROUPS = ['首页', '休闲', '真人', 'Casino', 'iOS', '体育', '侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
 const BX_PAGES = ['首页', '首页·非默认', '休闲首页', '真人首页', 'Casino首页', 'Casino首页·非默认', 'iOS 首页', 'iOS Casino'];
 const BX_GCOLS = ['侧边栏', '弹窗', '注册登录', '主题页', '线下活动列表', '浮标'];
 const BS = { view: 'act', act: '', dir: '', pdir: '' };
@@ -1504,7 +1504,7 @@ function bxByPage() {
 }
 /* BET-98 order+fold */
 const BX_FE = {"首页组件配置_new": 0, "休闲首页配置": 1, "真人首页配置配置": 2, "首页组件配置": 3, "Casino首页组件配置": 4, "IOS首页组件配置": 5, "IOS_Casino组件配置": 6};
-const BX_UNPUB = ["体育首页配置"];
+const BX_UNPUB = [];
 const bxSegs = c => (c.bp || '').split('›').map(s => s.trim());
 const bxPage = c => { const s = bxSegs(c).find(x => x in BX_FE); return s == null ? null : s; };
 const bxFold = c => !!c.off || !!c.dr || !!c.up || bxSegs(c).some(x => BX_UNPUB.indexOf(x) >= 0);

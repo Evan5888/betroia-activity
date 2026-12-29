@@ -5,7 +5,7 @@ window.BETROIA_DATA = {
  "site": {
   "title": "Betroia活动汇总",
   "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。",
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
  },
  "statuses": [
   {
@@ -1208,6 +1208,111 @@ window.BETROIA_DATA = {
    "exposure": [],
    "bannerPoint": [
     "TaDa 竞标赛 2027 Q1，总奖池 30,000,000 MXN，基础奖金最高 100,000 MXN"
+   ]
+  },
+  {
+   "id": "earlypayout",
+   "name": "体育两球领先",
+   "status": "upcoming",
+   "cfg": [
+    {
+     "label": "线下活动",
+     "id": "6b33dd9e8e077b8bd097ee44"
+    }
+   ],
+   "ledger": [],
+   "cat": "体育活动",
+   "sub": "西语名称 Pago Anticipado · 英语名称 Early Payout · 待上线",
+   "period": "2026-12-29 00:00 起长期有效（墨西哥时间，待上线）",
+   "start": "2026-12-29 00:00",
+   "summary": "开赛前在标题带「2 Up」、有蓝色 Early Payout 标签的全场 1X2 盘口押 1 或 2（X 不参与）；所选球队在常规时间（含补时）领先 2 球即直接按赢结算；不发奖金，不涉及道具",
+   "wager": "—",
+   "facts": [
+    {
+     "v": "领先 2 球",
+     "l": "提前按赢结算",
+     "d": "常规时间（含补时），加时和点球不计入"
+    },
+    {
+     "v": "1 / 2",
+     "l": "可押选项",
+     "d": "全场 1X2 盘口，X 不参与"
+    },
+    {
+     "v": "无",
+     "l": "奖金与道具",
+     "d": "不发奖金，不涉及道具"
+    }
+   ],
+   "props": [
+    [
+     "活动时间",
+     "2026-12-29 00:00 起长期有效（墨西哥时间）"
+    ],
+    [
+     "当前状态",
+     "待上线；线下活动已配置，当前关闭，开启后上线"
+    ],
+    [
+     "西语名称",
+     "Pago Anticipado"
+    ],
+    [
+     "英语名称",
+     "Early Payout"
+    ],
+    [
+     "参与方式",
+     "开赛前在标题带「2 Up」、有蓝色 Early Payout 标签的全场 1X2 盘口押 1 或 2（X 不参与）"
+    ],
+    [
+     "结算规则",
+     "所选球队在常规时间（含补时）领先 2 球，直接按赢结算；加时和点球不计入"
+    ],
+    [
+     "Cash Out",
+     "触发前 Cash Out 的注单失去资格；触发后不能再 Cash Out"
+    ],
+    [
+     "奖励",
+     "不发奖金，不涉及道具"
+    ],
+    [
+     "线下活动",
+     "记录 6b33dd9e8e077b8bd097ee44，分组 Deportes，排序 7，点击跳转 /sports，封面为 v2 版本，当前关闭"
+    ],
+    [
+     "曝光位置",
+     "线下活动（活动中心 › 线下活动，分组 Deportes，排序 7，当前关闭，待开启）；体育首页轮播图（体育首页配置 › 体育首页轮播图 › 排序 11，西语、英语各一张，无跳转，开关开启，已发布上线，排序 1–10 不变）"
+    ],
+    [
+     "轮播图文案",
+     "西语：PAGO ANTICIPADO / ¿2 GOLES ARRIBA? / ¡YA GANASTE!；英语：EARLY PAYOUT / 2 GOALS UP? / YOU WIN!"
+    ],
+    [
+     "法律声明",
+     "2026-12-31 前使用 SG/SSCPPSAR/DGJS/0192/2026；2027-01-01 起更换为 SG/SSCPPSAR/DGJS/2429/2026"
+    ]
+   ],
+   "blocks": [],
+   "exposure": [
+    {
+     "type": "首页轮播",
+     "place": "体育首页轮播 排序11（已发布）",
+     "g": "体育",
+     "thumb": "assets/banners/sport_2goal-es.webp"
+    },
+    {
+     "type": "活动页",
+     "place": "线下活动列表 排序7（当前关闭，待开启）",
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-2goal-es.webp",
+     "warn": "待开启"
+    }
+   ],
+   "bannerPoint": [
+    "西语：PAGO ANTICIPADO / ¿2 GOLES ARRIBA? / ¡YA GANASTE!",
+    "英语：EARLY PAYOUT / 2 GOALS UP? / YOU WIN!"
    ]
   },
   {
@@ -5972,6 +6077,31 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L65",
+   "d": "2026-12-29",
+   "tm": "10:30",
+   "tag": "更新",
+   "acts": [
+    "earlypayout"
+   ],
+   "extra": [],
+   "lines": [
+    "登记待上线活动：体育两球领先（西语名称 Pago Anticipado / 英语名称 Early Payout）",
+    "活动时间：2026-12-29 00:00 起长期有效（墨西哥时间）",
+    "线下活动已配置：记录 6b33dd9e8e077b8bd097ee44，分组 Deportes，排序 7，点击跳转 /sports，当前关闭，待开启",
+    "体育首页轮播图新增排序 11（西语、英语各一张，无跳转），已发布上线；排序 1–10 不变",
+    "轮播图文案：西语 PAGO ANTICIPADO / ¿2 GOLES ARRIBA? / ¡YA GANASTE!；英语 EARLY PAYOUT / 2 GOALS UP? / YOU WIN!",
+    "玩法：开赛前在标题带「2 Up」、有蓝色 Early Payout 标签的全场 1X2 盘口押 1 或 2（X 不参与）；所选球队在常规时间（含补时）领先 2 球即直接按赢结算，加时和点球不计入",
+    "触发前 Cash Out 的注单失去资格，触发后不能再 Cash Out",
+    "不发奖金，不涉及道具",
+    "法律声明：2026-12-31 前使用 SG/SSCPPSAR/DGJS/0192/2026，2027-01-01 起更换为 SG/SSCPPSAR/DGJS/2429/2026"
+   ],
+   "note": "",
+   "tables": [],
+   "backendOp": "—",
+   "larkOp": "Evan"
+  },
   {
    "id": "L63",
    "d": "2026-12-28",
@@ -11003,6 +11133,36 @@ window.BETROIA_DATA = {
    "so": 6
   },
   {
+   "id": "off-2goal",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "so": 7,
+   "as": [
+    "earlypayout"
+   ],
+   "pt": {
+    "earlypayout": "所选球队常规时间领先 2 球，提前按赢结算"
+   },
+   "es": "assets/banners/off-2goal-es.webp",
+   "en": "assets/banners/off-2goal-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-2goal-es.jpg",
+     "s": "1053×510 · JPG · 220 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-2goal-en.jpg",
+     "s": "1053×510 · JPG · 216 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › 体育两球领先（分组 Deportes，排序7，点击跳转 /sports，2026-12-29 00:00 起长期有效，当前关闭，待开启）",
+   "sp_zh": "领先 2 球，提前获胜",
+   "off": true
+  },
+  {
    "id": "off-cycle7",
    "g": "线下活动列表",
    "t": "活动页",
@@ -12501,6 +12661,36 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗（每日一次）、未登录弹窗（每次弹出） › 系统弹窗 › 2026元旦烟花（打开内部弹窗）",
    "sp_zh": "元旦每日好礼，奖池最高 MX$39,500,000"
+  },
+  {
+   "id": "sport_2goal",
+   "g": "体育",
+   "t": "首页轮播",
+   "pg": "体育首页",
+   "so": 11,
+   "as": [
+    "earlypayout"
+   ],
+   "pt": {
+    "earlypayout": "所选球队常规时间领先 2 球，提前按赢结算"
+   },
+   "es": "assets/banners/sport_2goal-es.webp",
+   "en": "assets/banners/sport_2goal-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/sport_2goal-es.jpg",
+     "s": "888×390 · JPG · 108 KB",
+     "d": "888×390"
+    },
+    "en": {
+     "p": "assets/banners/orig/sport_2goal-en.jpg",
+     "s": "888×390 · JPG · 103 KB",
+     "d": "888×390"
+    }
+   },
+   "bp": "运营中心 › 前端管理 › 体育首页配置 › 体育首页轮播图 › 排序11（西语/英语分别配置，无跳转，已发布）",
+   "sp_zh": "西语：PAGO ANTICIPADO / ¿2 GOLES ARRIBA? / ¡YA GANASTE!；英语：EARLY PAYOUT / 2 GOALS UP? / YOU WIN!",
+   "lt": "2026-12-29 10:30（墨西哥时间）"
   }
  ],
  "liveOrder": [

@@ -1285,14 +1285,24 @@ function logEntry(e) {
   const ops = logOps(e);
   return '<div class="cl-e" id="e-' + e.id + '"><div class="cl-dot"></div><div class="cl-card"><div class="cl-hd"><span class="cl-d">' + esc(e.d) + '</span>' + (e.tm ? '<span class="cl-tm">' + esc(e.tm) + MX + '</span>' : '') + '<span class="cl-nm">' + names + '</span>' + tags + '</div><div class="cl-bd">' + groups + foot + '</div>' + ops + '</div></div>';
 }
-/* 变更记录：调整人（后台账号 / 飞书发帖人 两列独立展示；未记录显示 —；仅有 operator 时显示 调整人） */
+/* 变更记录：更新人（单栏；按后台账号取值并去掉开头 TOP；后台账号为空或 — 时回退飞书发帖人；都为空显示 —） */
 function logOps(e) {
   const has = k => Object.prototype.hasOwnProperty.call(e, k);
   const val = v => (v == null ? '' : String(v).trim());
-  const cell = (k, v, cand) => '<span class="cl-opi"><span class="cl-opk">' + k + '</span><span class="cl-opv' + (v ? '' : ' na') + '">' + esc(v || '—') + '</span>' + (v && cand ? '<span class="cl-opc">候选</span>' : '') + '</span>';
-  if (has('backendOp') || has('larkOp')) return '<div class="cl-op">' + cell('后台账号', val(e.backendOp), e.backendOpCandidate === true) + cell('飞书发帖人', val(e.larkOp), false) + '</div>';
-  if (val(e.operator)) return '<div class="cl-op">' + cell('调整人', val(e.operator), false) + '</div>';
-  return '';
+  const blank = v => !v || v === '—' || v === '-';
+  const stripTop = v => v.split(/\s*\/\s*/).map(p => p.replace(/^TOP/, '')).filter(Boolean).join(' / ');
+  let name = '', cand = false;
+  if (has('backendOp') || has('larkOp')) {
+    const b = val(e.backendOp), l = val(e.larkOp);
+    if (!blank(b)) { name = stripTop(b); cand = e.backendOpCandidate === true; }
+    else if (!blank(l)) name = stripTop(l);
+  } else if (!blank(val(e.operator))) {
+    name = stripTop(val(e.operator));
+  } else if (!has('backendOp') && !has('larkOp') && !has('operator')) {
+    return '';
+  }
+  const shown = name || '—';
+  return '<div class="cl-op"><span class="cl-opi"><span class="cl-opk">更新人</span><span class="cl-opv' + (name ? '' : ' na') + '">' + esc(shown) + '</span>' + (name && cand ? '<span class="cl-opc">候选</span>' : '') + '</span></div>';
 }
 /* ---------- 变更记录：日历日期选择器 ----------
    S.lm：'all' 全部日期 / 'YYYY-MM' 整月 / 'YYYY-MM-DD' 单日（logRows 用 startsWith 匹配，三种写法兼容）。

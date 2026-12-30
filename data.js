@@ -4150,7 +4150,7 @@ window.BETROIA_DATA = {
     ],
     [
      "曝光位置",
-     "体育首页轮播图（体育首页配置 › 体育首页轮播图 › 排序 11，西语、英语各一张，无跳转，开关开启，已发布）；线下活动（活动中心 › 线下活动，分组 General，排序 7，点击功能「无功能」，已开启，曝光开启时间 2026-12-29 10:57:45，墨西哥时间）"
+     "体育首页轮播图（体育首页配置 › 体育首页轮播图 › 排序 11，西语、英语各一张轮播图及一张弹窗图，无跳转，开关开启，已发布（2026-12-29 23:18:38 墨西哥时间更新图片：轮播图改正西语、英语配置，新增双语弹窗图））；线下活动（活动中心 › 线下活动，分组 General，排序 7，点击功能「无功能」，已开启，曝光开启时间 2026-12-29 10:57:45，墨西哥时间）"
     ],
     [
      "轮播图文案",
@@ -4167,7 +4167,7 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "体育首页轮播 排序11（已发布）",
      "g": "体育",
-     "thumb": "assets/banners/sport_2goal-es.webp"
+     "thumb": "assets/banners/sport_2goal-es-c2b9e3.webp"
     },
     {
      "type": "活动页",
@@ -12672,23 +12672,48 @@ window.BETROIA_DATA = {
    "pt": {
     "earlypayout": "所选球队常规时间领先 2 球，提前按赢结算"
    },
-   "es": "assets/banners/sport_2goal-es.webp",
-   "en": "assets/banners/sport_2goal-en.webp",
+   "es": "assets/banners/sport_2goal-es-c2b9e3.webp",
+   "en": "assets/banners/sport_2goal-en-dba584.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/sport_2goal-es.jpg",
-     "s": "888×390 · JPG · 108 KB",
+     "p": "assets/banners/orig/sport_2goal-es-c2b9e3.jpg",
+     "s": "888×390 · JPG · 102 KB",
      "d": "888×390"
     },
     "en": {
-     "p": "assets/banners/orig/sport_2goal-en.jpg",
+     "p": "assets/banners/orig/sport_2goal-en-dba584.jpg",
      "s": "888×390 · JPG · 103 KB",
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › 体育首页配置 › 体育首页轮播图 › 排序11（西语/英语分别配置，无跳转，已发布）",
+   "bp": "运营中心 › 前端管理 › 体育首页配置 › 体育首页轮播图 › 排序11（西语/英语分别配置，含轮播图和弹窗图，无跳转，已发布）",
    "sp_zh": "西语：PAGO ANTICIPADO / ¿2 GOLES ARRIBA? / ¡YA GANASTE!；英语：EARLY PAYOUT / 2 GOALS UP? / YOU WIN!",
-   "lt": "2026-12-29 10:30（墨西哥时间）"
+   "lt": "2026-12-29 10:30（墨西哥时间）",
+   "vars": [
+    {
+     "l": "弹窗图",
+     "es": {
+      "p": "assets/banners/orig/sport_2goal-pop-es.jpg",
+      "s": "780×1688 · JPG · 315 KB",
+      "d": "780×1688",
+      "t": "assets/banners/sport_2goal-pop-es.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/sport_2goal-pop-en.jpg",
+      "s": "780×1688 · JPG · 292 KB",
+      "d": "780×1688",
+      "t": "assets/banners/sport_2goal-pop-en.webp",
+      "ts": [
+       180,
+       390
+      ]
+     }
+    }
+   ]
   }
  ],
  "liveOrder": [

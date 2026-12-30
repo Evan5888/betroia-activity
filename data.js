@@ -6079,7 +6079,7 @@ window.BETROIA_DATA = {
   {
    "id": "L66",
    "d": "2026-12-30",
-   "tm": "",
+   "tm": "02:26",
    "tag": "更新",
    "acts": [],
    "extra": [
@@ -6203,7 +6203,7 @@ window.BETROIA_DATA = {
     ]
    },
    "backendOp": "—",
-   "larkOp": "—"
+   "larkOp": "Evan"
   },
   {
    "id": "L65",

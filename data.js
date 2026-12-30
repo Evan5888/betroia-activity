@@ -330,7 +330,7 @@ window.BETROIA_DATA = {
    "cat": "新人活动",
    "sub": "注册 48 小时内的新用户",
    "period": "长期（注册 48 小时内）",
-   "summary": "首存 100–10,000 MXN，奖励 10%–50%，共 7 档",
+   "summary": "首次存款送 10%–50%",
    "wager": "20–30 倍（按档位）",
    "wagerType": "奖励打码",
    "facts": [
@@ -536,7 +536,7 @@ window.BETROIA_DATA = {
    "cat": "新人活动",
    "sub": "新用户前 7 天",
    "period": "长期（新人前 7 天）",
-   "summary": "每日投注流水 10 MXN，第 1/3/5/7 天需充值 10 MXN",
+   "summary": "新用户每日签到领奖",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -712,7 +712,7 @@ window.BETROIA_DATA = {
    "cat": "新人活动",
    "sub": "方案 B · 每日 4 任务 + 终极大奖，共 29 个任务 · 待功能迭代完成后上线",
    "period": "长期（新人前 7 天，待上线）",
-   "summary": "首充后开启，每日 4 个任务（完成任意 6 天可领终极大奖现金 100 MXN，留 1 天容错）；单人满领上限 1,016 MXN（不含扭蛋与幸运转盘）",
+   "summary": "首充后 7 天任务，最高 1,016 MXN",
    "wager": "1–20 倍",
    "wagerType": "分项打码",
    "facts": [
@@ -1078,7 +1078,7 @@ window.BETROIA_DATA = {
    "period": "2027-01-01 00:00 – 2027-03-31 23:59（墨西哥时间，待上线）",
    "start": "2027-01-01 00:00",
    "end": "2027-03-31 23:59",
-   "summary": "总奖池 30,000,000 MXN（TaDa 全额赞助）；最低投注 4/6/20/50 MXN，基础奖金 100/600/20,000/100,000 MXN（Mini 由 200 MXN 调整为 100 MXN），奖金 1–5 倍",
+   "summary": "总奖池 30,000,000 MXN",
    "wager": "—",
    "facts": [
     {
@@ -1231,7 +1231,7 @@ window.BETROIA_DATA = {
    "period": "2026-12-28 00:00 – 2027-01-05 23:59（墨西哥时间）",
    "start": "2026-12-28 00:00",
    "end": "2027-01-05 23:59",
-   "summary": "每日任务与签到领能量，可自选任意烟花点亮 9 组（无需按顺序依次解锁），每组 3–9 点能量、共 54 点；总奖池 MX$39,500,000；道具发放后 24 小时有效",
+   "summary": "自选点亮 9 组烟花",
    "wager": "5–15 倍",
    "wagerType": "分项打码",
    "facts": [
@@ -1530,7 +1530,7 @@ window.BETROIA_DATA = {
    "cat": "新人活动",
    "sub": "注册后 3 天内",
    "period": "长期（注册后 3 天内）",
-   "summary": "最低亏损 10 MXN 返 10%，最低发放 1 MXN，上限 50 MXN",
+   "summary": "新用户日亏损返 10%，最高 50 MXN",
    "wager": "5 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -1608,7 +1608,7 @@ window.BETROIA_DATA = {
    "period": "2026-12-16 00:00 – 2026-12-27 23:59（墨西哥时间）",
    "start": "2026-12-16 00:00",
    "end": "2026-12-27 23:59",
-   "summary": "集雪花点亮圣诞树 12 盏灯，每盏 3–12 片雪花（四档）、可跳灯、自选任意灯位点亮（无需按顺序依次解锁），点亮后自动发放对应奖励",
+   "summary": "集雪花自选点亮 12 盏灯",
    "wager": "8 倍",
    "facts": [
     {
@@ -2028,7 +2028,7 @@ window.BETROIA_DATA = {
    "cat": "日常活动",
    "sub": "所有玩家",
    "period": "长期",
-   "summary": "前一日亏损 50–10,000 MXN，返固定 3–250 MXN",
+   "summary": "前一日亏损返 3–250 MXN",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -2151,7 +2151,7 @@ window.BETROIA_DATA = {
    "cat": "日常活动",
    "sub": "达到对应 VIP 等级的玩家",
    "period": "长期",
-   "summary": "每日 1 次免费，Lucky VIP2 / Super VIP8 / Mega VIP11",
+   "summary": "每日 1 次免费转盘",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -2505,7 +2505,7 @@ window.BETROIA_DATA = {
    "cat": "日常活动",
    "sub": "每日任务获得扭蛋",
    "period": "长期",
-   "summary": "每日 6 项任务获得扭蛋，集齐 5 张不同卡片兑换 50 MXN",
+   "summary": "集齐 5 张不同卡片兑换 50 MXN",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -2530,6 +2530,10 @@ window.BETROIA_DATA = {
     [
      "兑换条件",
      "集齐 5 张不同卡片可兑换大奖"
+    ],
+    [
+     "扭蛋获取方式",
+     "每日 6 项任务获得扭蛋"
     ],
     [
      "第五张卡片概率",
@@ -2684,7 +2688,7 @@ window.BETROIA_DATA = {
    "cat": "VIP专属",
    "sub": "VIP 升级时领取",
    "period": "长期",
-   "summary": "VIP2–VIP15 升级领取固定奖励，1–100,000 MXN",
+   "summary": "VIP 升级最高领 100,000 MXN",
    "wager": "5 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -2849,7 +2853,7 @@ window.BETROIA_DATA = {
    "cat": "VIP专属",
    "sub": "VIP2 起",
    "period": "长期",
-   "summary": "老虎机返利 0.20%–1.00%，昨日有效投注 ≥ 50 MXN",
+   "summary": "老虎机投注返利 0.20%–1.00%",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -3225,7 +3229,7 @@ window.BETROIA_DATA = {
    "cat": "VIP专属",
    "sub": "VIP4 起",
    "period": "长期",
-   "summary": "体育上周投注流水 ≥ 10 MXN，按 1.00%–2.00% 返利",
+   "summary": "体育投注返利 1.00%–2.00%",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -3691,7 +3695,7 @@ window.BETROIA_DATA = {
    "cat": "代理推广",
    "sub": "邀请人 / 被邀请人",
    "period": "长期",
-   "summary": "邀请人 100 MXN（8 倍打码），被邀请人 50 MXN（10 倍打码）",
+   "summary": "邀请人 100 MXN，被邀请人 50 MXN",
    "wager": "邀请人 8 倍 · 被邀请人 10 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -3796,7 +3800,7 @@ window.BETROIA_DATA = {
    "cat": "代理推广",
    "sub": "按有效邀请人数领取",
    "period": "长期（2026-11-29 上线）",
-   "summary": "有效邀请 1–25,000 人，宝箱奖励 50–300,000 MXN",
+   "summary": "邀请好友领宝箱，最高 300,000 MXN",
    "wager": "—",
    "wagerType": "奖励打码",
    "facts": [
@@ -4092,7 +4096,7 @@ window.BETROIA_DATA = {
    "sub": "西语名称 Pago Anticipado · 英语名称 Early Payout",
    "period": "长期（2026-12-29 05:20 上线）",
    "start": "2026-12-29 05:20",
-   "summary": "开赛前在标题带「2 Up」、有蓝色 Early Payout 标签的全场 1X2 盘口押 1 或 2（X 不参与）；所选球队在常规时间（含补时）领先 2 球即直接按赢结算；不发奖金，不涉及道具",
+   "summary": "领先 2 球提前按赢结算",
    "wager": "—",
    "facts": [
     {
@@ -4205,7 +4209,7 @@ window.BETROIA_DATA = {
    "period": "2026-12-01 00:00 – 2026-12-31 23:59（墨西哥时间）",
    "start": "2026-12-01 00:00",
    "end": "2026-12-31 23:59",
-   "summary": "最低投注 4/6/20/50 MXN，基础奖金 200/600/20,000/100,000 MXN，奖金 1–5 倍",
+   "summary": "总奖池 20,000,000 MXN",
    "wager": "—",
    "facts": [
     {
@@ -4393,7 +4397,7 @@ window.BETROIA_DATA = {
    "period": "不定时举办，无固定结束日期（2026-11-24 起有派彩）",
    "start": "2026-11-24",
    "end": "",
-   "summary": "Telegram 频道 Betroia MX 表情投票预测互动，频道内发布兑换码发放每期 1,000 份免费旋转（道具 72172）",
+   "summary": "Telegram 兑换码领免费旋转",
    "wager": "—",
    "facts": [
     {
@@ -4481,7 +4485,7 @@ window.BETROIA_DATA = {
    "period": "已下线",
    "start": "2026-11-26 00:00",
    "end": "2026-12-10 23:55",
-   "summary": "每日前 50 名，第 1 名 3,000 MXN，每日合计 20,000 MXN",
+   "summary": "按排名发放固定奖金，第 1 名 3,000 MXN",
    "wager": "1 倍",
    "wagerType": "奖励打码",
    "facts": [
@@ -5820,7 +5824,7 @@ window.BETROIA_DATA = {
    "period": "2026-12-17 00:00 – 2026-12-30 23:59（墨西哥时间）",
    "start": "2026-12-17 00:00",
    "end": "2026-12-30 23:59",
-   "summary": "两期共 400 个获奖名额，现金总奖池 80,000 MXN，按总旋转次数排名",
+   "summary": "现金总奖池 80,000 MXN",
    "wager": "—",
    "facts": [
     {
@@ -6090,7 +6094,7 @@ window.BETROIA_DATA = {
    "period": "2027-01-01 00:00 – 2027-01-03 23:59（墨西哥时间，待上线）",
    "start": "2027-01-01 00:00",
    "end": "2027-01-03 23:59",
-   "summary": "每天按顺序充值前 5 笔享 30%–100% 红利，红利进本金钱包；单日最高红利 4,430 MXN，3 天最高 13,290 MXN",
+   "summary": "每日前 5 笔充值送 30%–100%",
    "wager": "20–30 倍",
    "wagerType": "分项打码",
    "facts": [

@@ -4150,7 +4150,7 @@ window.BETROIA_DATA = {
     ],
     [
      "曝光位置",
-     "体育首页轮播图（体育首页配置 › 体育首页轮播图 › 排序 11，西语、英语各一张轮播图及一张弹窗图，无跳转，开关开启，已发布（2026-12-29 23:18:38 墨西哥时间更新图片：轮播图改正西语、英语配置，新增双语弹窗图））；线下活动（活动中心 › 线下活动，分组 General，排序 7，点击功能「无功能」，已开启，曝光开启时间 2026-12-29 10:57:45，墨西哥时间）"
+     "体育首页轮播图（体育首页配置 › 体育首页轮播图 › 排序 11，西语、英语各一张轮播图及一张弹窗图，无跳转，开关开启，已发布（2026-12-29 23:37:22 墨西哥时间更新图片：西语、英语弹窗图更换为 v2；轮播图于 2026-12-29 23:18:38 改正西语、英语配置））；线下活动（活动中心 › 线下活动，分组 General，排序 7，点击功能「无功能」，已开启，曝光开启时间 2026-12-29 10:57:45，墨西哥时间）"
     ],
     [
      "轮播图文案",
@@ -12693,20 +12693,20 @@ window.BETROIA_DATA = {
     {
      "l": "弹窗图",
      "es": {
-      "p": "assets/banners/orig/sport_2goal-pop-es.jpg",
-      "s": "780×1688 · JPG · 315 KB",
+      "p": "assets/banners/orig/sport_2goal-pop-v2-es.jpg",
+      "s": "780×1688 · JPG · 399 KB",
       "d": "780×1688",
-      "t": "assets/banners/sport_2goal-pop-es.webp",
+      "t": "assets/banners/sport_2goal-pop-v2-es.webp",
       "ts": [
        180,
        390
       ]
      },
      "en": {
-      "p": "assets/banners/orig/sport_2goal-pop-en.jpg",
-      "s": "780×1688 · JPG · 292 KB",
+      "p": "assets/banners/orig/sport_2goal-pop-v2-en.jpg",
+      "s": "780×1688 · JPG · 385 KB",
       "d": "780×1688",
-      "t": "assets/banners/sport_2goal-pop-en.webp",
+      "t": "assets/banners/sport_2goal-pop-v2-en.webp",
       "ts": [
        180,
        390

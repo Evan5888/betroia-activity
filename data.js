@@ -5,7 +5,7 @@ window.BETROIA_DATA = {
  "site": {
   "title": "Betroia活动汇总",
   "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  "statuses": [
   {
@@ -6162,11 +6162,19 @@ window.BETROIA_DATA = {
     ],
     [
      "曝光规划",
-     "新版首页轮播图、线下活动图，西语、英语各一套（均为计划曝光）"
+     "新版首页轮播图（H5、PC）、线下活动图，西语、英语各一套（均为计划曝光）"
     ],
     [
      "美术",
-     "美术图修改中，定稿后补充"
+     "西语、英语曝光图已定稿，共 6 张"
+    ],
+    [
+     "H5 轮播与线下活动文案",
+     "西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO；英语：NEW YEAR DEPOSIT BONUS UP TO 100%"
+    ],
+    [
+     "PC 轮播文案",
+     "西语：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO；英语：NEW YEAR DEPOSIT BONUS UP TO 100%"
     ]
    ],
    "blocks": [
@@ -6254,6 +6262,35 @@ window.BETROIA_DATA = {
        ]
       ]
      }
+    ],
+    [
+     "images",
+     [
+      {
+       "src": "assets/banners/home_ny27deposit-es.webp",
+       "cap": "新版首页轮播图 H5（西语，计划曝光）：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO"
+      },
+      {
+       "src": "assets/banners/home_ny27deposit-en.webp",
+       "cap": "新版首页轮播图 H5（英语，计划曝光）：NEW YEAR DEPOSIT BONUS UP TO 100%"
+      },
+      {
+       "src": "assets/banners/home_ny27deposit-pc-es.webp",
+       "cap": "新版首页轮播图 PC（西语，计划曝光）：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO"
+      },
+      {
+       "src": "assets/banners/home_ny27deposit-pc-en.webp",
+       "cap": "新版首页轮播图 PC（英语，计划曝光）：NEW YEAR DEPOSIT BONUS UP TO 100%"
+      },
+      {
+       "src": "assets/banners/offline_ny27deposit-es.webp",
+       "cap": "线下活动图（西语，计划曝光）：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO"
+      },
+      {
+       "src": "assets/banners/offline_ny27deposit-en.webp",
+       "cap": "线下活动图（英语，计划曝光）：NEW YEAR DEPOSIT BONUS UP TO 100%"
+      }
+     ]
     ]
    ],
    "exposure": [
@@ -6261,15 +6298,15 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "新版首页轮播图（计划曝光，西语/英语）",
      "g": "首页",
-     "miss": true,
-     "warn": "待上线"
+     "warn": "待上线",
+     "thumb": "assets/banners/home_ny27deposit-es.webp"
     },
     {
      "type": "活动页",
      "place": "线下活动列表 计划排序4（以后台实际为准，西语/英语）",
      "g": "线下活动列表",
-     "miss": true,
-     "warn": "待上线"
+     "warn": "待上线",
+     "thumb": "assets/banners/offline_ny27deposit-es.webp"
     }
    ]
   }
@@ -13148,6 +13185,91 @@ window.BETROIA_DATA = {
      }
     }
    ]
+  },
+  {
+   "id": "home-ny2027deposit",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "新版首页轮播图（计划曝光，H5）",
+   "as": [
+    "ny2027deposit"
+   ],
+   "pt": {
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
+   },
+   "es": "assets/banners/home_ny27deposit-es.webp",
+   "en": "assets/banners/home_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/home_ny27deposit-es.jpg",
+     "s": "1053×462 · JPG · 203 KB",
+     "d": "1053×462"
+    },
+    "en": {
+     "p": "assets/banners/orig/home_ny27deposit-en.jpg",
+     "s": "1053×462 · JPG · 195 KB",
+     "d": "1053×462"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-es.jpg",
+      "s": "1170×2532 · JPG · 477 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/home_ny27deposit-pc-es.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-en.jpg",
+      "s": "1170×2532 · JPG · 466 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/home_ny27deposit-pc-en.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "l": "PC"
+    }
+   ],
+   "pl": "计划曝光｜H5 西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO｜PC 西语：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO｜英语：NEW YEAR DEPOSIT BONUS UP TO 100%",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图（计划曝光，排序待上线后补充）",
+   "sp_zh": "新年充值最高送 100% 红利",
+   "up": 1
+  },
+  {
+   "id": "off-ny2027deposit",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表 计划排序4（以后台实际为准）",
+   "as": [
+    "ny2027deposit"
+   ],
+   "pt": {
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
+   },
+   "es": "assets/banners/offline_ny27deposit-es.webp",
+   "en": "assets/banners/offline_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/offline_ny27deposit-es.jpg",
+     "s": "1053×510 · JPG · 229 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/offline_ny27deposit-en.jpg",
+     "s": "1053×510 · JPG · 246 KB",
+     "d": "1053×510"
+    }
+   },
+   "pl": "计划曝光｜西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO｜英语：NEW YEAR DEPOSIT BONUS UP TO 100%",
+   "bp": "活动中心 › 线下活动 › 2027元旦连续充值（计划曝光，计划排序 4，以后台实际为准）",
+   "sp_zh": "新年充值最高送 100% 红利",
+   "up": 1
   }
  ],
  "liveOrder": [

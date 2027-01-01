@@ -6588,7 +6588,7 @@ window.BETROIA_DATA = {
       "c": "文案",
       "items": [
        {
-        "t": "线下活动内容（西语、英语）删除规则末尾的负责任游戏提示框"
+        "k": "线下活动内容（西语、英语）负责任游戏提示框", "a": "Solo para mayores de 18 años… / Adults only (18+)…", "b": "已删除"
        }
       ]
      }

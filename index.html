@@ -1462,7 +1462,8 @@ function bxImgs(c) {
   if (!c.es && !c.en) return '<div class="bx-imgs"><figure><div class="bx-ph">' + (c.noimg ? '无图片' : '图片待补') + '</div></figure></div>';
   const vf = (v, L, lab) => { const x = v[L]; return '<figure>' + (x.t ? '<img src="' + esc(x.t) + '" alt="' + esc(v.l + ' ' + lab) + '" loading="lazy" decoding="async" data-act="zoom" data-full="' + esc(x.p) + '" data-fd="' + esc(x.d || '') + '"' + (x.ts ? ' width="' + x.ts[0] + '" height="' + x.ts[1] + '"' : '') + '>' : '') + '<figcaption><span class="bx-lab">' + lab + '</span>' + (x.d ? '<span class="bx-dim bx-fd">' + bxD1(x.d) + '</span>' : '') + bxDl(c, x, L, '下载原图', v.l, v.a) + '</figcaption></figure>'; };
   const vars = (c.vars || []).map(v => '<div class="bx-vr"><div class="bx-vl">' + esc(v.l) + '</div><div class="bx-imgs">' + (v.es ? vf(v, 'es', 'ES 西语') : '') + (v.en ? vf(v, 'en', 'EN 英语') : '') + '</div></div>').join('');
-  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars2"><div class="bx-vh">其他版本</div>' + vars + '</div>' : '');
+  const hist = (c.hist || []).map(v => '<div class="bx-vr"><div class="bx-vl">' + esc(v.l) + '</div><div class="bx-imgs">' + (v.es ? vf(v, 'es', 'ES 西语') : '') + (v.en ? vf(v, 'en', 'EN 英语') : '') + '</div></div>').join('');
+  return '<div class="bx-imgs">' + (c.es ? f(c.es, 'ES 西语', 'es') : '') + (c.en ? f(c.en, 'EN 英语', 'en') : '') + '</div>' + (vars ? '<div class="bx-vars2"><div class="bx-vh">其他版本</div>' + vars + '</div>' : '') + (hist ? '<div class="bx-vars2 bx-hist"><div class="bx-vh">' + esc(c.histTitle || '历史版本') + '</div>' + hist + '</div>' : '');
 }
 function bxCard(c) {
   const k = bxKey(c.t), multi = c.as.length > 1;

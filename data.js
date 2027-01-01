@@ -10074,7 +10074,22 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序2（西语/英语分别配置）；西语、英语均已关闭",
    "sp_zh": "首存奖金最高 50%",
    "pl": "iOS Casino 排序2｜西语、英语均已关闭",
-   "off": 1
+   "off": 1,
+   "hist": [
+    {
+     "l": "历史版本｜西语旧版（2026-12-11 换图前）",
+     "es": {
+      "p": "assets/banners/orig/firstdep-b_5_3-es-v0.jpg",
+      "s": "1053×585 · JPG · 329 KB",
+      "d": "1053×585",
+      "t": "assets/banners/history/firstdep-b_5_3-es-v0.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_6_3",
@@ -10259,6 +10274,31 @@ window.BETROIA_DATA = {
    "sp_zh": "邀请好友，每邀请一位最高赚 MX$150 奖励",
    "iw": [
     "西语槽放的是英文图"
+   ],
+   "hist": [
+    {
+     "l": "历史版本｜MX$37（2026-12-11 换成 MX$150 前）",
+     "es": {
+      "p": "assets/banners/orig/invite37-b_5_1-es.jpg",
+      "s": "776×432 · JPG · 350 KB",
+      "d": "776×432",
+      "t": "assets/banners/history/invite37-b_5_1-es.webp",
+      "ts": [
+       480,
+       267
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/invite37-b_5_1-en.jpg",
+      "s": "776×432 · JPG · 350 KB",
+      "d": "776×432",
+      "t": "assets/banners/history/invite37-b_5_1-en.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
    ]
   },
   {
@@ -10291,6 +10331,31 @@ window.BETROIA_DATA = {
    "sp_zh": "邀请好友，每邀请一位最高赚 MX$150 奖励",
    "iw": [
     "西语槽放的是英文图"
+   ],
+   "hist": [
+    {
+     "l": "历史版本｜MX$37（2026-12-11 换成 MX$150 前）",
+     "es": {
+      "p": "assets/banners/orig/invite37-b_5_1-es.jpg",
+      "s": "776×432 · JPG · 350 KB",
+      "d": "776×432",
+      "t": "assets/banners/history/invite37-b_5_1-es.webp",
+      "ts": [
+       480,
+       267
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/invite37-b_5_1-en.jpg",
+      "s": "776×432 · JPG · 350 KB",
+      "d": "776×432",
+      "t": "assets/banners/history/invite37-b_5_1-en.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
    ]
   },
   {
@@ -10322,7 +10387,22 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）；西语、英语均已关闭",
    "sp_zh": "首存奖金最高 50%",
    "pl": "iOS 首页 排序3｜西语、英语均已关闭",
-   "off": 1
+   "off": 1,
+   "hist": [
+    {
+     "l": "历史版本｜西语旧版（2026-12-11 换图前）",
+     "es": {
+      "p": "assets/banners/orig/firstdep-b_5_3-es-v0.jpg",
+      "s": "1053×585 · JPG · 329 KB",
+      "d": "1053×585",
+      "t": "assets/banners/history/firstdep-b_5_3-es-v0.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_5_4",
@@ -10533,7 +10613,32 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序10（西语/英语分别配置）",
-   "sp_zh": "玩扭蛋赢 $50"
+   "sp_zh": "玩扭蛋赢 $50",
+   "hist": [
+    {
+     "l": "历史版本｜GANA $50（2026-12-11 换成 MX$50 前）",
+     "es": {
+      "p": "assets/banners/orig/gacha50-b_5_10-es.jpg",
+      "s": "1164×648 · JPG · 351 KB",
+      "d": "1164×648",
+      "t": "assets/banners/history/gacha50-b_5_10-es.webp",
+      "ts": [
+       480,
+       267
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/gacha50-b_5_10-en.jpg",
+      "s": "970×540 · JPG · 405 KB",
+      "d": "970×540",
+      "t": "assets/banners/history/gacha50-b_5_10-en.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "theme_newbie",
@@ -10697,7 +10802,32 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "活动中心 › 主题页活动配置 › 新人活动集中展示（主图 + 子活动 1–4；由「运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 新用户活动聚合页」点击按钮跳转）；子活动1 已换为「HASTA 100% DE BONO」，点击 ActivityIframe-59，开启",
-   "sp_zh": "4 项新人奖励，总奖励 MXN$5,777+"
+   "sp_zh": "4 项新人奖励，总奖励 MXN$5,777+",
+   "hist": [
+    {
+     "l": "历史版本｜子活动5·循环七日签到（2026-12-25 关闭该曝光前）",
+     "es": {
+      "p": "assets/banners/orig/theme_newbie-v5-es.png",
+      "s": "231×231 · PNG · 104 KB",
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v5-es.webp",
+      "ts": [
+       231,
+       231
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/theme_newbie-v5-en.png",
+      "s": "231×231 · PNG · 104 KB",
+      "d": "231×231",
+      "t": "assets/banners/theme_newbie-v5-en.webp",
+      "ts": [
+       231,
+       231
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_2_1",
@@ -10813,7 +10943,32 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 休闲首页配置 › 休闲首页轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 MX$50"
+   "sp_zh": "扭蛋 MX$50",
+   "hist": [
+    {
+     "l": "历史版本｜GACHA 50%（2026-12-11 换成 MX$50 前）",
+     "es": {
+      "p": "assets/banners/orig/gacha50-b_0_5-es.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/gacha50-b_0_5-en.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_2_5",
@@ -11034,7 +11189,55 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 体育侧边菜单栏 › 体育侧边栏下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
    "sp_zh": "新年充值最高送 100% 红利",
-   "pl": "体育侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
+   "pl": "体育侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图",
+   "hist": [
+    {
+     "l": "历史版本｜下载 APP（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/sportside_dl-es.png",
+      "s": "663×285 · PNG · 74 KB",
+      "d": "663×285",
+      "t": "assets/banners/sportside_dl-es.webp",
+      "ts": [
+       480,
+       206
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/sportside_dl-en-a77b74.png",
+      "s": "663×285 · PNG · 65 KB",
+      "d": "663×285",
+      "t": "assets/banners/sportside_dl-en-a77b74.webp",
+      "ts": [
+       480,
+       206
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜H5·下载 APP（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/sportside_dl-v1-es.png",
+      "s": "1053×243 · PNG · 80 KB",
+      "d": "1053×243",
+      "t": "assets/banners/sportside_dl-v1-es.webp",
+      "ts": [
+       480,
+       111
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/sportside_dl-v1-en-902441.png",
+      "s": "1053×243 · PNG · 93 KB",
+      "d": "1053×243",
+      "t": "assets/banners/sportside_dl-v1-en-902441.webp",
+      "ts": [
+       480,
+       111
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "side_xmas",
@@ -11112,7 +11315,79 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
    "sp_zh": "元旦烟花：奖池最高 MX$39,500,000",
-   "dm": "仅 betroia.com / playx"
+   "dm": "仅 betroia.com / playx",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/side_xmas-es-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_xmas-es-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_xmas-en-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_xmas-en-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏 H5",
+     "es": {
+      "p": "assets/banners/orig/side_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏 收起态小图",
+     "es": {
+      "p": "assets/banners/orig/side_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "side_and_xmas",
@@ -11190,7 +11465,79 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓 › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
    "sp_zh": "元旦烟花：奖池最高 MX$39,500,000",
-   "dm": "仅 storea.betroia.com"
+   "dm": "仅 storea.betroia.com",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/side_and_xmas-es-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_and_xmas-es-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_and_xmas-en-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_and_xmas-en-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓 H5",
+     "es": {
+      "p": "assets/banners/orig/side_and_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_and_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_and_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_and_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓 收起态小图",
+     "es": {
+      "p": "assets/banners/orig/side_and_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_and_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_and_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_and_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "side_ios_xmas",
@@ -11268,7 +11615,79 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏_IOS › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
    "sp_zh": "元旦烟花：奖池最高 MX$39,500,000",
-   "dm": "仅 storex.betroia.com"
+   "dm": "仅 storex.betroia.com",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_IOS（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/side_ios_xmas-es-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_ios_xmas-es-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ios_xmas-en-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_ios_xmas-en-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_IOS H5",
+     "es": {
+      "p": "assets/banners/orig/side_ios_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ios_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ios_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ios_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_IOS 收起态小图",
+     "es": {
+      "p": "assets/banners/orig/side_ios_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_ios_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ios_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_ios_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "side_lite_xmas",
@@ -11346,7 +11765,79 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单代理图片（电脑版 / H5 / 收起态小图，西语/英语分别配置；点击打开内部弹窗）",
    "sp_zh": "元旦烟花：奖池最高 MX$39,500,000",
-   "dm": "仅 twa.betroia.com"
+   "dm": "仅 twa.betroia.com",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓Lite（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/side_lite_xmas-es-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_lite_xmas-es-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_xmas-en-x317.jpg",
+      "s": "648×300 · JPG · 35 KB",
+      "d": "648×300",
+      "t": "assets/banners/side_lite_xmas-en-x317.webp",
+      "ts": [
+       480,
+       222
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓Lite H5",
+     "es": {
+      "p": "assets/banners/orig/side_lite_xmas-v1-es-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_lite_xmas-v1-es-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_xmas-v1-en-x317.jpg",
+      "s": "1053×240 · JPG · 52 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_lite_xmas-v1-en-x317.webp",
+      "ts": [
+       480,
+       109
+      ]
+     }
+    },
+    {
+     "l": "已下线｜2026圣诞点灯·侧边菜单栏_安卓Lite 收起态小图",
+     "es": {
+      "p": "assets/banners/orig/side_lite_xmas-v2-es-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_lite_xmas-v2-es-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_xmas-v2-en-x317.jpg",
+      "s": "126×150 · JPG · 4 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_lite_xmas-v2-en-x317.webp",
+      "ts": [
+       126,
+       150
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "side_lite_dl",
@@ -11404,7 +11895,32 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置；跳转 /install）",
    "sp_zh": "新年充值最高送 100% 红利",
    "dm": "仅 twa.betroia.com",
-   "pl": "侧边菜单栏_安卓Lite 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
+   "pl": "侧边菜单栏_安卓Lite 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图",
+   "hist": [
+    {
+     "l": "历史版本｜下载 APP（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/side_dl-es.png",
+      "s": "663×285 · PNG · 66 KB",
+      "d": "663×285",
+      "t": "assets/banners/side_dl-es.webp",
+      "ts": [
+       480,
+       206
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_dl-en.png",
+      "s": "663×285 · PNG · 65 KB",
+      "d": "663×285",
+      "t": "assets/banners/side_dl-en.webp",
+      "ts": [
+       480,
+       206
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "side_dl",
@@ -11485,7 +12001,55 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
    "sp_zh": "新年充值最高送 100% 红利",
    "dm": "仅 betroia.com / playx",
-   "pl": "侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
+   "pl": "侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图",
+   "hist": [
+    {
+     "l": "历史版本｜下载 APP（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/side_dl-es.png",
+      "s": "663×285 · PNG · 66 KB",
+      "d": "663×285",
+      "t": "assets/banners/side_dl-es.webp",
+      "ts": [
+       480,
+       206
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_dl-en.png",
+      "s": "663×285 · PNG · 65 KB",
+      "d": "663×285",
+      "t": "assets/banners/side_dl-en.webp",
+      "ts": [
+       480,
+       206
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜H5·下载 APP（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/side_dl-v1-es.png",
+      "s": "1053×243 · PNG · 91 KB",
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-es.webp",
+      "ts": [
+       480,
+       111
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_dl-v1-en.png",
+      "s": "1053×243 · PNG · 93 KB",
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-en.webp",
+      "ts": [
+       480,
+       111
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "res_depbanner",
@@ -11539,7 +12103,78 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 充值弹窗Banner图 › 未充值Banner图 / 默认Banner图（西语/英语各一张）",
-   "sp_zh": "新年充值最高送 100% 红利"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "hist": [
+    {
+     "l": "历史版本｜首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_depbanner-es-3562f3.jpg",
+      "s": "1125×510 · JPG · 107 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-es-3562f3.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_depbanner-en-aae72b.jpg",
+      "s": "1125×510 · JPG · 94 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-en-aae72b.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜默认 Banner 图·首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_depbanner-v1-es-3562f3.jpg",
+      "s": "1125×510 · JPG · 107 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-v1-es-3562f3.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_depbanner-v1-en-aae72b.jpg",
+      "s": "1125×510 · JPG · 94 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_depbanner-v1-en-aae72b.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜UP TO 50% CASHBACK（2026-12-11 换成首存 50% 前）",
+     "es": {
+      "p": "assets/banners/orig/res_depbanner-v0-es.jpg",
+      "s": "1125×510 · JPG · 55 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_depbanner-v0-es.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_depbanner-v0-en.jpg",
+      "s": "1125×510 · JPG · 52 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_depbanner-v0-en.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "pop_firstdep_L0",
@@ -11740,7 +12375,32 @@ window.BETROIA_DATA = {
    "iw": [
     "英文槽放的是西语图"
    ],
-   "off": 1
+   "off": 1,
+   "hist": [
+    {
+     "l": "历史版本｜MX$37（2026-12-11 换成 MX$150 前）",
+     "es": {
+      "p": "assets/banners/orig/invite37-pop-es.jpg",
+      "s": "743×446 · JPG · 418 KB",
+      "d": "743×446",
+      "t": "assets/banners/history/invite37-pop-es.webp",
+      "ts": [
+       480,
+       288
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/invite37-pop-en.jpg",
+      "s": "743×446 · JPG · 418 KB",
+      "d": "743×446",
+      "t": "assets/banners/history/invite37-pop-en.webp",
+      "ts": [
+       480,
+       288
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "pop_cycle7",
@@ -11769,7 +12429,32 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗、未登录弹窗 › 系统弹窗 › 7日循环签到",
    "sp_zh": "7 天注册奖励：只需下注 MX$1，即得 5 次免费旋转",
-   "off": 1
+   "off": 1,
+   "hist": [
+    {
+     "l": "历史版本｜10 GIROS GRATIS（2026-12-11 换成 5 次前）",
+     "es": {
+      "p": "assets/banners/orig/cycle7-pop-v1-es.png",
+      "s": "1086×1448 · PNG · 447 KB",
+      "d": "1086×1448",
+      "t": "assets/banners/history/cycle7-pop-v1-es.webp",
+      "ts": [
+       480,
+       640
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/cycle7-pop-v1-en.png",
+      "s": "1086×1448 · PNG · 329 KB",
+      "d": "1086×1448",
+      "t": "assets/banners/history/cycle7-pop-v1-en.webp",
+      "ts": [
+       480,
+       640
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "pop_jackpot",
@@ -11968,7 +12653,101 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 图片资源管理 › 注册页 › 注册页H5 / 注册页PC（西语/英语各一张）",
    "sp_zh": "新年充值最高送 100% 红利",
-   "pl": "注册页｜已换成 2027元旦连续充值图"
+   "pl": "注册页｜已换成 2027元旦连续充值图",
+   "hist": [
+    {
+     "l": "历史版本｜首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_register-es.jpg",
+      "s": "1125×510 · JPG · 259 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_login-es.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_register-en.jpg",
+      "s": "1125×510 · JPG · 119 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_login-en.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC·首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_register-v1-es.jpg",
+      "s": "1140×1800 · JPG · 229 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-es.webp",
+      "ts": [
+       304,
+       480
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_register-v1-en.jpg",
+      "s": "1140×1800 · JPG · 223 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-en.webp",
+      "ts": [
+       304,
+       480
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜7-DAY CHECK-IN（2026-12-26 换成首存 50% 前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-v0-es.jpg",
+      "s": "1125×510 · JPG · 69 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_login-v0-es.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-v0-en.jpg",
+      "s": "1125×510 · JPG · 66 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_login-v0-en.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC·7-DAY CHECK-IN（2026-12-26 换成首存 50% 前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-v0-pc-es.jpg",
+      "s": "1140×1800 · JPG · 173 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/history/res_login-v0-pc-es.webp",
+      "ts": [
+       480,
+       758
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-v0-pc-en.jpg",
+      "s": "1140×1800 · JPG · 168 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/history/res_login-v0-pc-en.webp",
+      "ts": [
+       480,
+       758
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "res_login",
@@ -12022,7 +12801,101 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 登录页 › 登录页H5 / 登录页PC（西语/英语各一张）",
-   "sp_zh": "新年充值最高送 100% 红利"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "hist": [
+    {
+     "l": "历史版本｜首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-es.jpg",
+      "s": "1125×510 · JPG · 259 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_login-es.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-en.jpg",
+      "s": "1125×510 · JPG · 119 KB",
+      "d": "1125×510",
+      "t": "assets/banners/res_login-en.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC·首存 50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-v1-es.jpg",
+      "s": "1140×1800 · JPG · 229 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-es.webp",
+      "ts": [
+       304,
+       480
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-v1-en.jpg",
+      "s": "1140×1800 · JPG · 223 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/res_login-v1-en.webp",
+      "ts": [
+       304,
+       480
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜7-DAY CHECK-IN（2026-12-26 换成首存 50% 前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-v0-es.jpg",
+      "s": "1125×510 · JPG · 69 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_login-v0-es.webp",
+      "ts": [
+       480,
+       218
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-v0-en.jpg",
+      "s": "1125×510 · JPG · 66 KB",
+      "d": "1125×510",
+      "t": "assets/banners/history/res_login-v0-en.webp",
+      "ts": [
+       480,
+       218
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC·7-DAY CHECK-IN（2026-12-26 换成首存 50% 前）",
+     "es": {
+      "p": "assets/banners/orig/res_login-v0-pc-es.jpg",
+      "s": "1140×1800 · JPG · 173 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/history/res_login-v0-pc-es.webp",
+      "ts": [
+       480,
+       758
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_login-v0-pc-en.jpg",
+      "s": "1140×1800 · JPG · 168 KB",
+      "d": "1140×1800",
+      "t": "assets/banners/history/res_login-v0-pc-en.webp",
+      "ts": [
+       480,
+       758
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "res_float",
@@ -12076,7 +12949,55 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 注册页浮标 / 未登录浮标（西语/英语各一张）",
    "sp_zh": "新年充值最高送 100% 红利",
-   "pl": "注册页浮标 / 未登录浮标｜已换成 2027元旦连续充值图"
+   "pl": "注册页浮标 / 未登录浮标｜已换成 2027元旦连续充值图",
+   "hist": [
+    {
+     "l": "历史版本｜首存 +50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_float-es.png",
+      "s": "534×120 · PNG · 13 KB",
+      "d": "534×120",
+      "t": "assets/banners/res_float-es.webp",
+      "ts": [
+       480,
+       108
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_float-en.png",
+      "s": "534×120 · PNG · 12 KB",
+      "d": "534×120",
+      "t": "assets/banners/res_float-en.webp",
+      "ts": [
+       480,
+       108
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜未登录浮标·首存 +50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_float-v1-es.png",
+      "s": "576×105 · PNG · 13 KB",
+      "d": "576×105",
+      "t": "assets/banners/res_float-v1-es.webp",
+      "ts": [
+       480,
+       88
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_float-v1-en.png",
+      "s": "450×105 · PNG · 11 KB",
+      "d": "450×105",
+      "t": "assets/banners/res_float-v1-en.webp",
+      "ts": [
+       450,
+       105
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_3_1",
@@ -12192,7 +13113,32 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › 真人首页配置配置 › 真人首页活动轮播图 › 排序4（西语/英语分别配置）",
-   "sp_zh": "扭蛋 MX$50"
+   "sp_zh": "扭蛋 MX$50",
+   "hist": [
+    {
+     "l": "历史版本｜GACHA 50%（2026-12-11 换成 MX$50 前）",
+     "es": {
+      "p": "assets/banners/orig/gacha50-b_0_5-es.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/gacha50-b_0_5-en.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_3_5",
@@ -12281,7 +13227,56 @@ window.BETROIA_DATA = {
    },
    "bp": "活动中心 › 线下活动 › 2026元旦烟花（排序2，2026-12-28 00:00 – 2027-01-05 23:59:59）",
    "sp_zh": "元旦每日好礼，奖池最高 MX$39,500,000",
-   "so": 2
+   "so": 2,
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·线下活动 排序1（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/off-xmasny-es-x317.jpg",
+      "s": "1053×510 · JPG · 111 KB",
+      "d": "1053×510",
+      "t": "assets/banners/off-xmasny-es-x317.webp",
+      "ts": [
+       480,
+       232
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/off-xmasny-en-x317.jpg",
+      "s": "1053×510 · JPG · 111 KB",
+      "d": "1053×510",
+      "t": "assets/banners/off-xmasny-en-x317.webp",
+      "ts": [
+       480,
+       232
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·线下活动（未上线，2026-12-15 移除）",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_off-es.jpg",
+      "s": "1053×510 · JPG · 99 KB",
+      "d": "1053×510",
+      "t": "assets/banners/x_xmas_off-es.webp",
+      "ts": [
+       480,
+       232
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_off-en.jpg",
+      "s": "1053×510 · JPG · 102 KB",
+      "d": "1053×510",
+      "t": "assets/banners/x_xmas_off-en.webp",
+      "ts": [
+       480,
+       232
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "off-jackpot2027q1",
@@ -12971,7 +13966,32 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序6（西语/英语分别配置）",
    "sp_zh": "扭蛋 MX$50",
-   "dm": "storea.betroia.com 不显示"
+   "dm": "storea.betroia.com 不显示",
+   "hist": [
+    {
+     "l": "历史版本｜GACHA 50%（2026-12-11 换成 MX$50 前）",
+     "es": {
+      "p": "assets/banners/orig/gacha50-b_0_5-es.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/gacha50-b_0_5-en.jpg",
+      "s": "888×390 · JPG · 43 KB",
+      "d": "888×390",
+      "t": "assets/banners/history/gacha50-b_0_5-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_0_6",
@@ -13180,7 +14200,32 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 前端管理 › 首页组件配置 › 首页活动轮播图 › 排序4（西语/英语分别配置）",
    "sp_zh": "扭蛋 MX$50",
-   "off": 1
+   "off": 1,
+   "hist": [
+    {
+     "l": "历史版本｜GACHA 50%（2026-12-11 换成 MX$50 前）",
+     "es": {
+      "p": "assets/banners/orig/gacha50-b_1_4-es.jpg",
+      "s": "1184×520 · JPG · 56 KB",
+      "d": "1184×520",
+      "t": "assets/banners/history/gacha50-b_1_4-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/gacha50-b_1_4-en.jpg",
+      "s": "1184×520 · JPG · 56 KB",
+      "d": "1184×520",
+      "t": "assets/banners/history/gacha50-b_1_4-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_1_5",
@@ -13295,7 +14340,55 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容跟随竞标赛配置动态显示；底图是竞标赛配置里的狮鹫封面、金额是动态文字）",
    "sp_zh": "竞标赛 TADA JACKPOT $30,000,000.00（跟随竞标赛配置动态显示）",
    "pl": "首页竞标赛组件｜TADA JACKPOT $30,000,000.00｜底图是竞标赛配置里的狮鹫封面、金额是动态文字",
-   "lt": "2027-01-01 01:41（墨西哥时间）"
+   "lt": "2027-01-01 01:41（墨西哥时间）",
+   "hist": [
+    {
+     "l": "历史版本｜旧版底图（2027-01-01 换成 Q1 狮鹫封面前）",
+     "es": {
+      "p": "assets/banners/orig/home_competition-es.png",
+      "s": "1146×600 · PNG · 261 KB",
+      "d": "1146×600",
+      "t": "assets/banners/home_competition-es.webp",
+      "ts": [
+       480,
+       251
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_competition-en.png",
+      "s": "1146×600 · PNG · 259 KB",
+      "d": "1146×600",
+      "t": "assets/banners/home_competition-en.webp",
+      "ts": [
+       480,
+       251
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC·旧版底图（2027-01-01 换成 Q1 狮鹫封面前）",
+     "es": {
+      "p": "assets/banners/orig/home_competition-v1-es.png",
+      "s": "2400×464 · PNG · 151 KB",
+      "d": "2400×464",
+      "t": "assets/banners/home_competition-v1-es.webp",
+      "ts": [
+       480,
+       93
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_competition-v1-en.png",
+      "s": "2400×464 · PNG · 150 KB",
+      "d": "2400×464",
+      "t": "assets/banners/home_competition-v1-en.webp",
+      "ts": [
+       480,
+       93
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "c_cas_1",
@@ -13550,7 +14643,22 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序9（西语/英语分别配置）",
    "sp_zh": "幸运转盘：转动赢取最高 MX$177.77",
    "off": 1,
-   "ot": "2026-12-16 06:07（墨西哥时间）"
+   "ot": "2026-12-16 06:07（墨西哥时间）",
+   "hist": [
+    {
+     "l": "历史版本｜西语旧版（2026-12-12 换图前）",
+     "es": {
+      "p": "assets/banners/orig/wheel-c_cas_9-es-v0.jpg",
+      "s": "1053×585 · JPG · 133 KB",
+      "d": "1053×585",
+      "t": "assets/banners/history/wheel-c_cas_9-es-v0.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "c_cas_10",
@@ -13579,7 +14687,22 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序10（西语/英语分别配置）",
-   "sp_zh": "每月奖金：最高 MX$7,777.70"
+   "sp_zh": "每月奖金：最高 MX$7,777.70",
+   "hist": [
+    {
+     "l": "历史版本｜英语旧版·幸运转盘图（2026-12-12 换图前）",
+     "en": {
+      "p": "assets/banners/orig/c_cas_10-en-v0.jpg",
+      "s": "1053×585 · JPG · 133 KB",
+      "d": "1053×585",
+      "t": "assets/banners/history/c_cas_10-en-v0.webp",
+      "ts": [
+       480,
+       267
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "c_cas_11",
@@ -13806,7 +14929,22 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 活动弹窗 › [13]首次充值活动",
    "sp_zh": "首存奖励表，最高 50%",
    "off": 1,
-   "ot": "2027-01-01 00:35:21（墨西哥时间）"
+   "ot": "2027-01-01 00:35:21（墨西哥时间）",
+   "hist": [
+    {
+     "l": "历史版本｜旧版（换成现行图前）",
+     "es": {
+      "p": "assets/banners/orig/pop_firstdep_act-es-v0.png",
+      "s": "1142×1771 · PNG · 512 KB",
+      "d": "1142×1771",
+      "t": "assets/banners/history/pop_firstdep_act-es-v0.webp",
+      "ts": [
+       480,
+       744
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "res_homefloat",
@@ -13835,7 +14973,32 @@ window.BETROIA_DATA = {
    },
    "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 未登录首页浮标（西语/英语各一张）",
    "sp_zh": "新年充值最高送 100% 红利",
-   "pl": "未登录浮标｜已换成 2027元旦连续充值图"
+   "pl": "未登录浮标｜已换成 2027元旦连续充值图",
+   "hist": [
+    {
+     "l": "历史版本｜首存 +50%（2027-01-01 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/res_homefloat-es.png",
+      "s": "576×105 · PNG · 13 KB",
+      "d": "576×105",
+      "t": "assets/banners/res_homefloat-es.webp",
+      "ts": [
+       480,
+       88
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/res_homefloat-en.png",
+      "s": "450×105 · PNG · 11 KB",
+      "d": "450×105",
+      "t": "assets/banners/res_homefloat-en.webp",
+      "ts": [
+       450,
+       105
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_0_1x",
@@ -13890,7 +15053,125 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语/英语分别配置；点击打开内部弹窗）",
    "sp_zh": "元旦每日好礼，奖池最高 MX$39,500,000",
-   "dm": "storea.betroia.com 不显示"
+   "dm": "storea.betroia.com 不显示",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·首页 排序1（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/b_0_1x-es-x317.jpg",
+      "s": "888×390 · JPG · 82 KB",
+      "d": "888×390",
+      "t": "assets/banners/b_0_1x-es-x317.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/b_0_1x-en-x317.jpg",
+      "s": "888×390 · JPG · 82 KB",
+      "d": "888×390",
+      "t": "assets/banners/b_0_1x-en-x317.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·首页轮播 圣诞（未上线，2026-12-15 移除）",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_1-es.jpg",
+      "s": "888×390 · JPG · 82 KB",
+      "d": "888×390",
+      "t": "assets/banners/x_xmas_1-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_1-en.jpg",
+      "s": "888×390 · JPG · 82 KB",
+      "d": "888×390",
+      "t": "assets/banners/x_xmas_1-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·首页轮播 圣诞 竖版",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_1-v1-es.jpg",
+      "s": "1170×2532 · JPG · 340 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/x_xmas_1-v1-es.webp",
+      "ts": [
+       166,
+       360
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_1-v1-en.jpg",
+      "s": "1170×2532 · JPG · 341 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/x_xmas_1-v1-en.webp",
+      "ts": [
+       166,
+       360
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·首页轮播 元旦",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_2-es.jpg",
+      "s": "888×390 · JPG · 62 KB",
+      "d": "888×390",
+      "t": "assets/banners/x_xmas_2-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_2-en.jpg",
+      "s": "888×390 · JPG · 61 KB",
+      "d": "888×390",
+      "t": "assets/banners/x_xmas_2-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·首页轮播 元旦 竖版",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_2-v1-es.jpg",
+      "s": "1170×2532 · JPG · 227 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/x_xmas_2-v1-es.webp",
+      "ts": [
+       166,
+       360
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_2-v1-en.jpg",
+      "s": "1170×2532 · JPG · 221 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/x_xmas_2-v1-en.webp",
+      "ts": [
+       166,
+       360
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "b_5_2",
@@ -13972,7 +15253,56 @@ window.BETROIA_DATA = {
     }
    },
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗（每日一次）、未登录弹窗（每次弹出） › 系统弹窗 › 2026元旦烟花（打开内部弹窗）",
-   "sp_zh": "元旦每日好礼，奖池最高 MX$39,500,000"
+   "sp_zh": "元旦每日好礼，奖池最高 MX$39,500,000",
+   "hist": [
+    {
+     "l": "已下线｜2026圣诞点灯·系统弹窗（2026-12-28 换成 2026元旦烟花）",
+     "es": {
+      "p": "assets/banners/orig/pop_xmasny-es-x317.png",
+      "s": "750×992 · PNG · 457 KB",
+      "d": "750×992",
+      "t": "assets/banners/pop_xmasny-es-x317.webp",
+      "ts": [
+       272,
+       360
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/pop_xmasny-en-x317.png",
+      "s": "750×992 · PNG · 449 KB",
+      "d": "750×992",
+      "t": "assets/banners/pop_xmasny-en-x317.webp",
+      "ts": [
+       272,
+       360
+      ]
+     }
+    },
+    {
+     "l": "待上线方案图｜圣诞树与元旦烟花·已登录系统弹窗（未上线，2026-12-15 移除）",
+     "es": {
+      "p": "assets/banners/orig/x_xmas_pop-es.png",
+      "s": "1500×1984 · PNG · 1222 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/x_xmas_pop-es.webp",
+      "ts": [
+       272,
+       360
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/x_xmas_pop-en.png",
+      "s": "1500×1984 · PNG · 1231 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/x_xmas_pop-en.webp",
+      "ts": [
+       272,
+       360
+      ]
+     }
+    }
+   ],
+   "histTitle": "历史版本 / 已下线"
   },
   {
    "id": "sport_2goal",
@@ -14024,6 +15354,31 @@ window.BETROIA_DATA = {
       "ts": [
        180,
        390
+      ]
+     }
+    }
+   ],
+   "hist": [
+    {
+     "l": "历史版本｜弹窗图 v1（2026-12-30 换成 v2 前）",
+     "es": {
+      "p": "assets/banners/orig/sport_2goal-pop-v1-es.jpg",
+      "s": "780×1688 · JPG · 315 KB",
+      "d": "780×1688",
+      "t": "assets/banners/history/sport_2goal-pop-v1-es.webp",
+      "ts": [
+       480,
+       1039
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/sport_2goal-pop-v1-en.jpg",
+      "s": "780×1688 · JPG · 292 KB",
+      "d": "780×1688",
+      "t": "assets/banners/history/sport_2goal-pop-v1-en.webp",
+      "ts": [
+       480,
+       1039
       ]
      }
     }
@@ -14229,6 +15584,63 @@ window.BETROIA_DATA = {
     }
    },
    "sp_zh": "新年充值最高送 100% 红利"
+  },
+  {
+   "id": "b_0_1",
+   "g": "首页",
+   "t": "首页轮播",
+   "pg": "首页",
+   "so": 1,
+   "as": [
+    "tadadaily"
+   ],
+   "es": "assets/banners/b_0_1-es.webp",
+   "en": "assets/banners/b_0_1-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/b_0_1-es.jpg",
+     "s": "888×390 · JPG · 53 KB",
+     "d": "888×390"
+    },
+    "en": {
+     "p": "assets/banners/orig/b_0_1-en.jpg",
+     "s": "888×390 · JPG · 53 KB",
+     "d": "888×390"
+    }
+   },
+   "sp_zh": "TADA 每日竞标赛，15 天奖池 MXN$300,000",
+   "dm": "storea.betroia.com 不显示",
+   "pl": "首页 排序1｜TADA 圣诞日竞标赛｜已下线",
+   "off": 1
+  },
+  {
+   "id": "off-ppxmas",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "ppxmas"
+   ],
+   "es": "assets/banners/history/off-ppxmas-es.webp",
+   "en": "assets/banners/history/off-ppxmas-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-ppxmas-es.jpg",
+     "s": "1053×510 · JPG · 223 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-ppxmas-en.jpg",
+     "s": "1053×510 · JPG · 221 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › PP圣诞竞标赛2026（排序3，已关闭，2026-12-31 06:17，条目保留）",
+   "sp_zh": "PP 圣诞竞标赛线下活动封面，图上为 MXN 270,000（11 月 19 日–12 月 31 日）",
+   "so": 3,
+   "pl": "线下活动「PP圣诞竞标赛2026」排序3｜已下线",
+   "off": 1,
+   "ot": "2026-12-31 06:17（墨西哥时间）"
   }
  ],
  "liveOrder": [

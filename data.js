@@ -6569,6 +6569,35 @@ window.BETROIA_DATA = {
  ],
  "log": [
   {
+   "id": "L81",
+   "d": "2027-01-01",
+   "tm": "04:32",
+   "tag": "更新",
+   "acts": [
+    "earlypayout"
+   ],
+   "extra": [],
+   "lines": [
+    "线下活动内容（西语、英语）删除规则末尾的负责任游戏提示框（Solo para mayores de 18 años… / Adults only (18+)…）"
+   ],
+   "note": "法律声明仍为 SG/SSCPPSAR/DGJS/2429/2026，活动仍开启，排序 52，其余不变",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "t": "线下活动内容（西语、英语）删除规则末尾的负责任游戏提示框"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
    "id": "L80",
    "d": "2027-01-01",
    "tm": "04:25",

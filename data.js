@@ -1210,6 +1210,10 @@ window.BETROIA_DATA = {
    "status": "limited",
    "cfg": [
     {
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
      "label": "配置记录ID · TaDa Jackpot Q1",
      "id": "6b365755593b6ff83f63b53d",
      "rec": "6b365755593b6ff83f63b53d"
@@ -1319,6 +1323,10 @@ window.BETROIA_DATA = {
     [
      "较 2026 年 12 月变化",
      "总奖池 20,000,000 MXN → 30,000,000 MXN；Mini 基础奖金 200 MXN → 100 MXN；活动周期由单月改为整季度；其余规则不变"
+    ],
+    [
+     "活动ID备注",
+     "与 12 月那期同为 312，后台关闭列表未见 12 月条目"
     ]
    ],
    "blocks": [
@@ -1408,12 +1416,14 @@ window.BETROIA_DATA = {
     {
      "type": "活动页",
      "place": "线下活动列表 排序3（分类 Torneos，开启，2027-01-01 01:41（墨西哥时间））",
-     "g": "线下活动列表"
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-jackpot2027q1-es.webp"
     },
     {
      "type": "其他",
-     "place": "首页竞标赛组件（TADA JACKPOT $30,000,000.00，跟随竞标赛配置动态显示）",
-     "g": "首页"
+     "place": "首页竞标赛组件（TADA JACKPOT $30,000,000.00，跟随竞标赛配置动态显示；底图是竞标赛配置里的狮鹫封面、金额是动态文字）",
+     "g": "首页",
+     "thumb": "assets/banners/home-jackpot2027q1-es.webp"
     }
    ],
    "bannerPoint": [
@@ -6554,6 +6564,26 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L77",
+   "d": "2027-01-01",
+   "tm": "02:07",
+   "tag": "更新",
+   "acts": [
+    "jackpot27q1"
+   ],
+   "extra": [],
+   "lines": [
+    "补登记 Q1 数字活动 ID 与 30,000,000 曝光图",
+    "活动ID：312",
+    "线下活动「TaDa Jackpot Q1」排序3：西语、英语封面为 30,000,000",
+    "首页竞标赛组件：H5、PC 的西语和英语图显示 $30,000,000.00；底图是竞标赛配置里的狮鹫封面、金额是动态文字"
+   ],
+   "note": "",
+   "tables": [],
+   "backendOp": "Evan",
+   "larkOp": "Evan"
+  },
   {
    "d": "2027-01-01",
    "extra": [],
@@ -12043,6 +12073,37 @@ window.BETROIA_DATA = {
    "so": 2
   },
   {
+   "id": "off-jackpot2027q1",
+   "g": "线下活动列表",
+   "t": "活动页",
+   "pg": "线下活动列表",
+   "as": [
+    "jackpot27q1"
+   ],
+   "pt": {
+    "jackpot27q1": "TaDa 竞标赛 2027 Q1，总奖池 30,000,000 MXN，基础奖金最高 100,000 MXN"
+   },
+   "es": "assets/banners/off-jackpot2027q1-es.webp",
+   "en": "assets/banners/off-jackpot2027q1-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/off-jackpot2027q1-es.jpg",
+     "s": "1053×510 · JPG · 225 KB",
+     "d": "1053×510"
+    },
+    "en": {
+     "p": "assets/banners/orig/off-jackpot2027q1-en.jpg",
+     "s": "1053×510 · JPG · 222 KB",
+     "d": "1053×510"
+    }
+   },
+   "bp": "活动中心 › 线下活动 › TaDa Jackpot Q1（排序3）",
+   "sp_zh": "TADA Jackpot 总奖池 MXN30,000,000",
+   "so": 3,
+   "pl": "线下活动「TaDa Jackpot Q1」排序3｜开启，2027-01-01 01:41（墨西哥时间）",
+   "lt": "2027-01-01 01:41（墨西哥时间）"
+  },
+  {
    "id": "off-jackpot",
    "g": "线下活动列表",
    "t": "活动页",
@@ -12981,37 +13042,37 @@ window.BETROIA_DATA = {
    "pt": {
     "jackpot27q1": "TaDa 竞标赛 2027 Q1，总奖池 30,000,000 MXN，基础奖金最高 100,000 MXN"
    },
-   "es": "assets/banners/home_competition-es.webp",
-   "en": "assets/banners/home_competition-en.webp",
+   "es": "assets/banners/home-jackpot2027q1-es.webp",
+   "en": "assets/banners/home-jackpot2027q1-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/home_competition-es.png",
-     "s": "1146×600 · PNG · 261 KB",
-     "d": "1146×600"
+     "p": "assets/banners/orig/home-jackpot2027q1-es.png",
+     "s": "1122×600 · PNG · 263 KB",
+     "d": "1122×600"
     },
     "en": {
-     "p": "assets/banners/orig/home_competition-en.png",
-     "s": "1146×600 · PNG · 259 KB",
-     "d": "1146×600"
+     "p": "assets/banners/orig/home-jackpot2027q1-en.png",
+     "s": "1122×600 · PNG · 251 KB",
+     "d": "1122×600"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/home_competition-v1-es.png",
-      "s": "2400×464 · PNG · 151 KB",
+      "p": "assets/banners/orig/home-jackpot2027q1-v1-es.png",
+      "s": "2400×464 · PNG · 201 KB",
       "d": "2400×464",
-      "t": "assets/banners/home_competition-v1-es.webp",
+      "t": "assets/banners/home-jackpot2027q1-v1-es.webp",
       "ts": [
        480,
        93
       ]
      },
      "en": {
-      "p": "assets/banners/orig/home_competition-v1-en.png",
-      "s": "2400×464 · PNG · 150 KB",
+      "p": "assets/banners/orig/home-jackpot2027q1-v1-en.png",
+      "s": "2400×464 · PNG · 195 KB",
       "d": "2400×464",
-      "t": "assets/banners/home_competition-v1-en.webp",
+      "t": "assets/banners/home-jackpot2027q1-v1-en.webp",
       "ts": [
        480,
        93
@@ -13020,9 +13081,9 @@ window.BETROIA_DATA = {
      "l": "PC"
     }
    ],
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容跟随竞标赛配置动态显示）",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容跟随竞标赛配置动态显示；底图是竞标赛配置里的狮鹫封面、金额是动态文字）",
    "sp_zh": "竞标赛 TADA JACKPOT $30,000,000.00（跟随竞标赛配置动态显示）",
-   "pl": "首页竞标赛组件｜TADA JACKPOT $30,000,000.00｜跟随竞标赛配置动态显示",
+   "pl": "首页竞标赛组件｜TADA JACKPOT $30,000,000.00｜底图是竞标赛配置里的狮鹫封面、金额是动态文字",
    "lt": "2027-01-01 01:41（墨西哥时间）"
   },
   {

@@ -1543,6 +1543,10 @@ window.BETROIA_DATA = {
     [
      "美术",
      "美术图返工中（补新版首页轮播 H5 横版、去曝光图日期等），线下活动暂用当前版封面，新版交稿后再替换"
+    ],
+    [
+     "法律声明",
+     "SG/SSCPPSAR/DGJS/2429/2026"
     ]
    ],
    "blocks": [
@@ -6564,6 +6568,43 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L78",
+   "d": "2027-01-01",
+   "tm": "11:58",
+   "tag": "更新",
+   "acts": [
+    "nyfireworks"
+   ],
+   "extra": [],
+   "lines": [
+    "活动说明（西语、英语）法律声明：SG/SSCPPSAR/DGJS/0192/2026 改为 SG/SSCPPSAR/DGJS/2429/2026",
+    "线下活动内容（西语、英语）法律声明：SG/SSCPPSAR/DGJS/0192/2026 改为 SG/SSCPPSAR/DGJS/2429/2026"
+   ],
+   "note": "其他规则、奖励、状态及线下活动排序（第 2 位）不变",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "活动说明（西语、英语）法律声明",
+        "a": "SG/SSCPPSAR/DGJS/0192/2026",
+        "b": "SG/SSCPPSAR/DGJS/2429/2026"
+       },
+       {
+        "k": "线下活动内容（西语、英语）法律声明",
+        "a": "SG/SSCPPSAR/DGJS/0192/2026",
+        "b": "SG/SSCPPSAR/DGJS/2429/2026"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L77",
    "d": "2027-01-01",

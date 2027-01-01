@@ -275,13 +275,13 @@ window.BETROIA_DATA = {
      "type": "侧边栏",
      "place": "侧边栏下载 APP",
      "g": "侧边栏",
-     "thumb": "assets/banners/side_dl-es.webp"
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
     },
     {
      "type": "侧边栏",
      "place": "体育侧边栏下载 APP",
      "g": "侧边栏",
-     "thumb": "assets/banners/sportside_dl-es.webp"
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
     },
     {
      "type": "主题页",
@@ -305,6 +305,151 @@ window.BETROIA_DATA = {
    "bannerPoint": [
     "下载 APP 并登录领 5 MXN"
    ]
+  },
+  {
+   "id": "jackpot",
+   "name": "TaDa竞标赛 Jackpot",
+   "status": "ended",
+   "cfg": [
+    {
+     "label": "竞标赛配置 · 活动ID 312",
+     "id": "312"
+    },
+    {
+     "label": "配置记录ID · TaDa竞标赛 Jackpot",
+     "id": "6afda41704a5a30170c6db1e"
+    },
+    {
+     "label": "线下活动",
+     "id": "6af6e8bc04a5a30170ba0161"
+    }
+   ],
+   "ledger": [],
+   "cat": "竞标赛",
+   "sub": "TaDa 全部老虎机",
+   "period": "2026-12-01 00:00 – 2026-12-31 23:59:59（墨西哥时间）",
+   "start": "2026-12-01 00:00",
+   "end": "2026-12-31 23:59:59",
+   "summary": "总奖池 20,000,000 MXN",
+   "wager": "—",
+   "facts": [
+    {
+     "v": "20,000,000",
+     "l": "奖池总额（MXN）"
+    },
+    {
+     "v": "1–5 倍",
+     "l": "奖金倍数"
+    },
+    {
+     "v": "4 档",
+     "l": "Mini · Minor · Major · Grand"
+    }
+   ],
+   "props": [
+    [
+     "活动时间",
+     "2026-12-01 00:00 – 2026-12-31 23:59:59（墨西哥时间）"
+    ],
+    [
+     "活动结束时间",
+     "2026-12-31 23:59:59（墨西哥时间）"
+    ],
+    [
+     "下线时间",
+     "2027-01-01 01:38（墨西哥时间）"
+    ],
+    [
+     "下线说明",
+     "活动于 2026-12-31 23:59:59（墨西哥时间）结束；竞标赛「TaDa竞标赛 Jackpot」于 2027-01-01 01:38（墨西哥时间）关闭；线下活动「TADA竞标赛 jackpot」（排序 3）于 2027-01-01 01:41（墨西哥时间）关闭，条目保留"
+    ],
+    [
+     "下线原因",
+     "切换为 TaDa竞标赛 Jackpot（2027 Q1）"
+    ],
+    [
+     "适用游戏",
+     "TaDa 全部老虎机"
+    ]
+   ],
+   "blocks": [
+    [
+     "table",
+     {
+      "caption": "比赛配置",
+      "cols": [
+       "配置项",
+       "设置"
+      ],
+      "rows": [
+       [
+        "活动类型",
+        "站外竞标赛"
+       ],
+       [
+        "总奖金",
+        "20,000,000.00 MXN"
+       ],
+       [
+        "曝光游戏配置",
+        "[1008299]Fortune Garuda 1000 等共 10 款"
+       ]
+      ]
+     }
+    ],
+    [
+     "table",
+     {
+      "cols": [
+       "档位",
+       "最低投注（MXN）",
+       "基础奖金（MXN）"
+      ],
+      "rows": [
+       [
+        "Mini",
+        "4",
+        "200"
+       ],
+       [
+        "Minor",
+        "6",
+        "600"
+       ],
+       [
+        "Major",
+        "20",
+        "20,000"
+       ],
+       [
+        "Grand",
+        "50",
+        "100,000"
+       ]
+      ],
+      "caption": "档位"
+     }
+    ]
+   ],
+   "exposure": [
+    {
+     "type": "活动页",
+     "place": "线下活动列表 排序3（已关闭，2027-01-01 01:41（墨西哥时间），条目保留）",
+     "g": "线下活动列表",
+     "thumb": "assets/banners/off-jackpot-es.webp",
+     "off": 1
+    },
+    {
+     "type": "其他",
+     "place": "首页竞标赛组件（已切换至 2027 Q1，跟随竞标赛配置动态显示）",
+     "g": "首页",
+     "off": 1
+    }
+   ],
+   "bannerPoint": [
+    "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+   ],
+   "closed": "2027-01-01 01:38"
   },
   {
    "id": "firstdep",
@@ -382,16 +527,16 @@ window.BETROIA_DATA = {
      "系统活动 [13] 2027-01-01 00:00:11（墨西哥时间）关闭；线下活动「新首充活动」2027-01-01 00:00:36（墨西哥时间）关闭（排序仍为 10）；活动弹窗 [13] 2027-01-01 00:35:21（墨西哥时间）关闭"
     ],
     [
-     "仍开启的曝光",
-     "Casino 首页轮播排序 2、iOS 首页轮播排序 3、iOS Casino 轮播排序 2（均为西语关闭、英语仍开启）；已登录系统弹窗「新用户活动聚合页」（开启）"
+     "曝光关闭情况",
+     "Casino 首页轮播排序 2、iOS 首页轮播排序 3、iOS Casino 轮播排序 2 均已关闭（西语、英语）；活动弹窗 [13] 已关闭；线下活动排序 10 已关闭；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标的图片已换成 2027元旦连续充值图"
     ],
     [
-     "没有开关的位置",
-     "数数弹窗 1003–1011 没有开关；注册页、登录页、未登录浮标、注册页浮标、充值弹窗的图片没有开关，仍是首存 50% 图"
+     "不在本次处理范围",
+     "数数弹窗 1003–1011 无开关，不在本次处理范围"
     ],
     [
-     "未核位置",
-     "Casino 组件配置里的「未发布」和排序 7 未核"
+     "其他",
+     "已登录系统弹窗「新用户活动聚合页」保持开启，点击跳转主题页「新人活动集中展示」，不是新首充活动的曝光"
     ],
     [
      "实发金额",
@@ -459,28 +604,24 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "Casino首页·非默认 排序2（西语关闭，英语仍开启）",
+     "place": "Casino首页·非默认 排序2（西语、英语均已关闭）",
      "g": "Casino",
-     "thumb": "assets/banners/b_4_1-es.webp"
+     "thumb": "assets/banners/b_4_1-es.webp",
+     "off": 1
     },
     {
      "type": "首页轮播",
-     "place": "iOS 首页 排序3（西语关闭，英语仍开启）",
+     "place": "iOS 首页 排序3（西语、英语均已关闭）",
      "g": "iOS",
-     "thumb": "assets/banners/b_5_3-es-1211.webp"
+     "thumb": "assets/banners/b_5_3-es-1211.webp",
+     "off": 1
     },
     {
      "type": "首页轮播",
-     "place": "iOS Casino 排序2（西语关闭，英语仍开启）",
+     "place": "iOS Casino 排序2（西语、英语均已关闭）",
      "g": "iOS",
-     "thumb": "assets/banners/b_6_2-es-1211.webp"
-    },
-    {
-     "type": "首页轮播",
-     "place": "Casino首页 排序7（未核）",
-     "g": "Casino",
-     "thumb": "assets/banners/c_cas_7-es.webp",
-     "warn": "未核"
+     "thumb": "assets/banners/b_6_2-es-1211.webp",
+     "off": 1
     },
     {
      "type": "活动页",
@@ -491,42 +632,6 @@ window.BETROIA_DATA = {
     },
     {
      "type": "弹窗",
-     "place": "数数弹窗 1003–1011（没有开关）",
-     "g": "弹窗",
-     "thumb": "assets/banners/pop_firstdep_L0-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "注册页图（没有开关，仍是首存 50% 图）",
-     "g": "注册登录",
-     "thumb": "assets/banners/res_register-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "登录页图（没有开关，仍是首存 50% 图）",
-     "g": "注册登录",
-     "thumb": "assets/banners/res_login-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "注册页浮标 / 未登录浮标（没有开关，仍是首存 50% 图）",
-     "g": "浮标",
-     "thumb": "assets/banners/res_float-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "未登录首页浮标（没有开关，仍是首存 50% 图）",
-     "g": "浮标",
-     "thumb": "assets/banners/res_homefloat-es.webp"
-    },
-    {
-     "type": "图片资源",
-     "place": "充值弹窗图（没有开关，仍是首存 50% 图）",
-     "g": "弹窗",
-     "thumb": "assets/banners/res_depbanner-es-3562f3.webp"
-    },
-    {
-     "type": "弹窗",
      "place": "已登录弹窗·[13]首次充值活动（已关闭，2027-01-01 00:35:21）",
      "g": "弹窗",
      "thumb": "assets/banners/pop_firstdep_act-es.webp",
@@ -534,9 +639,9 @@ window.BETROIA_DATA = {
     },
     {
      "type": "弹窗",
-     "place": "新用户活动聚合页弹窗（开启）",
+     "place": "数数弹窗 1003–1011（无开关，不在本次处理范围）",
      "g": "弹窗",
-     "thumb": "assets/banners/pop_agg_login-es.webp"
+     "thumb": "assets/banners/pop_firstdep_L0-es.webp"
     }
    ],
    "bannerPoint": [
@@ -1102,7 +1207,7 @@ window.BETROIA_DATA = {
   {
    "id": "jackpot27q1",
    "name": "TaDa竞标赛 Jackpot（2027 Q1）",
-   "status": "upcoming",
+   "status": "limited",
    "cfg": [
     {
      "label": "配置记录ID · TaDa Jackpot Q1",
@@ -1112,8 +1217,8 @@ window.BETROIA_DATA = {
    ],
    "ledger": [],
    "cat": "竞标赛",
-   "sub": "后台活动名称 TaDa Jackpot Q1 · 前端名称 TADA JACKPOT · 2027 Q1 · 待上线",
-   "period": "2027-01-01 00:00 – 2027-03-31 23:59（墨西哥时间，待上线）",
+   "sub": "后台活动名称 TaDa Jackpot Q1 · 前端名称 TADA JACKPOT · 2027 Q1 · 已上线",
+   "period": "2027-01-01 00:00 – 2027-03-31 23:59（墨西哥时间）",
    "start": "2027-01-01 00:00",
    "end": "2027-03-31 23:59",
    "summary": "总奖池 30M MXN，中奖随机 1–5 倍",
@@ -1135,7 +1240,7 @@ window.BETROIA_DATA = {
     {
      "v": "100 MXN",
      "l": "Mini 基础奖金",
-     "d": "较现行 200 MXN 下调 50%"
+     "d": "较 2026 年 12 月 200 MXN 下调 50%"
     }
    ],
    "props": [
@@ -1144,8 +1249,16 @@ window.BETROIA_DATA = {
      "2027-01-01 00:00 – 2027-03-31 23:59（墨西哥时间）"
     ],
     [
+     "上线时间",
+     "2027-01-01 01:41（墨西哥时间）"
+    ],
+    [
      "开启状态",
-     "待上线；竞标赛活动配置和线下活动均已配置，目前均为关闭，等待开启"
+     "已上线；2027-01-01 01:41:05（墨西哥时间）开启竞标赛「TaDa Jackpot Q1」；2027-01-01 01:41:39（墨西哥时间）开启线下活动「TaDa Jackpot Q1」（排序 3）"
+    ],
+    [
+     "曝光位置",
+     "线下活动「TaDa Jackpot Q1」排序 3（开启）；首页竞标赛组件：显示 TADA JACKPOT $30,000,000.00，跟随竞标赛配置动态显示"
     ],
     [
      "配置记录ID",
@@ -1197,32 +1310,32 @@ window.BETROIA_DATA = {
     ],
     [
      "线下活动",
-     "TaDa Jackpot Q1；计划排序 3；分类 Torneos；2027-01-01 00:00:00 – 2027-03-31 23:59:59（墨西哥时间）；点击跳转厂商游戏列表，参数 Tada；排除风控标签：[10000011]无优惠、[10000005]批量套利会员、[10000004]套优惠、[10000001]套利会员；标题、简介、按钮与 2026 年 12 月条目相同；封面金额 30,000,000；目前关闭"
+     "TaDa Jackpot Q1；排序 3；分类 Torneos；2027-01-01 00:00:00 – 2027-03-31 23:59:59（墨西哥时间）；点击跳转厂商游戏列表，参数 Tada；排除风控标签：[10000011]无优惠、[10000005]批量套利会员、[10000004]套优惠、[10000001]套利会员；标题、简介、按钮与 2026 年 12 月条目相同；封面金额 30,000,000；2027-01-01 01:41:39（墨西哥时间）开启"
     ],
     [
      "备注",
-     "与 12 月 TADA 条目同号 3；开启时最终排序以 Evan 定的为准"
+     "2026 年 12 月线下活动「TADA竞标赛 jackpot」（排序 3）已关闭，条目保留"
     ],
     [
-     "较现行版变化",
-     "活动周期改为 2027 Q1 整季；总奖池 20M → 30M MXN；Mini 基础奖金 200 → 100 MXN"
+     "较 2026 年 12 月变化",
+     "总奖池 20,000,000 MXN → 30,000,000 MXN；Mini 基础奖金 200 MXN → 100 MXN；活动周期由单月改为整季度；其余规则不变"
     ]
    ],
    "blocks": [
     [
      "table",
      {
-      "caption": "2027 Q1 较现行版变化",
+      "caption": "2027 Q1 较 2026 年 12 月变化",
       "cols": [
        "配置项",
-       "2026年12月现行版",
+       "2026年12月",
        "2027 Q1 新版"
       ],
       "rows": [
        [
         "活动周期",
-        "2026-12-01 – 2026-12-31",
-        "2027-01-01 – 2027-03-31"
+        "单月：2026-12-01 – 2026-12-31",
+        "整季度：2027-01-01 – 2027-03-31"
        ],
        [
         "奖池总额",
@@ -1294,9 +1407,13 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "活动页",
-     "place": "线下活动列表 计划排序3（分类 Torneos，关闭，计划曝光）",
-     "g": "线下活动列表",
-     "warn": "待上线"
+     "place": "线下活动列表 排序3（分类 Torneos，开启，2027-01-01 01:41（墨西哥时间））",
+     "g": "线下活动列表"
+    },
+    {
+     "type": "其他",
+     "place": "首页竞标赛组件（TADA JACKPOT $30,000,000.00，跟随竞标赛配置动态显示）",
+     "g": "首页"
     }
    ],
    "bannerPoint": [
@@ -4604,133 +4721,6 @@ window.BETROIA_DATA = {
    ]
   },
   {
-   "id": "jackpot",
-   "name": "TaDa竞标赛 Jackpot",
-   "status": "limited",
-   "cfg": [
-    {
-     "label": "竞标赛配置 · 活动ID 312",
-     "id": "312"
-    },
-    {
-     "label": "配置记录ID · TaDa竞标赛 Jackpot",
-     "id": "6afda41704a5a30170c6db1e"
-    },
-    {
-     "label": "线下活动",
-     "id": "6af6e8bc04a5a30170ba0161"
-    }
-   ],
-   "ledger": [],
-   "cat": "竞标赛",
-   "sub": "TaDa 全部老虎机",
-   "period": "2026-12-01 00:00 – 2026-12-31 23:59（墨西哥时间）",
-   "start": "2026-12-01 00:00",
-   "end": "2026-12-31 23:59",
-   "summary": "总奖池 20,000,000 MXN",
-   "wager": "—",
-   "facts": [
-    {
-     "v": "20,000,000",
-     "l": "奖池总额（MXN）"
-    },
-    {
-     "v": "1–5 倍",
-     "l": "奖金倍数"
-    },
-    {
-     "v": "4 档",
-     "l": "Mini · Minor · Major · Grand"
-    }
-   ],
-   "props": [
-    [
-     "活动时间",
-     "2026-12-01 00:00 – 2026-12-31 23:59（墨西哥时间）"
-    ],
-    [
-     "适用游戏",
-     "TaDa 全部老虎机"
-    ]
-   ],
-   "blocks": [
-    [
-     "table",
-     {
-      "caption": "比赛配置",
-      "cols": [
-       "配置项",
-       "设置"
-      ],
-      "rows": [
-       [
-        "活动类型",
-        "站外竞标赛"
-       ],
-       [
-        "总奖金",
-        "20,000,000.00 MXN"
-       ],
-       [
-        "曝光游戏配置",
-        "[1008299]Fortune Garuda 1000 等共 10 款"
-       ]
-      ]
-     }
-    ],
-    [
-     "table",
-     {
-      "cols": [
-       "档位",
-       "最低投注（MXN）",
-       "基础奖金（MXN）"
-      ],
-      "rows": [
-       [
-        "Mini",
-        "4",
-        "200"
-       ],
-       [
-        "Minor",
-        "6",
-        "600"
-       ],
-       [
-        "Major",
-        "20",
-        "20,000"
-       ],
-       [
-        "Grand",
-        "50",
-        "100,000"
-       ]
-      ],
-      "caption": "档位"
-     }
-    ]
-   ],
-   "exposure": [
-    {
-     "type": "活动页",
-     "place": "线下活动列表 排序3",
-     "g": "线下活动列表",
-     "thumb": "assets/banners/off-jackpot-es.webp"
-    },
-    {
-     "type": "其他",
-     "place": "首页竞标赛组件",
-     "g": "首页",
-     "thumb": "assets/banners/home_competition-es.webp"
-    }
-   ],
-   "bannerPoint": [
-    "TaDa 竞标赛，基础奖金最高 100,000 MXN"
-   ]
-  },
-  {
    "id": "smboost",
    "name": "社媒刷分活动",
    "status": "limited",
@@ -6246,7 +6236,12 @@ window.BETROIA_DATA = {
      "id": "6b364121593b6ff83f631670"
     }
    ],
-   "ledger": [],
+   "ledger": [
+    {
+     "id": "90",
+     "label": ""
+    }
+   ],
    "cat": "节日活动",
    "sub": "后台活动名称 连续充值 · 所有注册用户可参加，奖励只能在 Betroia APP 内领取",
    "period": "2027-01-01 00:00 – 2027-01-03 23:59（墨西哥时间）",
@@ -6324,15 +6319,15 @@ window.BETROIA_DATA = {
     ],
     [
      "线下活动",
-     "排序 1，开启，分组 General，点击 ActivityIframe-59，记录 ID 6b364121593b6ff83f631670"
+     "排序 1，开启，分组 General，关联 [59]，点击 ActivityIframe-59，记录 ID 6b364121593b6ff83f631670；曝光时间 2026-12-31 00:00:00 至 2027-01-03 23:59:59"
     ],
     [
      "曝光位置",
-     "线下活动排序 1（开启）；新版首页轮播排序 1（西语开启，英语关闭）；Casino 首页轮播排序 1（西语开启，英语关闭）；未登录弹窗「2027元旦连续充值」（开启）；已登录系统弹窗「2027元旦连续充值」（开启）；主题页「新人活动集中展示」子活动「HASTA 100% DE BONO」（点击 ActivityIframe-59，开启）"
+     "线下活动排序 1（开启）；新版首页轮播排序 1（西语、英语均开启）；Casino 首页轮播排序 1（西语、英语均开启）；未登录系统弹窗「2027元旦连续充值」排序 1（开启）；已登录系统弹窗「2027元旦连续充值」排序 1（开启）；主题页「新人活动集中展示」卡片 1「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」（点击 ActivityIframe-59，开启）；侧边菜单栏_安卓Lite、体育侧边菜单栏、侧边菜单栏的下载横幅（已换成元旦图，跳转仍为 /install）；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标（已换成元旦图）"
     ],
     [
      "美术",
-     "西语、英语曝光图已定稿，共 6 张"
+     "西语、英语曝光图已定稿"
     ],
     [
      "H5 轮播与线下活动文案",
@@ -6341,6 +6336,14 @@ window.BETROIA_DATA = {
     [
      "PC 轮播文案",
      "西语：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO；英语：NEW YEAR DEPOSIT BONUS UP TO 100%"
+    ],
+    [
+     "文案调整",
+     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」"
+    ],
+    [
+     "账变 ID",
+     "90"
     ]
    ],
    "blocks": [
@@ -6462,35 +6465,87 @@ window.BETROIA_DATA = {
    "exposure": [
     {
      "type": "首页轮播",
-     "place": "新版首页轮播 排序1（西语开启，英语关闭）",
+     "place": "新版首页轮播 排序1（西语、英语均开启）",
      "g": "首页",
      "thumb": "assets/banners/home_ny27deposit-es.webp"
     },
     {
      "type": "首页轮播",
-     "place": "Casino 首页轮播 排序1（西语开启，英语关闭）",
-     "g": "Casino"
+     "place": "Casino 首页轮播 排序1（西语、英语均开启）",
+     "g": "Casino",
+     "thumb": "assets/banners/home_ny27deposit-es.webp"
     },
     {
      "type": "活动页",
-     "place": "线下活动列表 排序1 · 分组 General · 点击 ActivityIframe-59",
+     "place": "线下活动列表 排序1 · 分组 General · 点击 ActivityIframe-59（开启）",
      "g": "线下活动列表",
      "thumb": "assets/banners/offline_ny27deposit-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "未登录弹窗「2027元旦连续充值」（开启）",
-     "g": "弹窗"
+     "place": "未登录系统弹窗「2027元旦连续充值」排序1（开启）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_ny27deposit-es.webp"
     },
     {
      "type": "弹窗",
-     "place": "已登录系统弹窗「2027元旦连续充值」（开启）",
-     "g": "弹窗"
+     "place": "已登录系统弹窗「2027元旦连续充值」排序1（开启）",
+     "g": "弹窗",
+     "thumb": "assets/banners/pop_ny27deposit-es.webp"
     },
     {
      "type": "主题页",
-     "place": "新人活动集中展示 · 子活动「HASTA 100% DE BONO」（点击 ActivityIframe-59，开启）",
-     "g": "主题页"
+     "place": "新人活动集中展示 · 卡片1「HASTA 100% DE BONO」（点击 ActivityIframe-59，开启）",
+     "g": "主题页",
+     "thumb": "assets/banners/theme_newbie-es.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边菜单栏_安卓Lite · 菜单下载APP（已换成元旦图，跳转 /install）",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "体育侧边菜单栏 · 体育侧边栏下载APP（已换成元旦图，跳转 /install）",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
+    },
+    {
+     "type": "侧边栏",
+     "place": "侧边菜单栏 · 菜单下载APP（已换成元旦图，跳转 /install）",
+     "g": "侧边栏",
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "注册页图 H5 / PC（已换成元旦图）",
+     "g": "注册登录",
+     "thumb": "assets/banners/res_ny27deposit_reg-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "登录页图 H5 / PC（已换成元旦图）",
+     "g": "注册登录",
+     "thumb": "assets/banners/res_ny27deposit_reg-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "充值弹窗 Banner 默认 / 未充值（已换成元旦图）",
+     "g": "弹窗",
+     "thumb": "assets/banners/res_ny27deposit_reg-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "未登录浮标（已换成元旦图）",
+     "g": "浮标",
+     "thumb": "assets/banners/res_ny27deposit_homefloat-es.webp"
+    },
+    {
+     "type": "图片资源",
+     "place": "注册页浮标（已换成元旦图）",
+     "g": "浮标",
+     "thumb": "assets/banners/res_ny27deposit_float-es.webp"
     }
    ],
    "bannerPoint": [
@@ -6499,6 +6554,79 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "d": "2027-01-01",
+   "extra": [],
+   "tables": [],
+   "backendOp": "Evan",
+   "larkOp": "Evan",
+   "id": "L76",
+   "tm": "01:41",
+   "tag": "上线",
+   "acts": [
+    "jackpot27q1"
+   ],
+   "lines": [
+    "上线活动：TaDa竞标赛 Jackpot（2027 Q1）",
+    "上线时间：2027-01-01 01:41（墨西哥时间）",
+    "竞标赛「TaDa Jackpot Q1」（活动配置ID 6b365755593b6ff83f63b53d）：关闭改为开启，2027-01-01 01:41:05（墨西哥时间）",
+    "线下活动「TaDa Jackpot Q1」（排序 3）：关闭改为开启，2027-01-01 01:41:39（墨西哥时间）",
+    "活动时间：2027-01-01 00:00 – 2027-03-31 23:59（墨西哥时间）",
+    "总奖池：20,000,000 MXN 改为 30,000,000 MXN",
+    "Mini 基础奖金：200 MXN 改为 100 MXN",
+    "活动周期：单月改为整季度",
+    "奖池档位（MXN）：Mini 100（最低单注 4）、Minor 600（最低单注 6）、Major 20,000（最低单注 20）、Grand 100,000（最低单注 50）；中奖时随机乘 1×–5×，由 TaDa 全额赞助并直接派发",
+    "其余规则不变",
+    "首页竞标赛组件：显示 TADA JACKPOT $30,000,000.00，跟随竞标赛配置动态显示"
+   ],
+   "note": ""
+  },
+  {
+   "d": "2027-01-01",
+   "extra": [],
+   "tables": [],
+   "backendOp": "Evan",
+   "larkOp": "Evan",
+   "id": "L75",
+   "tm": "01:41",
+   "tag": "下线",
+   "acts": [
+    "jackpot"
+   ],
+   "lines": [
+    "下线活动：TaDa竞标赛 Jackpot（2026 年 12 月）",
+    "下线原因：切换为 TaDa竞标赛 Jackpot（2027 Q1）",
+    "活动结束时间：2026-12-31 23:59:59（墨西哥时间）",
+    "竞标赛「TaDa竞标赛 Jackpot」：开启改为关闭，2027-01-01 01:38:44（墨西哥时间）",
+    "线下活动「TADA竞标赛 jackpot」（排序 3）：开启改为关闭，2027-01-01 01:41:25（墨西哥时间），条目保留",
+    "首页竞标赛组件：已切换至 2027 Q1，跟随竞标赛配置动态显示"
+   ],
+   "note": "活动于 2026-12-31 23:59:59（墨西哥时间）结束；竞标赛于 2027-01-01 01:38（墨西哥时间）关闭，线下活动于 2027-01-01 01:41（墨西哥时间）关闭。"
+  },
+  {
+   "id": "L74",
+   "d": "2027-01-01",
+   "tm": "01:47",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit",
+    "firstdep"
+   ],
+   "extra": [],
+   "lines": [
+    "按活动维护处理完后的后台复核修正",
+    "2027元旦连续充值：新版首页轮播排序 1、Casino 首页轮播排序 1 西语、英语均开启",
+    "2027元旦连续充值：未登录、已登录系统弹窗排序 1 开启；主题页「新人活动集中展示」卡片 1 为「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」",
+    "2027元旦连续充值：侧边栏下载横幅（侧边菜单栏_安卓Lite、体育侧边菜单栏、侧边菜单栏）及注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标已换成元旦图",
+    "2027元旦连续充值：账变 ID 90",
+    "新首充活动：Casino 首页轮播排序 2、iOS 首页轮播排序 3、iOS Casino 轮播排序 2 西语、英语均已关闭",
+    "新首充活动：数数弹窗 1003–1011 无开关，不在本次处理范围；实发金额待补"
+   ],
+   "note": "",
+   "tables": [],
+   "backendOp": "Evan",
+   "larkOp": "Evan"
+  },
   {
    "id": "L72",
    "d": "2027-01-01",
@@ -6517,12 +6645,15 @@ window.BETROIA_DATA = {
     "红利上限：单人每天上限 4,430 MXN，3 天上限 13,290 MXN；打码：第 1、2 笔 20 倍，第 3 到第 5 笔 30 倍；流水范围：老虎机、体育、休闲游戏、自研游戏的有效投注",
     "参与限制：同一 IP 和同一设备只能参与一次",
     "线下活动排序 1：开启，分组 General，点击 ActivityIframe-59，记录 ID 6b364121593b6ff83f631670",
-    "新版首页轮播排序 1：西语开启，英语关闭",
-    "Casino 首页轮播排序 1：西语开启，英语关闭",
+    "新版首页轮播排序 1：西语、英语均开启",
+    "Casino 首页轮播排序 1：西语、英语均开启",
     "未登录弹窗「2027元旦连续充值」：开启",
     "已登录系统弹窗「2027元旦连续充值」：开启",
     "主题页「新人活动集中展示」子活动「HASTA 100% DE BONO」：点击 ActivityIframe-59，开启",
-    "账变 ID：待补"
+    "账变 ID：90",
+    "侧边栏下载横幅（侧边菜单栏_安卓Lite、体育侧边菜单栏、侧边菜单栏）：已换成元旦图，跳转仍为 /install",
+    "注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标：已换成元旦图",
+    "文案调整：活动说明和线下活动内容（西语、英语）加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」"
    ],
    "note": "",
    "tables": [],
@@ -6542,15 +6673,14 @@ window.BETROIA_DATA = {
     "下线活动：新首充活动（暂时下线）",
     "下线时间：2027-01-01 00:00（墨西哥时间）",
     "下线原因：为配合2027元旦连续充值活动暂时下线",
-    "系统活动 [13]：2027-01-01 00:00:11（墨西哥时间）关闭",
+    "系统活动 [13]：2027-01-01 00:00:11（墨西哥时间）关闭，配置 ID 6a3e58704bcbe8a4a2f6ab33",
     "线下活动「新首充活动」：2027-01-01 00:00:36（墨西哥时间）关闭，排序仍为 10，记录 ID 6ab50175b8c63266ea9b264f",
     "活动弹窗 [13]：2027-01-01 00:35:21（墨西哥时间）关闭",
-    "Casino 首页轮播排序 2、iOS 首页轮播排序 3、iOS Casino 轮播排序 2：西语关闭，英语仍开启",
-    "已登录系统弹窗「新用户活动聚合页」：开启",
-    "数数弹窗 1003–1011：没有开关",
-    "注册页、登录页、未登录浮标、注册页浮标、充值弹窗的图片：没有开关，仍是首存 50% 图",
-    "主题页「新人活动集中展示」的子活动已换成 2027元旦连续充值，不再是新首充活动的曝光",
-    "Casino 组件配置里的「未发布」和排序 7：未核",
+    "Casino 首页轮播排序 2、iOS 首页轮播排序 3、iOS Casino 轮播排序 2：西语、英语均已关闭",
+    "注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标的图片：已换成 2027元旦连续充值图",
+    "数数弹窗 1003–1011：无开关，不在本次处理范围",
+    "已登录系统弹窗「新用户活动聚合页」：保持开启，点击跳转主题页「新人活动集中展示」，不是新首充活动的曝光",
+    "主题页「新人活动集中展示」的卡片 1 已换成 2027元旦连续充值，不再是新首充活动的曝光",
     "实发金额：待补"
    ],
    "note": "",
@@ -9511,10 +9641,11 @@ window.BETROIA_DATA = {
      "d": "888×390"
     }
    },
-   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）；西语关闭，英语仍开启",
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序2（西语/英语分别配置）；西语、英语均已关闭",
    "sp_zh": "首存奖金最高 50%",
    "dm": "仅 storea.betroia.com",
-   "pl": "Casino首页·非默认 排序2｜西语关闭，英语仍开启"
+   "pl": "Casino首页·非默认 排序2｜西语、英语均已关闭",
+   "off": 1
   },
   {
    "id": "b_4_2",
@@ -9699,9 +9830,10 @@ window.BETROIA_DATA = {
      "d": "970×540"
     }
    },
-   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序2（西语/英语分别配置）；西语关闭，英语仍开启",
+   "bp": "运营中心 › 前端管理 › IOS_Casino组件配置 › CASINO轮播图 › 排序2（西语/英语分别配置）；西语、英语均已关闭",
    "sp_zh": "首存奖金最高 50%",
-   "pl": "iOS Casino 排序2｜西语关闭，英语仍开启"
+   "pl": "iOS Casino 排序2｜西语、英语均已关闭",
+   "off": 1
   },
   {
    "id": "b_6_3",
@@ -9946,9 +10078,10 @@ window.BETROIA_DATA = {
      "d": "776×432"
     }
    },
-   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）；西语关闭，英语仍开启",
+   "bp": "运营中心 › 前端管理 › IOS首页组件配置 › 首页轮播图 › 排序3（西语/英语分别配置）；西语、英语均已关闭",
    "sp_zh": "首存奖金最高 50%",
-   "pl": "iOS 首页 排序3｜西语关闭，英语仍开启"
+   "pl": "iOS 首页 排序3｜西语、英语均已关闭",
+   "off": 1
   },
   {
    "id": "b_5_4",
@@ -10589,45 +10722,47 @@ window.BETROIA_DATA = {
    "pg": "体育侧边菜单栏",
    "so": 0,
    "as": [
-    "app"
+    "app",
+    "ny2027deposit"
    ],
    "pt": {
-    "app": "下载 APP 并登录领 5 MXN"
+    "app": "下载 APP 并登录领 5 MXN",
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/sportside_dl-es.webp",
-   "en": "assets/banners/sportside_dl-en-a77b74.webp",
+   "es": "assets/banners/side_ny27deposit-es.webp",
+   "en": "assets/banners/side_ny27deposit-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/sportside_dl-es.png",
-     "s": "663×285 · PNG · 74 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-es.png",
+     "s": "645×276 · PNG · 228 KB",
+     "d": "645×276"
     },
     "en": {
-     "p": "assets/banners/orig/sportside_dl-en-a77b74.png",
-     "s": "663×285 · PNG · 65 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-en.png",
+     "s": "645×276 · PNG · 229 KB",
+     "d": "645×276"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/sportside_dl-v1-es.png",
-      "s": "1053×243 · PNG · 80 KB",
-      "d": "1053×243",
-      "t": "assets/banners/sportside_dl-v1-es.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-es.png",
+      "s": "1053×240 · PNG · 303 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-es.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "en": {
-      "p": "assets/banners/orig/sportside_dl-v1-en-902441.png",
-      "s": "1053×243 · PNG · 93 KB",
-      "d": "1053×243",
-      "t": "assets/banners/sportside_dl-v1-en-902441.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-en.png",
+      "s": "1053×240 · PNG · 305 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-en.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "l": "H5"
@@ -10657,10 +10792,8 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 前端管理 › 体育侧边菜单栏 › 体育侧边栏下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
-   "sp_zh": "下载 APP，领取专属奖金",
-   "iw": [
-    "英文槽放的是西语图"
-   ]
+   "sp_zh": "新年充值最高送 100% 红利",
+   "pl": "体育侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
   },
   {
    "id": "side_xmas",
@@ -10975,51 +11108,111 @@ window.BETROIA_DATA = {
    "dm": "仅 twa.betroia.com"
   },
   {
+   "id": "side_lite_dl",
+   "g": "侧边栏",
+   "t": "侧边栏",
+   "pg": "侧边菜单栏_安卓Lite",
+   "so": 0,
+   "as": [
+    "app",
+    "ny2027deposit"
+   ],
+   "pt": {
+    "app": "下载 APP 并登录领 5 MXN",
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
+   },
+   "es": "assets/banners/side_ny27deposit-es.webp",
+   "en": "assets/banners/side_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/side_ny27deposit-es.png",
+     "s": "645×276 · PNG · 228 KB",
+     "d": "645×276"
+    },
+    "en": {
+     "p": "assets/banners/orig/side_ny27deposit-en.png",
+     "s": "645×276 · PNG · 229 KB",
+     "d": "645×276"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/side_ny27deposit_h5-es.png",
+      "s": "1053×240 · PNG · 303 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-es.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ny27deposit_h5-en.png",
+      "s": "1053×240 · PNG · 305 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-en.webp",
+      "ts": [
+       480,
+       109
+      ]
+     },
+     "l": "H5"
+    }
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置；跳转 /install）",
+   "sp_zh": "新年充值最高送 100% 红利",
+   "dm": "仅 twa.betroia.com",
+   "pl": "侧边菜单栏_安卓Lite 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
+  },
+  {
    "id": "side_dl",
    "g": "侧边栏",
    "t": "侧边栏",
    "pg": "侧边菜单栏",
    "so": 0,
    "as": [
-    "app"
+    "app",
+    "ny2027deposit"
    ],
    "pt": {
-    "app": "下载 APP 并登录领 5 MXN"
+    "app": "下载 APP 并登录领 5 MXN",
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/side_dl-es.webp",
-   "en": "assets/banners/side_dl-en.webp",
+   "es": "assets/banners/side_ny27deposit-es.webp",
+   "en": "assets/banners/side_ny27deposit-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/side_dl-es.png",
-     "s": "663×285 · PNG · 66 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-es.png",
+     "s": "645×276 · PNG · 228 KB",
+     "d": "645×276"
     },
     "en": {
-     "p": "assets/banners/orig/side_dl-en.png",
-     "s": "663×285 · PNG · 65 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-en.png",
+     "s": "645×276 · PNG · 229 KB",
+     "d": "645×276"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/side_dl-v1-es.png",
-      "s": "1053×243 · PNG · 91 KB",
-      "d": "1053×243",
-      "t": "assets/banners/side_dl-v1-es.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-es.png",
+      "s": "1053×240 · PNG · 303 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-es.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "en": {
-      "p": "assets/banners/orig/side_dl-v1-en.png",
-      "s": "1053×243 · PNG · 93 KB",
-      "d": "1053×243",
-      "t": "assets/banners/side_dl-v1-en.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-en.png",
+      "s": "1053×240 · PNG · 305 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-en.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "l": "H5"
@@ -11049,52 +11242,53 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏 › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置）",
-   "sp_zh": "下载 APP，领取专属奖金",
-   "dm": "仅 betroia.com / playx"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "dm": "仅 betroia.com / playx",
+   "pl": "侧边菜单栏 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图"
   },
   {
    "id": "res_depbanner",
    "g": "弹窗",
    "t": "图片资源",
    "pg": "充值弹窗",
-   "pl": "充值弹窗 Banner（默认 / 未充值）｜没有开关，仍是首存 50% 图",
+   "pl": "充值弹窗 Banner（默认 / 未充值）｜已换成 2027元旦连续充值图",
    "as": [
-    "firstdep"
+    "ny2027deposit"
    ],
    "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/res_depbanner-es-3562f3.webp",
-   "en": "assets/banners/res_depbanner-en-aae72b.webp",
+   "es": "assets/banners/res_ny27deposit_reg-es.webp",
+   "en": "assets/banners/res_ny27deposit_reg-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_depbanner-es-3562f3.jpg",
-     "s": "1125×510 · JPG · 107 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-es.jpg",
+     "s": "1125×510 · JPEG · 175 KB",
      "d": "1125×510"
     },
     "en": {
-     "p": "assets/banners/orig/res_depbanner-en-aae72b.jpg",
-     "s": "1125×510 · JPG · 94 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-en.jpg",
+     "s": "1125×510 · JPEG · 172 KB",
      "d": "1125×510"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/res_depbanner-v1-es-3562f3.jpg",
-      "s": "1125×510 · JPG · 107 KB",
+      "p": "assets/banners/orig/res_ny27deposit_reg-es.jpg",
+      "s": "1125×510 · JPEG · 175 KB",
       "d": "1125×510",
-      "t": "assets/banners/res_depbanner-v1-es-3562f3.webp",
+      "t": "assets/banners/res_ny27deposit_reg-es.webp",
       "ts": [
        480,
        218
       ]
      },
      "en": {
-      "p": "assets/banners/orig/res_depbanner-v1-en-aae72b.jpg",
-      "s": "1125×510 · JPG · 94 KB",
+      "p": "assets/banners/orig/res_ny27deposit_reg-en.jpg",
+      "s": "1125×510 · JPEG · 172 KB",
       "d": "1125×510",
-      "t": "assets/banners/res_depbanner-v1-en-aae72b.webp",
+      "t": "assets/banners/res_ny27deposit_reg-en.webp",
       "ts": [
        480,
        218
@@ -11104,7 +11298,7 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 充值弹窗Banner图 › 未充值Banner图 / 默认Banner图（西语/英语各一张）",
-   "sp_zh": "首存最高送 50% 奖金"
+   "sp_zh": "新年充值最高送 100% 红利"
   },
   {
    "id": "pop_firstdep_L0",
@@ -11159,7 +11353,7 @@ window.BETROIA_DATA = {
    ],
    "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 数数弹窗 › L0-首充未完成-提醒（L1-首充奖励领取提醒 在同一列表）",
    "sp_zh": "首存奖金最高 50%，仅限 48 小时；仅限新用户",
-   "pl": "数数弹窗 1003–1011 没有开关"
+   "pl": "数数弹窗 1003–1011｜无开关，不在本次处理范围"
   },
   {
    "id": "res_firstvisit",
@@ -11222,14 +11416,12 @@ window.BETROIA_DATA = {
    "as": [
     "app",
     "signin7",
-    "newloss",
-    "firstdep"
+    "newloss"
    ],
    "pt": {
     "app": "下载 APP 并登录领 5 MXN",
     "signin7": "新人前 7 天每日签到领奖",
-    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN",
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "newloss": "新人注册 3 天内亏损返 10%，最高 50 MXN"
    },
    "es": "assets/banners/pop_agg_login-es.webp",
    "en": "assets/banners/pop_agg_login-en.webp",
@@ -11489,107 +11681,107 @@ window.BETROIA_DATA = {
    "t": "图片资源",
    "pg": "注册页",
    "as": [
-    "firstdep"
+    "ny2027deposit"
    ],
    "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/res_register-es.webp",
-   "en": "assets/banners/res_register-en.webp",
+   "es": "assets/banners/res_ny27deposit_reg-es.webp",
+   "en": "assets/banners/res_ny27deposit_reg-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_register-es.jpg",
-     "s": "1125×510 · JPG · 259 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-es.jpg",
+     "s": "1125×510 · JPEG · 175 KB",
      "d": "1125×510"
     },
     "en": {
-     "p": "assets/banners/orig/res_register-en.jpg",
-     "s": "1125×510 · JPG · 119 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-en.jpg",
+     "s": "1125×510 · JPEG · 172 KB",
      "d": "1125×510"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/res_register-v1-es.jpg",
-      "s": "1140×1800 · JPG · 229 KB",
-      "d": "1140×1800",
-      "t": "assets/banners/res_register-v1-es.webp",
+      "p": "assets/banners/orig/res_ny27deposit_regpc-es.jpg",
+      "s": "1125×1800 · JPEG · 461 KB",
+      "d": "1125×1800",
+      "t": "assets/banners/res_ny27deposit_regpc-es.webp",
       "ts": [
-       304,
-       480
+       480,
+       768
       ]
      },
      "en": {
-      "p": "assets/banners/orig/res_register-v1-en.jpg",
-      "s": "1140×1800 · JPG · 223 KB",
-      "d": "1140×1800",
-      "t": "assets/banners/res_register-v1-en.webp",
+      "p": "assets/banners/orig/res_ny27deposit_regpc-en.jpg",
+      "s": "1125×1800 · JPEG · 457 KB",
+      "d": "1125×1800",
+      "t": "assets/banners/res_ny27deposit_regpc-en.webp",
       "ts": [
-       304,
-       480
+       480,
+       768
       ]
      },
      "l": "PC"
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 注册页 › 注册页H5 / 注册页PC（西语/英语各一张）",
-   "sp_zh": "首存奖金最高 50%",
-   "pl": "注册页｜没有开关，仍是首存 50% 图"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "pl": "注册页｜已换成 2027元旦连续充值图"
   },
   {
    "id": "res_login",
    "g": "注册登录",
    "t": "图片资源",
    "pg": "登录页",
-   "pl": "登录页图｜没有开关，仍是首存 50% 图",
+   "pl": "登录页｜已换成 2027元旦连续充值图",
    "as": [
-    "firstdep"
+    "ny2027deposit"
    ],
    "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/res_login-es.webp",
-   "en": "assets/banners/res_login-en.webp",
+   "es": "assets/banners/res_ny27deposit_reg-es.webp",
+   "en": "assets/banners/res_ny27deposit_reg-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_login-es.jpg",
-     "s": "1125×510 · JPG · 259 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-es.jpg",
+     "s": "1125×510 · JPEG · 175 KB",
      "d": "1125×510"
     },
     "en": {
-     "p": "assets/banners/orig/res_login-en.jpg",
-     "s": "1125×510 · JPG · 119 KB",
+     "p": "assets/banners/orig/res_ny27deposit_reg-en.jpg",
+     "s": "1125×510 · JPEG · 172 KB",
      "d": "1125×510"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/res_login-v1-es.jpg",
-      "s": "1140×1800 · JPG · 229 KB",
-      "d": "1140×1800",
-      "t": "assets/banners/res_login-v1-es.webp",
+      "p": "assets/banners/orig/res_ny27deposit_regpc-es.jpg",
+      "s": "1125×1800 · JPEG · 461 KB",
+      "d": "1125×1800",
+      "t": "assets/banners/res_ny27deposit_regpc-es.webp",
       "ts": [
-       304,
-       480
+       480,
+       768
       ]
      },
      "en": {
-      "p": "assets/banners/orig/res_login-v1-en.jpg",
-      "s": "1140×1800 · JPG · 223 KB",
-      "d": "1140×1800",
-      "t": "assets/banners/res_login-v1-en.webp",
+      "p": "assets/banners/orig/res_ny27deposit_regpc-en.jpg",
+      "s": "1125×1800 · JPEG · 457 KB",
+      "d": "1125×1800",
+      "t": "assets/banners/res_ny27deposit_regpc-en.webp",
       "ts": [
-       304,
-       480
+       480,
+       768
       ]
      },
      "l": "PC"
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 登录页 › 登录页H5 / 登录页PC（西语/英语各一张）",
-   "sp_zh": "首存奖金最高 50%"
+   "sp_zh": "新年充值最高送 100% 红利"
   },
   {
    "id": "res_float",
@@ -11597,42 +11789,42 @@ window.BETROIA_DATA = {
    "t": "图片资源",
    "pg": "注册页浮标",
    "as": [
-    "firstdep"
+    "ny2027deposit"
    ],
    "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/res_float-es.webp",
-   "en": "assets/banners/res_float-en.webp",
+   "es": "assets/banners/res_ny27deposit_float-es.webp",
+   "en": "assets/banners/res_ny27deposit_float-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_float-es.png",
-     "s": "534×120 · PNG · 13 KB",
+     "p": "assets/banners/orig/res_ny27deposit_float-es.png",
+     "s": "534×120 · PNG · 24 KB",
      "d": "534×120"
     },
     "en": {
-     "p": "assets/banners/orig/res_float-en.png",
-     "s": "534×120 · PNG · 12 KB",
+     "p": "assets/banners/orig/res_ny27deposit_float-en.png",
+     "s": "534×120 · PNG · 24 KB",
      "d": "534×120"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/res_float-v1-es.png",
-      "s": "576×105 · PNG · 13 KB",
+      "p": "assets/banners/orig/res_ny27deposit_homefloat-es.png",
+      "s": "576×105 · PNG · 30 KB",
       "d": "576×105",
-      "t": "assets/banners/res_float-v1-es.webp",
+      "t": "assets/banners/res_ny27deposit_homefloat-es.webp",
       "ts": [
        480,
        88
       ]
      },
      "en": {
-      "p": "assets/banners/orig/res_float-v1-en.png",
-      "s": "450×105 · PNG · 11 KB",
+      "p": "assets/banners/orig/res_ny27deposit_homefloat-en.png",
+      "s": "450×105 · PNG · 27 KB",
       "d": "450×105",
-      "t": "assets/banners/res_float-v1-en.webp",
+      "t": "assets/banners/res_ny27deposit_homefloat-en.webp",
       "ts": [
        450,
        105
@@ -11642,8 +11834,8 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 注册页浮标 / 未登录浮标（西语/英语各一张）",
-   "sp_zh": "首存 +50%",
-   "pl": "注册页浮标｜没有开关，仍是首存 50% 图"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "pl": "注册页浮标 / 未登录浮标｜已换成 2027元旦连续充值图"
   },
   {
    "id": "b_3_1",
@@ -11877,7 +12069,10 @@ window.BETROIA_DATA = {
    },
    "bp": "活动中心 › 线下活动 › TADA竞标赛 jackpot（排序3）",
    "sp_zh": "TADA Jackpot 总奖池 MXN20,000,000",
-   "so": 3
+   "so": 3,
+   "off": 1,
+   "ot": "2027-01-01 01:41:25（墨西哥时间）",
+   "pl": "线下活动「TADA竞标赛 jackpot」排序3｜已关闭，2027-01-01 01:41（墨西哥时间），条目保留"
   },
   {
    "id": "off-firstdep",
@@ -12781,10 +12976,10 @@ window.BETROIA_DATA = {
    "t": "其他",
    "pg": "首页竞标赛组件",
    "as": [
-    "jackpot"
+    "jackpot27q1"
    ],
    "pt": {
-    "jackpot": "TaDa 竞标赛，基础奖金最高 100,000 MXN"
+    "jackpot27q1": "TaDa 竞标赛 2027 Q1，总奖池 30,000,000 MXN，基础奖金最高 100,000 MXN"
    },
    "es": "assets/banners/home_competition-es.webp",
    "en": "assets/banners/home_competition-en.webp",
@@ -12825,8 +13020,10 @@ window.BETROIA_DATA = {
      "l": "PC"
     }
    ],
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容按竞标赛配置动态显示）",
-   "sp_zh": "竞标赛 TADA JACKPOT $20,000,000.00"
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 竞标赛（内容跟随竞标赛配置动态显示）",
+   "sp_zh": "竞标赛 TADA JACKPOT $30,000,000.00（跟随竞标赛配置动态显示）",
+   "pl": "首页竞标赛组件｜TADA JACKPOT $30,000,000.00｜跟随竞标赛配置动态显示",
+   "lt": "2027-01-01 01:41（墨西哥时间）"
   },
   {
    "id": "c_cas_1",
@@ -13018,9 +13215,10 @@ window.BETROIA_DATA = {
      "d": "1053×585"
     }
    },
-   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序7（西语/英语分别配置）；「未发布」和排序 7 未核",
+   "bp": "运营中心 › 前端管理 › Casino组件配置 › Casino轮播图 › 排序7（西语/英语分别配置）；Casino组件配置为未发布",
    "sp_zh": "欢迎奖金：首存 50%",
-   "pl": "Casino首页 排序7｜未核"
+   "pl": "Casino首页 排序7｜所在组件未发布，不计入曝光",
+   "dr": 1
   },
   {
    "id": "c_cas_8",
@@ -13344,28 +13542,28 @@ window.BETROIA_DATA = {
    "t": "图片资源",
    "pg": "未登录首页浮标",
    "as": [
-    "firstdep"
+    "ny2027deposit"
    ],
    "pt": {
-    "firstdep": "首存 100–10,000 MXN，奖励 10%–50%（注册 48 小时内）"
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/res_homefloat-es.webp",
-   "en": "assets/banners/res_homefloat-en.webp",
+   "es": "assets/banners/res_ny27deposit_homefloat-es.webp",
+   "en": "assets/banners/res_ny27deposit_homefloat-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/res_homefloat-es.png",
-     "s": "576×105 · PNG · 13 KB",
+     "p": "assets/banners/orig/res_ny27deposit_homefloat-es.png",
+     "s": "576×105 · PNG · 30 KB",
      "d": "576×105"
     },
     "en": {
-     "p": "assets/banners/orig/res_homefloat-en.png",
-     "s": "450×105 · PNG · 11 KB",
+     "p": "assets/banners/orig/res_ny27deposit_homefloat-en.png",
+     "s": "450×105 · PNG · 27 KB",
      "d": "450×105"
     }
    },
    "bp": "运营中心 › 图片资源管理 › 未登录注册浮标 › 未登录首页浮标（西语/英语各一张）",
-   "sp_zh": "首存 +50%",
-   "pl": "未登录首页浮标｜没有开关，仍是首存 50% 图"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "pl": "未登录浮标｜已换成 2027元旦连续充值图"
   },
   {
    "id": "b_0_1x",
@@ -13609,8 +13807,8 @@ window.BETROIA_DATA = {
      "l": "PC"
     }
    ],
-   "pl": "新版首页轮播 排序1｜西语开启，英语关闭｜H5 西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO｜PC 西语：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO｜英语：NEW YEAR DEPOSIT BONUS UP TO 100%",
-   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语开启，英语关闭）",
+   "pl": "新版首页轮播 排序1｜西语、英语均开启｜H5 西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO｜PC 西语：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO｜英语：NEW YEAR DEPOSIT BONUS UP TO 100%",
+   "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语、英语均开启）",
    "sp_zh": "新年充值最高送 100% 红利",
    "so": 1,
    "lt": "2027-01-01 00:00（墨西哥时间）"
@@ -13641,7 +13839,7 @@ window.BETROIA_DATA = {
     }
    },
    "pl": "线下活动 排序1｜西语：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO｜英语：NEW YEAR DEPOSIT BONUS UP TO 100%",
-   "bp": "活动中心 › 线下活动 › 2027元旦连续充值（排序1，分组 General，点击 ActivityIframe-59，记录 ID 6b364121593b6ff83f631670）",
+   "bp": "活动中心 › 线下活动 › 2027元旦连续充值（排序1，开启，分组 General，关联 [59]，点击 ActivityIframe-59，记录 ID 6b364121593b6ff83f631670）",
    "sp_zh": "新年充值最高送 100% 红利",
    "so": 1,
    "lt": "2027-01-01 00:00（墨西哥时间）"
@@ -13658,9 +13856,49 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "pl": "Casino 首页轮播 排序1｜西语开启，英语关闭",
-   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序1（西语开启，英语关闭）",
-   "lt": "2027-01-01 00:00（墨西哥时间）"
+   "pl": "Casino 首页轮播 排序1｜西语、英语均开启",
+   "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序1（西语、英语均开启）",
+   "lt": "2027-01-01 00:00（墨西哥时间）",
+   "es": "assets/banners/home_ny27deposit-es.webp",
+   "en": "assets/banners/home_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/home_ny27deposit-es.jpg",
+     "s": "1053×462 · JPG · 203 KB",
+     "d": "1053×462"
+    },
+    "en": {
+     "p": "assets/banners/orig/home_ny27deposit-en.jpg",
+     "s": "1053×462 · JPG · 195 KB",
+     "d": "1053×462"
+    }
+   },
+   "vars": [
+    {
+     "es": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-es.jpg",
+      "s": "1170×2532 · JPG · 477 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/home_ny27deposit-pc-es.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-en.jpg",
+      "s": "1170×2532 · JPG · 466 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/home_ny27deposit-pc-en.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "l": "PC"
+    }
+   ],
+   "sp_zh": "新年充值最高送 100% 红利"
   },
   {
    "id": "pop_ny2027deposit_nologin",
@@ -13673,8 +13911,23 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "pl": "未登录弹窗「2027元旦连续充值」｜开启",
-   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:12（墨西哥时间））"
+   "pl": "未登录系统弹窗「2027元旦连续充值」排序1｜开启",
+   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:12（墨西哥时间））",
+   "es": "assets/banners/pop_ny27deposit-es.webp",
+   "en": "assets/banners/pop_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_ny27deposit-es.png",
+     "s": "1500×1984 · PNG · 375 KB",
+     "d": "1500×1984"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_ny27deposit-en.png",
+     "s": "1500×1984 · PNG · 368 KB",
+     "d": "1500×1984"
+    }
+   },
+   "sp_zh": "新年充值最高送 100% 红利"
   },
   {
    "id": "pop_ny2027deposit_login",
@@ -13687,14 +13940,29 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "pl": "已登录系统弹窗「2027元旦连续充值」｜开启",
-   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:17（墨西哥时间））"
+   "pl": "已登录系统弹窗「2027元旦连续充值」排序1｜开启",
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:17（墨西哥时间））",
+   "es": "assets/banners/pop_ny27deposit-es.webp",
+   "en": "assets/banners/pop_ny27deposit-en.webp",
+   "dl": {
+    "es": {
+     "p": "assets/banners/orig/pop_ny27deposit-es.png",
+     "s": "1500×1984 · PNG · 375 KB",
+     "d": "1500×1984"
+    },
+    "en": {
+     "p": "assets/banners/orig/pop_ny27deposit-en.png",
+     "s": "1500×1984 · PNG · 368 KB",
+     "d": "1500×1984"
+    }
+   },
+   "sp_zh": "新年充值最高送 100% 红利"
   }
  ],
  "liveOrder": [
   "ny2027deposit",
   "nyfireworks",
-  "jackpot",
+  "jackpot27q1",
   "app",
   "signin7",
   "newloss",

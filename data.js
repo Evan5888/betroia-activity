@@ -4711,7 +4711,7 @@ window.BETROIA_DATA = {
     ],
     [
      "法律声明",
-     "2026-12-31 前使用 SG/SSCPPSAR/DGJS/0192/2026；2027-01-01 起更换为 SG/SSCPPSAR/DGJS/2429/2026"
+     "现行仍为 SG/SSCPPSAR/DGJS/0192/2026；2027 版 SG/SSCPPSAR/DGJS/2429/2026 已备好，待 Evan 同意后更换"
     ]
    ],
    "blocks": [],

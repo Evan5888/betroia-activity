@@ -6356,6 +6356,10 @@ window.BETROIA_DATA = {
      "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」"
     ],
     [
+     "法律声明",
+     "SG/SSCPPSAR/DGJS/2429/2026；COMPETENCIA DE BONOS DE DEPÓSITO DIARIO；西语和英语均为同一段西语原文：PRODUCCIONES MÓVILES, S.A. DE C.V., PERMISIONARIA EN MATERIA DE JUEGOS Y SORTEOS CONFORME AL PERMISO DGAJS/SCEVF/P-06/2005-TER Y AL OFICIO DE AUTORIZACIÓN SG/SSCPPSAR/DGJS/2429/2026, DE LA PROMOCIÓN: COMPETENCIA DE BONOS DE DEPÓSITO DIARIO. LA AUTORIZACIÓN SE ENCUENTRA VIGENTE CONFORME A LOS TÉRMINOS Y CONDICIONES ESTABLECIDOS EN EL OFICIO DE AUTORIZACIÓN. LA PROMOCIÓN ES PERSONAL E INTRANSFERIBLE. JUEGUE RESPONSABLEMENTE. RECUERDE QUE EL PRINCIPAL PROPÓSITO ES EL ENTRETENIMIENTO, LA DIVERSIÓN Y EL ESPARCIMIENTO. JUEGOS PROHIBIDOS PARA MENORES DE EDAD."
+    ],
+    [
      "账变 ID",
      "90"
     ]
@@ -6568,6 +6572,44 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L82",
+   "d": "2027-01-01",
+   "tm": "04:46",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "系统活动 59 活动说明（西语、英语）末尾新增法律声明 SG/SSCPPSAR/DGJS/2429/2026（04:44）",
+    "线下活动内容（西语、英语）末尾新增法律声明 SG/SSCPPSAR/DGJS/2429/2026（04:46）",
+    "西语和英语均为同一段西语原文"
+   ],
+   "note": "活动仍开启，线下活动排序 1，其余不变",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "系统活动 59 活动说明（西语、英语）法律声明",
+        "a": "无",
+        "b": "SG/SSCPPSAR/DGJS/2429/2026"
+       },
+       {
+        "k": "线下活动内容（西语、英语）法律声明",
+        "a": "无",
+        "b": "SG/SSCPPSAR/DGJS/2429/2026"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L81",
    "d": "2027-01-01",

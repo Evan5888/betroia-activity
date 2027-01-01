@@ -6353,7 +6353,7 @@ window.BETROIA_DATA = {
     ],
     [
      "文案调整",
-     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」"
+     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」；2027-01-01 05:18（墨西哥时间），线下活动内容（西语、英语）删除了法律声明前的 18+ 提示，法律声明保留"
     ],
     [
      "法律声明",
@@ -6454,20 +6454,20 @@ window.BETROIA_DATA = {
      "images",
      [
       {
-       "src": "assets/banners/home_ny27deposit-es.webp",
+       "src": "assets/banners/home_ny27deposit-v2-20270101-es.webp",
        "cap": "新版首页轮播图 H5（西语，开启）：DEPÓSITOS DE NUEVO AÑO HASTA 100% DE BONO"
       },
       {
-       "src": "assets/banners/home_ny27deposit-en.webp",
-       "cap": "新版首页轮播图 H5（英语，关闭）：NEW YEAR DEPOSIT BONUS UP TO 100%"
+       "src": "assets/banners/home_ny27deposit-v2-20270101-en.webp",
+       "cap": "新版首页轮播图 H5（英语，开启）：NEW YEAR DEPOSIT BONUS UP TO 100%"
       },
       {
-       "src": "assets/banners/home_ny27deposit-pc-es.webp",
+       "src": "assets/banners/home_ny27deposit-pc-v2-20270101-es.webp",
        "cap": "新版首页轮播图 PC（西语，开启）：DEPÓSITOS DE AÑO NUEVO HASTA 100% DE BONO"
       },
       {
-       "src": "assets/banners/home_ny27deposit-pc-en.webp",
-       "cap": "新版首页轮播图 PC（英语，关闭）：NEW YEAR DEPOSIT BONUS UP TO 100%"
+       "src": "assets/banners/home_ny27deposit-pc-v2-20270101-en.webp",
+       "cap": "新版首页轮播图 PC（英语，开启）：NEW YEAR DEPOSIT BONUS UP TO 100%"
       },
       {
        "src": "assets/banners/offline_ny27deposit-es.webp",
@@ -6485,13 +6485,13 @@ window.BETROIA_DATA = {
      "type": "首页轮播",
      "place": "新版首页轮播 排序1（西语、英语均开启）",
      "g": "首页",
-     "thumb": "assets/banners/home_ny27deposit-es.webp"
+     "thumb": "assets/banners/home_ny27deposit-v2-20270101-es.webp"
     },
     {
      "type": "首页轮播",
      "place": "Casino 首页轮播 排序1（西语、英语均开启）",
      "g": "Casino",
-     "thumb": "assets/banners/home_ny27deposit-es.webp"
+     "thumb": "assets/banners/casino_ny27deposit-v2-20270101-es.webp"
     },
     {
      "type": "活动页",
@@ -6572,6 +6572,105 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L83",
+   "d": "2027-01-01",
+   "tm": "05:18",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "线下活动内容（西语、英语）删除法律声明前的 18+ 提示（Solo para mayores de 18 años… / 18+ only…）"
+   ],
+   "note": "法律声明仍为 SG/SSCPPSAR/DGJS/2429/2026，系统活动 59 未改动，线下活动仍开启，排序 1",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "线下活动内容（西语、英语）18+ 提示",
+        "a": "Solo para mayores de 18 años… / 18+ only…",
+        "b": "已删除"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L84",
+   "d": "2027-01-01",
+   "tm": "05:15",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "新版首页轮播排序 1 更换西语、英语横版和竖版图片（05:14:42）",
+    "Casino 首页轮播排序 1 更换西语、英语横版和竖版图片（05:15:34）",
+    "新图增加仅限 Betroia APP 提示及活动日期 2027.1.1 – 3"
+   ],
+   "note": "两处轮播排序 1 西语、英语均保持开启，点击功能仍为打开内部弹窗 ActivityIframe-59",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "图片",
+      "items": [
+       {
+        "k": "新版首页轮播（西语，H5 横版）",
+        "a": "v1 旧版：home_ny27deposit-v1-20270101-es.jpg（1053×462）",
+        "b": "v2 新版：home_ny27deposit-v2-20270101-es.jpg（888×390）"
+       },
+       {
+        "k": "新版首页轮播（英语，H5 横版）",
+        "a": "v1 旧版：home_ny27deposit-v1-20270101-en.jpg（1053×462）",
+        "b": "v2 新版：home_ny27deposit-v2-20270101-en.jpg（888×390）"
+       },
+       {
+        "k": "新版首页轮播（西语，PC 竖版）",
+        "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
+        "b": "v2 新版：home_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
+       },
+       {
+        "k": "新版首页轮播（英语，PC 竖版）",
+        "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
+        "b": "v2 新版：home_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
+       },
+       {
+        "k": "Casino 首页轮播（西语，H5 横版）",
+        "a": "v1 旧版：casino_ny27deposit-v1-20270101-es.jpg（1053×462）",
+        "b": "v2 新版：casino_ny27deposit-v2-20270101-es.jpg（888×390）"
+       },
+       {
+        "k": "Casino 首页轮播（英语，H5 横版）",
+        "a": "v1 旧版：casino_ny27deposit-v1-20270101-en.jpg（1053×462）",
+        "b": "v2 新版：casino_ny27deposit-v2-20270101-en.jpg（888×390）"
+       },
+       {
+        "k": "Casino 首页轮播（西语，PC 竖版）",
+        "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
+        "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
+       },
+       {
+        "k": "Casino 首页轮播（英语，PC 竖版）",
+        "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
+        "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L82",
    "d": "2027-01-01",
@@ -15395,37 +15494,37 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/home_ny27deposit-es.webp",
-   "en": "assets/banners/home_ny27deposit-en.webp",
+   "es": "assets/banners/home_ny27deposit-v2-20270101-es.webp",
+   "en": "assets/banners/home_ny27deposit-v2-20270101-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/home_ny27deposit-es.jpg",
-     "s": "1053×462 · JPG · 203 KB",
-     "d": "1053×462"
+     "p": "assets/banners/orig/home_ny27deposit-v2-20270101-es.jpg",
+     "s": "888×390 · JPG · 169 KB",
+     "d": "888×390"
     },
     "en": {
-     "p": "assets/banners/orig/home_ny27deposit-en.jpg",
-     "s": "1053×462 · JPG · 195 KB",
-     "d": "1053×462"
+     "p": "assets/banners/orig/home_ny27deposit-v2-20270101-en.jpg",
+     "s": "888×390 · JPG · 163 KB",
+     "d": "888×390"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/home_ny27deposit-pc-es.jpg",
-      "s": "1170×2532 · JPG · 477 KB",
+      "p": "assets/banners/orig/home_ny27deposit-pc-v2-20270101-es.jpg",
+      "s": "1170×2532 · JPG · 468 KB",
       "d": "1170×2532",
-      "t": "assets/banners/home_ny27deposit-pc-es.webp",
+      "t": "assets/banners/home_ny27deposit-pc-v2-20270101-es.webp",
       "ts": [
        180,
        390
       ]
      },
      "en": {
-      "p": "assets/banners/orig/home_ny27deposit-pc-en.jpg",
-      "s": "1170×2532 · JPG · 466 KB",
+      "p": "assets/banners/orig/home_ny27deposit-pc-v2-20270101-en.jpg",
+      "s": "1170×2532 · JPG · 452 KB",
       "d": "1170×2532",
-      "t": "assets/banners/home_ny27deposit-pc-en.webp",
+      "t": "assets/banners/home_ny27deposit-pc-v2-20270101-en.webp",
       "ts": [
        180,
        390
@@ -15438,7 +15537,55 @@ window.BETROIA_DATA = {
    "bp": "运营中心 › 前端管理 › 首页组件配置_new › 首页活动轮播图 › 排序1（西语、英语均开启）",
    "sp_zh": "新年充值最高送 100% 红利",
    "so": 1,
-   "lt": "2027-01-01 00:00（墨西哥时间）"
+   "lt": "2027-01-01 00:00（墨西哥时间）",
+   "hist": [
+    {
+     "l": "历史版本｜H5 横版 v1（2027-01-01 换图前）",
+     "es": {
+      "p": "assets/banners/orig/home_ny27deposit-v1-20270101-es.jpg",
+      "s": "1053×462 · JPG · 203 KB",
+      "d": "1053×462",
+      "t": "assets/banners/history/home_ny27deposit-v1-20270101-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_ny27deposit-v1-20270101-en.jpg",
+      "s": "1053×462 · JPG · 195 KB",
+      "d": "1053×462",
+      "t": "assets/banners/history/home_ny27deposit-v1-20270101-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC 竖版 v1（2027-01-01 换图前）",
+     "es": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-v1-20270101-es.jpg",
+      "s": "1170×2532 · JPG · 477 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/history/home_ny27deposit-pc-v1-20270101-es.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/home_ny27deposit-pc-v1-20270101-en.jpg",
+      "s": "1170×2532 · JPG · 466 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/history/home_ny27deposit-pc-v1-20270101-en.webp",
+      "ts": [
+       180,
+       390
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "off-ny2027deposit",
@@ -15486,37 +15633,37 @@ window.BETROIA_DATA = {
    "pl": "Casino 首页轮播 排序1｜西语、英语均开启",
    "bp": "运营中心 › 前端管理 › Casino首页组件配置 › 首页轮播图 › 排序1（西语、英语均开启）",
    "lt": "2027-01-01 00:00（墨西哥时间）",
-   "es": "assets/banners/home_ny27deposit-es.webp",
-   "en": "assets/banners/home_ny27deposit-en.webp",
+   "es": "assets/banners/casino_ny27deposit-v2-20270101-es.webp",
+   "en": "assets/banners/casino_ny27deposit-v2-20270101-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/home_ny27deposit-es.jpg",
-     "s": "1053×462 · JPG · 203 KB",
-     "d": "1053×462"
+     "p": "assets/banners/orig/casino_ny27deposit-v2-20270101-es.jpg",
+     "s": "888×390 · JPG · 169 KB",
+     "d": "888×390"
     },
     "en": {
-     "p": "assets/banners/orig/home_ny27deposit-en.jpg",
-     "s": "1053×462 · JPG · 195 KB",
-     "d": "1053×462"
+     "p": "assets/banners/orig/casino_ny27deposit-v2-20270101-en.jpg",
+     "s": "888×390 · JPG · 163 KB",
+     "d": "888×390"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/home_ny27deposit-pc-es.jpg",
-      "s": "1170×2532 · JPG · 477 KB",
+      "p": "assets/banners/orig/casino_ny27deposit-pc-v2-20270101-es.jpg",
+      "s": "1170×2532 · JPG · 468 KB",
       "d": "1170×2532",
-      "t": "assets/banners/home_ny27deposit-pc-es.webp",
+      "t": "assets/banners/casino_ny27deposit-pc-v2-20270101-es.webp",
       "ts": [
        180,
        390
       ]
      },
      "en": {
-      "p": "assets/banners/orig/home_ny27deposit-pc-en.jpg",
-      "s": "1170×2532 · JPG · 466 KB",
+      "p": "assets/banners/orig/casino_ny27deposit-pc-v2-20270101-en.jpg",
+      "s": "1170×2532 · JPG · 452 KB",
       "d": "1170×2532",
-      "t": "assets/banners/home_ny27deposit-pc-en.webp",
+      "t": "assets/banners/casino_ny27deposit-pc-v2-20270101-en.webp",
       "ts": [
        180,
        390
@@ -15525,7 +15672,55 @@ window.BETROIA_DATA = {
      "l": "PC"
     }
    ],
-   "sp_zh": "新年充值最高送 100% 红利"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "hist": [
+    {
+     "l": "历史版本｜H5 横版 v1（2027-01-01 换图前）",
+     "es": {
+      "p": "assets/banners/orig/casino_ny27deposit-v1-20270101-es.jpg",
+      "s": "1053×462 · JPG · 203 KB",
+      "d": "1053×462",
+      "t": "assets/banners/history/casino_ny27deposit-v1-20270101-es.webp",
+      "ts": [
+       480,
+       211
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/casino_ny27deposit-v1-20270101-en.jpg",
+      "s": "1053×462 · JPG · 195 KB",
+      "d": "1053×462",
+      "t": "assets/banners/history/casino_ny27deposit-v1-20270101-en.webp",
+      "ts": [
+       480,
+       211
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜PC 竖版 v1（2027-01-01 换图前）",
+     "es": {
+      "p": "assets/banners/orig/casino_ny27deposit-pc-v1-20270101-es.jpg",
+      "s": "1170×2532 · JPG · 477 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/history/casino_ny27deposit-pc-v1-20270101-es.webp",
+      "ts": [
+       180,
+       390
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/casino_ny27deposit-pc-v1-20270101-en.jpg",
+      "s": "1170×2532 · JPG · 466 KB",
+      "d": "1170×2532",
+      "t": "assets/banners/history/casino_ny27deposit-pc-v1-20270101-en.webp",
+      "ts": [
+       180,
+       390
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "pop_ny2027deposit_nologin",

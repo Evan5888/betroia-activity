@@ -1309,6 +1309,10 @@ window.BETROIA_DATA = {
      "SG/SSCPPSAR/DGJS/2429/2026；JACKPOT/SORTEOS ALEATORIOS"
     ],
     [
+     "18+ 说明",
+     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
+    ],
+    [
      "活动封面",
      "沿用狮鹫原图"
     ],
@@ -1547,6 +1551,10 @@ window.BETROIA_DATA = {
     [
      "法律声明",
      "SG/SSCPPSAR/DGJS/2429/2026"
+    ],
+    [
+     "18+ 说明",
+     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
     ]
    ],
    "blocks": [
@@ -4712,6 +4720,10 @@ window.BETROIA_DATA = {
     [
      "法律声明",
      "2027-01-01 04:25（墨西哥时间）起使用 SG/SSCPPSAR/DGJS/2429/2026（2026 年为 SG/SSCPPSAR/DGJS/0192/2026），西语和英语均为同一段西语原文"
+    ],
+    [
+     "18+ 说明",
+     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
     ]
    ],
    "blocks": [],
@@ -6337,7 +6349,7 @@ window.BETROIA_DATA = {
     ],
     [
      "曝光位置",
-     "线下活动排序 1（开启）；新版首页轮播排序 1（西语、英语均开启）；Casino 首页轮播排序 1（西语、英语均开启）；未登录系统弹窗「2027元旦连续充值」排序 1（开启）；已登录系统弹窗「2027元旦连续充值」排序 1（开启）；主题页「新人活动集中展示」卡片 1「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」（点击 ActivityIframe-59，开启）；侧边菜单栏_安卓Lite、体育侧边菜单栏、侧边菜单栏的下载横幅（已换成元旦图，跳转仍为 /install）；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标（已换成元旦图）"
+     "线下活动排序 1（开启）；新版首页轮播排序 1（西语、英语均开启）；Casino 首页轮播排序 1（西语、英语均开启）；未登录系统弹窗「2027元旦连续充值」排序 1（开启）；已登录系统弹窗「2027元旦连续充值」排序 1（开启）；主题页「新人活动集中展示」卡片 1「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」（点击 ActivityIframe-59，开启）；侧边菜单栏_安卓Lite 下载横幅（2027-01-01 07:43 墨西哥时间换回原来的「菜单下载APP」图，跳转仍为 /install）、体育侧边菜单栏和侧边菜单栏的下载横幅（仍为元旦图，跳转仍为 /install）；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标（已换成元旦图）"
     ],
     [
      "美术",
@@ -6353,11 +6365,15 @@ window.BETROIA_DATA = {
     ],
     [
      "文案调整",
-     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，去掉底部 18+ 提示，删除「低于门槛仍算一笔」；2027-01-01 05:18（墨西哥时间），线下活动内容（西语、英语）删除了法律声明前的 18+ 提示，法律声明保留"
+     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，删除「低于门槛仍算一笔」；2027-01-01 05:18（墨西哥时间）线下活动内容删除了法律声明前的 18+ 提示；2027-01-01 07:24（系统活动 59）和 07:35（线下活动）起，西语、英语均在法律声明前统一加 18+ 说明，法律声明原文不变"
     ],
     [
      "法律声明",
      "SG/SSCPPSAR/DGJS/2429/2026；COMPETENCIA DE BONOS DE DEPÓSITO DIARIO；西语和英语均为同一段西语原文：PRODUCCIONES MÓVILES, S.A. DE C.V., PERMISIONARIA EN MATERIA DE JUEGOS Y SORTEOS CONFORME AL PERMISO DGAJS/SCEVF/P-06/2005-TER Y AL OFICIO DE AUTORIZACIÓN SG/SSCPPSAR/DGJS/2429/2026, DE LA PROMOCIÓN: COMPETENCIA DE BONOS DE DEPÓSITO DIARIO. LA AUTORIZACIÓN SE ENCUENTRA VIGENTE CONFORME A LOS TÉRMINOS Y CONDICIONES ESTABLECIDOS EN EL OFICIO DE AUTORIZACIÓN. LA PROMOCIÓN ES PERSONAL E INTRANSFERIBLE. JUEGUE RESPONSABLEMENTE. RECUERDE QUE EL PRINCIPAL PROPÓSITO ES EL ENTRETENIMIENTO, LA DIVERSIÓN Y EL ESPARCIMIENTO. JUEGOS PROHIBIDOS PARA MENORES DE EDAD."
+    ],
+    [
+     "18+ 说明",
+     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
     ],
     [
      "账变 ID",
@@ -6519,9 +6535,9 @@ window.BETROIA_DATA = {
     },
     {
      "type": "侧边栏",
-     "place": "侧边菜单栏_安卓Lite · 菜单下载APP（已换成元旦图，跳转 /install）",
+     "place": "侧边菜单栏_安卓Lite · 菜单下载APP（2027-01-01 07:43 换回原来的「菜单下载APP」图，跳转 /install）",
      "g": "侧边栏",
-     "thumb": "assets/banners/side_ny27deposit-es.webp"
+     "thumb": "assets/banners/side_dl-es.webp"
     },
     {
      "type": "侧边栏",
@@ -6572,6 +6588,192 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L88",
+   "d": "2027-01-01",
+   "tm": "07:43",
+   "tag": "更新",
+   "acts": [
+    "app",
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "侧边菜单栏_安卓Lite › 菜单下载APP 的下载横幅换回原来的「菜单下载APP」图（西语、英语：电脑版、H5、收起态小图）",
+    "跳转仍为 /install",
+    "体育侧边菜单栏和侧边菜单栏的下载横幅仍为 2027元旦连续充值图"
+   ],
+   "note": "换下的 2027元旦连续充值图保留在该卡片的历史版本中，可下载原图",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "图片",
+      "items": [
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
+        "a": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）",
+        "b": "原来的「菜单下载APP」图 side_dl-es.png（663×285）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
+        "a": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）",
+        "b": "原来的「菜单下载APP」图 side_dl-en.png（663×285）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
+        "a": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）",
+        "b": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
+        "a": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）",
+        "b": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L87",
+   "d": "2027-01-01",
+   "tm": "07:35",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit",
+    "nyfireworks",
+    "jackpot27q1",
+    "signin7",
+    "newloss",
+    "wheel",
+    "gacha",
+    "dailyloss",
+    "vipweek",
+    "vipup",
+    "vipday",
+    "vipmonth",
+    "sportsdaily",
+    "sportscombo",
+    "earlypayout",
+    "vipsport",
+    "chest"
+   ],
+   "extra": [],
+   "lines": [
+    "17 条线下活动的活动内容（西语、英语）在法律声明前统一加 18+ 说明：排序 1、2、3、11、12、21、22、30、31、32、33、34、50、51、52、53、60",
+    "体育每日赔率（排序 50）和体育串关活动（排序 51）原有的提示框改为统一的 18+ 说明",
+    "TaDa Jackpot Q1（排序 3）和新用户日亏损返现（排序 12）的声明框标题去掉 +18，改为 AVISO LEGAL / LEGAL NOTICE",
+    "法律声明原文不变"
+   ],
+   "note": "17 条线下活动均保持开启；体育每日赔率规则第 5 条未改动",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "线下活动 17 条活动内容（西语、英语）法律声明前",
+        "a": "无 18+ 说明（排序 50、51 为原有提示框）",
+        "b": "统一加 18+ 说明。西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation."
+       },
+       {
+        "k": "TaDa Jackpot Q1（排序 3）声明框标题（西语 / 英语）",
+        "a": "AVISO LEGAL · +18 / LEGAL NOTICE · 18+",
+        "b": "AVISO LEGAL / LEGAL NOTICE"
+       },
+       {
+        "k": "新用户日亏损返现（排序 12）声明框标题（西语 / 英语）",
+        "a": "AVISO LEGAL · +18 / LEGAL NOTICE · +18",
+        "b": "AVISO LEGAL / LEGAL NOTICE"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L86",
+   "d": "2027-01-01",
+   "tm": "07:25",
+   "tag": "更新",
+   "acts": [
+    "agent",
+    "chest",
+    "invite"
+   ],
+   "extra": [],
+   "lines": [
+    "3 个代理活动 603、604、605 的活动说明（西语、英语）在法律声明前统一加 18+ 说明",
+    "法律声明原文不变"
+   ],
+   "note": "3 个代理活动均保持开启",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "代理活动 603、604、605 活动说明（西语、英语）法律声明前",
+        "a": "无 18+ 说明",
+        "b": "统一加 18+ 说明。西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation."
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L85",
+   "d": "2027-01-01",
+   "tm": "07:24",
+   "tag": "更新",
+   "acts": [
+    "app",
+    "signin7",
+    "newloss",
+    "wheel",
+    "gacha",
+    "dailyloss",
+    "vipup",
+    "vipday",
+    "vipweek",
+    "vipmonth",
+    "vipsport",
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "12 个系统活动的活动说明（西语、英语）在法律声明前统一加 18+ 说明：26、47、94、5、20、16、31、27、42、25、76、59",
+    "法律声明原文不变"
+   ],
+   "note": "12 个系统活动均保持开启",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "系统活动 12 个活动说明（西语、英语）法律声明前",
+        "a": "无 18+ 说明",
+        "b": "统一加 18+ 说明。西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation."
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L83",
    "d": "2027-01-01",
@@ -6729,7 +6931,9 @@ window.BETROIA_DATA = {
       "c": "文案",
       "items": [
        {
-        "k": "线下活动内容（西语、英语）负责任游戏提示框", "a": "Solo para mayores de 18 años… / Adults only (18+)…", "b": "已删除"
+        "k": "线下活动内容（西语、英语）负责任游戏提示框",
+        "a": "Solo para mayores de 18 años… / Adults only (18+)…",
+        "b": "已删除"
        }
       ]
      }
@@ -11945,34 +12149,108 @@ window.BETROIA_DATA = {
    "pg": "侧边菜单栏_安卓Lite",
    "so": 0,
    "as": [
-    "app",
-    "ny2027deposit"
+    "app"
    ],
    "pt": {
-    "app": "下载 APP 并登录领 5 MXN",
-    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
+    "app": "下载 APP 并登录领 5 MXN"
    },
-   "es": "assets/banners/side_ny27deposit-es.webp",
-   "en": "assets/banners/side_ny27deposit-en.webp",
+   "es": "assets/banners/side_dl-es.webp",
+   "en": "assets/banners/side_dl-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/side_ny27deposit-es.png",
-     "s": "645×276 · PNG · 228 KB",
-     "d": "645×276"
+     "p": "assets/banners/orig/side_dl-es.png",
+     "s": "663×285 · PNG · 66 KB",
+     "d": "663×285"
     },
     "en": {
-     "p": "assets/banners/orig/side_ny27deposit-en.png",
-     "s": "645×276 · PNG · 229 KB",
-     "d": "645×276"
+     "p": "assets/banners/orig/side_dl-en.png",
+     "s": "663×285 · PNG · 65 KB",
+     "d": "663×285"
     }
    },
    "vars": [
     {
      "es": {
+      "p": "assets/banners/orig/side_dl-v1-es.png",
+      "s": "1053×243 · PNG · 91 KB",
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-es.webp",
+      "ts": [
+       480,
+       111
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_dl-v1-en.png",
+      "s": "1053×243 · PNG · 93 KB",
+      "d": "1053×243",
+      "t": "assets/banners/side_dl-v1-en.webp",
+      "ts": [
+       480,
+       111
+      ]
+     },
+     "l": "H5"
+    },
+    {
+     "es": {
+      "p": "assets/banners/orig/side_dl-v2-es.png",
+      "s": "126×150 · PNG · 12 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_dl-v2-es.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_dl-v2-en.png",
+      "s": "126×150 · PNG · 12 KB",
+      "d": "126×150",
+      "t": "assets/banners/side_dl-v2-en.webp",
+      "ts": [
+       126,
+       150
+      ]
+     },
+     "l": "收起态小图"
+    }
+   ],
+   "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置；跳转 /install）",
+   "sp_zh": "下载 APP，领取专属奖金",
+   "dm": "仅 twa.betroia.com",
+   "pl": "侧边菜单栏_安卓Lite 下载横幅｜2027-01-01 07:43（墨西哥时间）换回原来的「菜单下载APP」图，跳转仍为 /install",
+   "hist": [
+    {
+     "l": "历史版本｜2027元旦连续充值（2027-01-01 07:43 换回「菜单下载APP」前）",
+     "es": {
+      "p": "assets/banners/orig/side_ny27deposit-es.png",
+      "s": "645×276 · PNG · 228 KB",
+      "d": "645×276",
+      "t": "assets/banners/history/side_ny27deposit-es.webp",
+      "ts": [
+       480,
+       205
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_ny27deposit-en.png",
+      "s": "645×276 · PNG · 229 KB",
+      "d": "645×276",
+      "t": "assets/banners/history/side_ny27deposit-en.webp",
+      "ts": [
+       480,
+       205
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜H5·2027元旦连续充值（2027-01-01 07:43 换回「菜单下载APP」前）",
+     "es": {
       "p": "assets/banners/orig/side_ny27deposit_h5-es.png",
       "s": "1053×240 · PNG · 303 KB",
       "d": "1053×240",
-      "t": "assets/banners/side_ny27deposit_h5-es.webp",
+      "t": "assets/banners/history/side_ny27deposit_h5-es.webp",
       "ts": [
        480,
        109
@@ -11982,20 +12260,13 @@ window.BETROIA_DATA = {
       "p": "assets/banners/orig/side_ny27deposit_h5-en.png",
       "s": "1053×240 · PNG · 305 KB",
       "d": "1053×240",
-      "t": "assets/banners/side_ny27deposit_h5-en.webp",
+      "t": "assets/banners/history/side_ny27deposit_h5-en.webp",
       "ts": [
        480,
        109
       ]
-     },
-     "l": "H5"
-    }
-   ],
-   "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置；跳转 /install）",
-   "sp_zh": "新年充值最高送 100% 红利",
-   "dm": "仅 twa.betroia.com",
-   "pl": "侧边菜单栏_安卓Lite 下载横幅｜已换成 2027元旦连续充值图，跳转仍为 /install｜收起态小图未确认是否已换元旦图",
-   "hist": [
+     }
+    },
     {
      "l": "历史版本｜下载 APP（2027-01-01 换成 2027元旦连续充值前）",
      "es": {
@@ -12019,7 +12290,8 @@ window.BETROIA_DATA = {
       ]
      }
     }
-   ]
+   ],
+   "histTitle": "历史版本"
   },
   {
    "id": "side_dl",

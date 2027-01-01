@@ -4711,7 +4711,7 @@ window.BETROIA_DATA = {
     ],
     [
      "法律声明",
-     "现行仍为 SG/SSCPPSAR/DGJS/0192/2026；2027 版 SG/SSCPPSAR/DGJS/2429/2026 已备好，待 Evan 同意后更换"
+     "2027-01-01 04:25（墨西哥时间）起使用 SG/SSCPPSAR/DGJS/2429/2026（2026 年为 SG/SSCPPSAR/DGJS/0192/2026），西语和英语均为同一段西语原文"
     ]
    ],
    "blocks": [],
@@ -6568,6 +6568,37 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L80",
+   "d": "2027-01-01",
+   "tm": "04:25",
+   "tag": "更新",
+   "acts": [
+    "earlypayout"
+   ],
+   "extra": [],
+   "lines": [
+    "线下活动内容（西语、英语）法律声明：SG/SSCPPSAR/DGJS/0192/2026 改为 SG/SSCPPSAR/DGJS/2429/2026"
+   ],
+   "note": "只更换法律声明，活动仍开启，排序 52，其余不变",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "线下活动内容（西语、英语）法律声明",
+        "a": "SG/SSCPPSAR/DGJS/0192/2026",
+        "b": "SG/SSCPPSAR/DGJS/2429/2026"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L79",
    "d": "2027-01-01",

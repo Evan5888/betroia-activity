@@ -6611,26 +6611,32 @@ window.BETROIA_DATA = {
       "c": "图片",
       "items": [
        {
-        "k": "未登录系统弹窗（西语）",
-        "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
-        "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-es.png（1500×1984）"
-       },
-       {
-        "k": "未登录系统弹窗（英语）",
-        "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
-        "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-en.png（1500×1984）"
-       },
-       {
-        "k": "已登录系统弹窗（西语）",
-        "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
-        "b": "v2 新版：pop_ny27deposit_login-v2-20270102-es.png（1500×1984）"
-       },
-       {
-        "k": "已登录系统弹窗（英语）",
-        "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
-        "b": "v2 新版：pop_ny27deposit_login-v2-20270102-en.png（1500×1984）"
+        "k": "未登录、已登录系统弹窗（西语、英语）",
+        "t": "换成新版：标题「BONO DE AÑO NUEVO HASTA 100%」/「NEW YEAR BONUS UP TO 100%」和 100% 主视觉不变，标题下新增「SOLO EN LA APP」和活动日期「1 – 3 ENE」（英语为「APP ONLY」和「JAN 1 – 3」）"
        }
       ]
+     }
+    ],
+    "filesBefore": [
+     {
+      "k": "未登录系统弹窗（西语）",
+      "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
+      "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-es.png（1500×1984）"
+     },
+     {
+      "k": "未登录系统弹窗（英语）",
+      "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
+      "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-en.png（1500×1984）"
+     },
+     {
+      "k": "已登录系统弹窗（西语）",
+      "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
+      "b": "v2 新版：pop_ny27deposit_login-v2-20270102-es.png（1500×1984）"
+     },
+     {
+      "k": "已登录系统弹窗（英语）",
+      "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
+      "b": "v2 新版：pop_ny27deposit_login-v2-20270102-en.png（1500×1984）"
      }
     ]
    },
@@ -6660,26 +6666,33 @@ window.BETROIA_DATA = {
       "c": "图片",
       "items": [
        {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
-        "a": "原来的「菜单下载APP」图 side_dl-es.png（663×285）",
-        "b": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
-        "a": "原来的「菜单下载APP」图 side_dl-en.png（663×285）",
-        "b": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
-        "a": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）",
-        "b": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
-        "a": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）",
-        "b": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）"
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语、英语，电脑版和 H5）",
+        "a": "原来的「菜单下载APP」图：西语「Descarga La App / Reclama un bono exclusivo」，英语「Download APP / Claim an exclusive bonus.」，右侧是手机界面",
+        "b": "2027元旦连续充值图：西语「DESCARGA LA APP / Hasta 100% de bono al depositar」和按钮「Descargar ahora」，英语「DOWNLOAD THE APP / Get up to a 100% deposit bonus」和按钮「Download Now」，配烟花、礼盒和 2027 火箭；跳转仍为 /install"
        }
       ]
+     }
+    ],
+    "filesBefore": [
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
+      "a": "原来的「菜单下载APP」图 side_dl-es.png（663×285）",
+      "b": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
+      "a": "原来的「菜单下载APP」图 side_dl-en.png（663×285）",
+      "b": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
+      "a": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）",
+      "b": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
+      "a": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）",
+      "b": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）"
      }
     ]
    },
@@ -6868,26 +6881,33 @@ window.BETROIA_DATA = {
       "c": "图片",
       "items": [
        {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
-        "a": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）",
-        "b": "原来的「菜单下载APP」图 side_dl-es.png（663×285）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
-        "a": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）",
-        "b": "原来的「菜单下载APP」图 side_dl-en.png（663×285）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
-        "a": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）",
-        "b": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）"
-       },
-       {
-        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
-        "a": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）",
-        "b": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）"
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语、英语，电脑版和 H5）",
+        "a": "2027元旦连续充值图：西语「DESCARGA LA APP / Hasta 100% de bono al depositar」和按钮「Descargar ahora」，英语「DOWNLOAD THE APP / Get up to a 100% deposit bonus」和按钮「Download Now」，配烟花、礼盒和 2027 火箭",
+        "b": "原来的「菜单下载APP」图：西语「Descarga La App / Reclama un bono exclusivo」，英语「Download APP / Claim an exclusive bonus.」，右侧是手机界面；跳转仍为 /install"
        }
       ]
+     }
+    ],
+    "filesBefore": [
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
+      "a": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）",
+      "b": "原来的「菜单下载APP」图 side_dl-es.png（663×285）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
+      "a": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）",
+      "b": "原来的「菜单下载APP」图 side_dl-en.png（663×285）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
+      "a": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）",
+      "b": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）"
+     },
+     {
+      "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
+      "a": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）",
+      "b": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）"
      }
     ]
    },
@@ -7084,46 +7104,52 @@ window.BETROIA_DATA = {
       "c": "图片",
       "items": [
        {
-        "k": "新版首页轮播（西语，H5 横版）",
-        "a": "v1 旧版：home_ny27deposit-v1-20270101-es.jpg（1053×462）",
-        "b": "v2 新版：home_ny27deposit-v2-20270101-es.jpg（888×390）"
-       },
-       {
-        "k": "新版首页轮播（英语，H5 横版）",
-        "a": "v1 旧版：home_ny27deposit-v1-20270101-en.jpg（1053×462）",
-        "b": "v2 新版：home_ny27deposit-v2-20270101-en.jpg（888×390）"
-       },
-       {
-        "k": "新版首页轮播（西语，PC 竖版）",
-        "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
-        "b": "v2 新版：home_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
-       },
-       {
-        "k": "新版首页轮播（英语，PC 竖版）",
-        "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
-        "b": "v2 新版：home_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
-       },
-       {
-        "k": "Casino 首页轮播（西语，H5 横版）",
-        "a": "v1 旧版：casino_ny27deposit-v1-20270101-es.jpg（1053×462）",
-        "b": "v2 新版：casino_ny27deposit-v2-20270101-es.jpg（888×390）"
-       },
-       {
-        "k": "Casino 首页轮播（英语，H5 横版）",
-        "a": "v1 旧版：casino_ny27deposit-v1-20270101-en.jpg（1053×462）",
-        "b": "v2 新版：casino_ny27deposit-v2-20270101-en.jpg（888×390）"
-       },
-       {
-        "k": "Casino 首页轮播（西语，PC 竖版）",
-        "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
-        "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
-       },
-       {
-        "k": "Casino 首页轮播（英语，PC 竖版）",
-        "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
-        "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
+        "k": "新版首页轮播排序 1、Casino 首页轮播排序 1（西语、英语，H5 横版和 PC 竖版）",
+        "t": "换成新版：标题和 100% 主视觉不变，新增「SOLO EN LA APP」和活动日期「1 – 3 ENE」（英语为「APP ONLY」和「JAN 1 – 3」）"
        }
       ]
+     }
+    ],
+    "filesBefore": [
+     {
+      "k": "新版首页轮播（西语，H5 横版）",
+      "a": "v1 旧版：home_ny27deposit-v1-20270101-es.jpg（1053×462）",
+      "b": "v2 新版：home_ny27deposit-v2-20270101-es.jpg（888×390）"
+     },
+     {
+      "k": "新版首页轮播（英语，H5 横版）",
+      "a": "v1 旧版：home_ny27deposit-v1-20270101-en.jpg（1053×462）",
+      "b": "v2 新版：home_ny27deposit-v2-20270101-en.jpg（888×390）"
+     },
+     {
+      "k": "新版首页轮播（西语，PC 竖版）",
+      "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
+      "b": "v2 新版：home_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
+     },
+     {
+      "k": "新版首页轮播（英语，PC 竖版）",
+      "a": "v1 旧版：home_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
+      "b": "v2 新版：home_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
+     },
+     {
+      "k": "Casino 首页轮播（西语，H5 横版）",
+      "a": "v1 旧版：casino_ny27deposit-v1-20270101-es.jpg（1053×462）",
+      "b": "v2 新版：casino_ny27deposit-v2-20270101-es.jpg（888×390）"
+     },
+     {
+      "k": "Casino 首页轮播（英语，H5 横版）",
+      "a": "v1 旧版：casino_ny27deposit-v1-20270101-en.jpg（1053×462）",
+      "b": "v2 新版：casino_ny27deposit-v2-20270101-en.jpg（888×390）"
+     },
+     {
+      "k": "Casino 首页轮播（西语，PC 竖版）",
+      "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-es.jpg（1170×2532）",
+      "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-es.jpg（1170×2532）"
+     },
+     {
+      "k": "Casino 首页轮播（英语，PC 竖版）",
+      "a": "v1 旧版：casino_ny27deposit-pc-v1-20270101-en.jpg（1170×2532）",
+      "b": "v2 新版：casino_ny27deposit-pc-v2-20270101-en.jpg（1170×2532）"
      }
     ]
    },

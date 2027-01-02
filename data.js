@@ -6520,13 +6520,13 @@ window.BETROIA_DATA = {
      "type": "弹窗",
      "place": "未登录系统弹窗「2027元旦连续充值」排序1（开启）",
      "g": "弹窗",
-     "thumb": "assets/banners/pop_ny27deposit-es.webp"
+     "thumb": "assets/banners/pop_ny27deposit_nologin-v2-20270102-es.webp"
     },
     {
      "type": "弹窗",
      "place": "已登录系统弹窗「2027元旦连续充值」排序1（开启）",
      "g": "弹窗",
-     "thumb": "assets/banners/pop_ny27deposit-es.webp"
+     "thumb": "assets/banners/pop_ny27deposit_login-v2-20270102-es.webp"
     },
     {
      "type": "主题页",
@@ -6589,6 +6589,54 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L94",
+   "d": "2027-01-02",
+   "tm": "00:54",
+   "tag": "更新",
+   "acts": [
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "未登录系统弹窗「2027元旦连续充值」的西语、英语图片换成 v2 弹窗图（2027-01-02 00:53:12（墨西哥时间））",
+    "已登录系统弹窗「2027元旦连续充值」的西语、英语图片换成 v2 弹窗图（2027-01-02 00:54:42（墨西哥时间））",
+    "新图增加仅限 Betroia APP 提示及活动日期 1–3 ENE / JAN 1–3"
+   ],
+   "note": "两条系统弹窗均保持开启、排序 1，点击仍为打开内部弹窗 ActivityIframe-59；旧弹窗图保留在对应卡片的历史版本中，可下载原图",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "图片",
+      "items": [
+       {
+        "k": "未登录系统弹窗（西语）",
+        "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
+        "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-es.png（1500×1984）"
+       },
+       {
+        "k": "未登录系统弹窗（英语）",
+        "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
+        "b": "v2 新版：pop_ny27deposit_nologin-v2-20270102-en.png（1500×1984）"
+       },
+       {
+        "k": "已登录系统弹窗（西语）",
+        "a": "v1 旧版：pop_ny27deposit-es.png（1500×1984）",
+        "b": "v2 新版：pop_ny27deposit_login-v2-20270102-es.png（1500×1984）"
+       },
+       {
+        "k": "已登录系统弹窗（英语）",
+        "a": "v1 旧版：pop_ny27deposit-en.png（1500×1984）",
+        "b": "v2 新版：pop_ny27deposit_login-v2-20270102-en.png（1500×1984）"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "Evan"
+  },
   {
    "id": "L93",
    "d": "2027-01-02",
@@ -16265,23 +16313,48 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "pl": "未登录系统弹窗「2027元旦连续充值」排序1｜开启",
-   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:12（墨西哥时间））",
-   "es": "assets/banners/pop_ny27deposit-es.webp",
-   "en": "assets/banners/pop_ny27deposit-en.webp",
+   "pl": "未登录系统弹窗「2027元旦连续充值」排序1｜开启｜v2 弹窗图（2027-01-02 00:53（墨西哥时间）更换）",
+   "bp": "运营中心 › 弹窗配置管理 › 未登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-02 00:53:12（墨西哥时间））",
+   "es": "assets/banners/pop_ny27deposit_nologin-v2-20270102-es.webp",
+   "en": "assets/banners/pop_ny27deposit_nologin-v2-20270102-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/pop_ny27deposit-es.png",
-     "s": "1500×1984 · PNG · 375 KB",
+     "p": "assets/banners/orig/pop_ny27deposit_nologin-v2-20270102-es.png",
+     "s": "1500×1984 · PNG · 376 KB",
      "d": "1500×1984"
     },
     "en": {
-     "p": "assets/banners/orig/pop_ny27deposit-en.png",
-     "s": "1500×1984 · PNG · 368 KB",
+     "p": "assets/banners/orig/pop_ny27deposit_nologin-v2-20270102-en.png",
+     "s": "1500×1984 · PNG · 373 KB",
      "d": "1500×1984"
     }
    },
-   "sp_zh": "新年充值最高送 100% 红利"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "hist": [
+    {
+     "l": "历史版本｜系统弹窗 v1（2027-01-02 00:53 换成 v2 前）",
+     "es": {
+      "p": "assets/banners/orig/pop_ny27deposit-v1-20270102-es.png",
+      "s": "1500×1984 · PNG · 375 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/history/pop_ny27deposit-v1-20270102-es.webp",
+      "ts": [
+       480,
+       635
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/pop_ny27deposit-v1-20270102-en.png",
+      "s": "1500×1984 · PNG · 368 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/history/pop_ny27deposit-v1-20270102-en.webp",
+      "ts": [
+       480,
+       635
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "pop_ny2027deposit_login",
@@ -16294,23 +16367,48 @@ window.BETROIA_DATA = {
    "pt": {
     "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "pl": "已登录系统弹窗「2027元旦连续充值」排序1｜开启",
-   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-01 00:35:17（墨西哥时间））",
-   "es": "assets/banners/pop_ny27deposit-es.webp",
-   "en": "assets/banners/pop_ny27deposit-en.webp",
+   "pl": "已登录系统弹窗「2027元旦连续充值」排序1｜开启｜v2 弹窗图（2027-01-02 00:54（墨西哥时间）更换）",
+   "bp": "运营中心 › 弹窗配置管理 › 已登录弹窗 › 系统弹窗 › 2027元旦连续充值（开启，最后更新 2027-01-02 00:54:42（墨西哥时间））",
+   "es": "assets/banners/pop_ny27deposit_login-v2-20270102-es.webp",
+   "en": "assets/banners/pop_ny27deposit_login-v2-20270102-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/pop_ny27deposit-es.png",
-     "s": "1500×1984 · PNG · 375 KB",
+     "p": "assets/banners/orig/pop_ny27deposit_login-v2-20270102-es.png",
+     "s": "1500×1984 · PNG · 376 KB",
      "d": "1500×1984"
     },
     "en": {
-     "p": "assets/banners/orig/pop_ny27deposit-en.png",
-     "s": "1500×1984 · PNG · 368 KB",
+     "p": "assets/banners/orig/pop_ny27deposit_login-v2-20270102-en.png",
+     "s": "1500×1984 · PNG · 373 KB",
      "d": "1500×1984"
     }
    },
-   "sp_zh": "新年充值最高送 100% 红利"
+   "sp_zh": "新年充值最高送 100% 红利",
+   "hist": [
+    {
+     "l": "历史版本｜系统弹窗 v1（2027-01-02 00:54 换成 v2 前）",
+     "es": {
+      "p": "assets/banners/orig/pop_ny27deposit-v1-20270102-es.png",
+      "s": "1500×1984 · PNG · 375 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/history/pop_ny27deposit-v1-20270102-es.webp",
+      "ts": [
+       480,
+       635
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/pop_ny27deposit-v1-20270102-en.png",
+      "s": "1500×1984 · PNG · 368 KB",
+      "d": "1500×1984",
+      "t": "assets/banners/history/pop_ny27deposit-v1-20270102-en.webp",
+      "ts": [
+       480,
+       635
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "b_0_1",

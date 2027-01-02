@@ -6667,8 +6667,7 @@ window.BETROIA_DATA = {
       "items": [
        {
         "k": "侧边菜单栏_安卓Lite 下载横幅（西语、英语，电脑版和 H5）",
-        "a": "原来的「菜单下载APP」图：西语「Descarga La App / Reclama un bono exclusivo」，英语「Download APP / Claim an exclusive bonus.」，右侧是手机界面",
-        "b": "2027元旦连续充值图：西语「DESCARGA LA APP / Hasta 100% de bono al depositar」和按钮「Descargar ahora」，英语「DOWNLOAD THE APP / Get up to a 100% deposit bonus」和按钮「Download Now」，配烟花、礼盒和 2027 火箭；跳转仍为 /install"
+        "t": "由「菜单下载APP」图换回 2027元旦连续充值图：文案从「下载 APP 领专属红利」改为「充值最高送 100% 红利」，新增「立即下载」按钮和烟花、礼盒元素；跳转仍为 /install。"
        }
       ]
      }
@@ -6882,8 +6881,7 @@ window.BETROIA_DATA = {
       "items": [
        {
         "k": "侧边菜单栏_安卓Lite 下载横幅（西语、英语，电脑版和 H5）",
-        "a": "2027元旦连续充值图：西语「DESCARGA LA APP / Hasta 100% de bono al depositar」和按钮「Descargar ahora」，英语「DOWNLOAD THE APP / Get up to a 100% deposit bonus」和按钮「Download Now」，配烟花、礼盒和 2027 火箭",
-        "b": "原来的「菜单下载APP」图：西语「Descarga La App / Reclama un bono exclusivo」，英语「Download APP / Claim an exclusive bonus.」，右侧是手机界面；跳转仍为 /install"
+        "t": "由 2027元旦连续充值图换回「菜单下载APP」图：文案从「充值最高送 100% 红利」改为「下载 APP 领专属红利」，去掉「立即下载」按钮和烟花、礼盒元素，右侧改为手机界面；跳转仍为 /install。"
        }
       ]
      }

@@ -5,7 +5,7 @@ window.BETROIA_DATA = {
  "site": {
   "title": "Betroia活动汇总",
   "subtitle": "现行活动的核心数值、打码与档位明细，以及按时间排列的变更记录。",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  },
  "statuses": [
   {
@@ -6350,7 +6350,7 @@ window.BETROIA_DATA = {
     ],
     [
      "曝光位置",
-     "线下活动排序 1（开启）；新版首页轮播排序 1（西语、英语均开启）；Casino 首页轮播排序 1（西语、英语均开启）；未登录系统弹窗「2027元旦连续充值」排序 1（开启）；已登录系统弹窗「2027元旦连续充值」排序 1（开启）；主题页「新人活动集中展示」卡片 1「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」（点击 ActivityIframe-59，开启）；侧边菜单栏_安卓Lite 下载横幅（2027-01-01 07:43 墨西哥时间换回原来的「菜单下载APP」图，跳转仍为 /install）、体育侧边菜单栏和侧边菜单栏的下载横幅（仍为元旦图，跳转仍为 /install）；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标（已换成元旦图）"
+     "线下活动排序 1（开启）；新版首页轮播排序 1（西语、英语均开启）；Casino 首页轮播排序 1（西语、英语均开启）；未登录系统弹窗「2027元旦连续充值」排序 1（开启）；已登录系统弹窗「2027元旦连续充值」排序 1（开启）；主题页「新人活动集中展示」卡片 1「HASTA 100% DE BONO」/「GET UP TO 100% BONUS」（点击 ActivityIframe-59，开启）；侧边菜单栏_安卓Lite 下载横幅（已换成元旦图，跳转 /install，2027-01-02 00:31（墨西哥时间））、体育侧边菜单栏和侧边菜单栏的下载横幅（仍为元旦图，跳转仍为 /install）；注册页、登录页、充值弹窗 Banner、未登录浮标、注册页浮标（已换成元旦图）"
     ],
     [
      "美术",
@@ -6536,9 +6536,9 @@ window.BETROIA_DATA = {
     },
     {
      "type": "侧边栏",
-     "place": "侧边菜单栏_安卓Lite · 菜单下载APP（2027-01-01 07:43 换回原来的「菜单下载APP」图，跳转 /install）",
+     "place": "侧边菜单栏_安卓Lite · 菜单下载APP（已换成元旦图，跳转 /install，2027-01-02 00:31（墨西哥时间））",
      "g": "侧边栏",
-     "thumb": "assets/banners/side_dl-es.webp"
+     "thumb": "assets/banners/side_ny27deposit-es.webp"
     },
     {
      "type": "侧边栏",
@@ -6589,6 +6589,55 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L93",
+   "d": "2027-01-02",
+   "tm": "00:31",
+   "tag": "更新",
+   "acts": [
+    "app",
+    "ny2027deposit"
+   ],
+   "extra": [],
+   "lines": [
+    "侧边菜单栏_安卓Lite › 菜单下载APP 的下载横幅从原来的「菜单下载APP」图换成 2027元旦连续充值图（西语、英语：电脑版、H5），2027-01-02 00:31（墨西哥时间）发布",
+    "跳转仍为 /install",
+    "收起态小图不变；体育侧边菜单栏和侧边菜单栏的下载横幅仍为 2027元旦连续充值图"
+   ],
+   "note": "换下的「菜单下载APP」原图保留在该卡片的历史版本中，可下载原图",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "图片",
+      "items": [
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，电脑版）",
+        "a": "原来的「菜单下载APP」图 side_dl-es.png（663×285）",
+        "b": "2027元旦连续充值图 side_ny27deposit-es.png（645×276）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，电脑版）",
+        "a": "原来的「菜单下载APP」图 side_dl-en.png（663×285）",
+        "b": "2027元旦连续充值图 side_ny27deposit-en.png（645×276）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（西语，H5）",
+        "a": "原来的「菜单下载APP」图 side_dl-v1-es.png（1053×243）",
+        "b": "2027元旦连续充值图 side_ny27deposit_h5-es.png（1053×240）"
+       },
+       {
+        "k": "侧边菜单栏_安卓Lite 下载横幅（英语，H5）",
+        "a": "原来的「菜单下载APP」图 side_dl-v1-en.png（1053×243）",
+        "b": "2027元旦连续充值图 side_ny27deposit_h5-en.png（1053×240）"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "Evan"
+  },
   {
    "id": "L92",
    "d": "2027-01-01",
@@ -12309,45 +12358,47 @@ window.BETROIA_DATA = {
    "pg": "侧边菜单栏_安卓Lite",
    "so": 0,
    "as": [
-    "app"
+    "app",
+    "ny2027deposit"
    ],
    "pt": {
-    "app": "下载 APP 并登录领 5 MXN"
+    "app": "下载 APP 并登录领 5 MXN",
+    "ny2027deposit": "每日前 5 笔充值送 30%–100%"
    },
-   "es": "assets/banners/side_dl-es.webp",
-   "en": "assets/banners/side_dl-en.webp",
+   "es": "assets/banners/side_ny27deposit-es.webp",
+   "en": "assets/banners/side_ny27deposit-en.webp",
    "dl": {
     "es": {
-     "p": "assets/banners/orig/side_dl-es.png",
-     "s": "663×285 · PNG · 66 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-es.png",
+     "s": "645×276 · PNG · 228 KB",
+     "d": "645×276"
     },
     "en": {
-     "p": "assets/banners/orig/side_dl-en.png",
-     "s": "663×285 · PNG · 65 KB",
-     "d": "663×285"
+     "p": "assets/banners/orig/side_ny27deposit-en.png",
+     "s": "645×276 · PNG · 229 KB",
+     "d": "645×276"
     }
    },
    "vars": [
     {
      "es": {
-      "p": "assets/banners/orig/side_dl-v1-es.png",
-      "s": "1053×243 · PNG · 91 KB",
-      "d": "1053×243",
-      "t": "assets/banners/side_dl-v1-es.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-es.png",
+      "s": "1053×240 · PNG · 303 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-es.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "en": {
-      "p": "assets/banners/orig/side_dl-v1-en.png",
-      "s": "1053×243 · PNG · 93 KB",
-      "d": "1053×243",
-      "t": "assets/banners/side_dl-v1-en.webp",
+      "p": "assets/banners/orig/side_ny27deposit_h5-en.png",
+      "s": "1053×240 · PNG · 305 KB",
+      "d": "1053×240",
+      "t": "assets/banners/side_ny27deposit_h5-en.webp",
       "ts": [
        480,
-       111
+       109
       ]
      },
      "l": "H5"
@@ -12377,10 +12428,56 @@ window.BETROIA_DATA = {
     }
    ],
    "bp": "运营中心 › 前端管理 › 侧边菜单栏_安卓Lite › 菜单下载APP（电脑版 / H5 / 收起态小图，西语/英语分别配置；跳转 /install）",
-   "sp_zh": "下载 APP，领取专属奖金",
+   "sp_zh": "新年充值最高送 100% 红利",
    "dm": "仅 twa.betroia.com",
-   "pl": "侧边菜单栏_安卓Lite 下载横幅｜2027-01-01 07:43（墨西哥时间）换回原来的「菜单下载APP」图，跳转仍为 /install",
+   "pl": "侧边菜单栏_安卓Lite 下载横幅｜已换成元旦图，跳转 /install，2027-01-02 00:31（墨西哥时间）",
    "hist": [
+    {
+     "l": "历史版本｜「菜单下载APP」原图（2027-01-02 00:31 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/side_lite_side_dl-es_20270102.png",
+      "s": "663×285 · PNG · 66 KB",
+      "d": "663×285",
+      "t": "assets/banners/history/side_lite_side_dl-es_20270102.webp",
+      "ts": [
+       480,
+       206
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_side_dl-en_20270102.png",
+      "s": "663×285 · PNG · 65 KB",
+      "d": "663×285",
+      "t": "assets/banners/history/side_lite_side_dl-en_20270102.webp",
+      "ts": [
+       480,
+       206
+      ]
+     }
+    },
+    {
+     "l": "历史版本｜H5·「菜单下载APP」原图（2027-01-02 00:31 换成 2027元旦连续充值前）",
+     "es": {
+      "p": "assets/banners/orig/side_lite_side_dl-v1-es_20270102.png",
+      "s": "1053×243 · PNG · 91 KB",
+      "d": "1053×243",
+      "t": "assets/banners/history/side_lite_side_dl-v1-es_20270102.webp",
+      "ts": [
+       480,
+       111
+      ]
+     },
+     "en": {
+      "p": "assets/banners/orig/side_lite_side_dl-v1-en_20270102.png",
+      "s": "1053×243 · PNG · 93 KB",
+      "d": "1053×243",
+      "t": "assets/banners/history/side_lite_side_dl-v1-en_20270102.webp",
+      "ts": [
+       480,
+       111
+      ]
+     }
+    },
     {
      "l": "历史版本｜2027元旦连续充值（2027-01-01 07:43 换回「菜单下载APP」前）",
      "es": {

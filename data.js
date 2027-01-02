@@ -1310,7 +1310,7 @@ window.BETROIA_DATA = {
     ],
     [
      "18+ 说明",
-     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
+     "法律声明末尾加 +18，无单独 18+ 句"
     ],
     [
      "活动封面",
@@ -1554,7 +1554,7 @@ window.BETROIA_DATA = {
     ],
     [
      "18+ 说明",
-     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
+     "法律声明末尾加 +18，无单独 18+ 句"
     ]
    ],
    "blocks": [
@@ -4723,7 +4723,7 @@ window.BETROIA_DATA = {
     ],
     [
      "18+ 说明",
-     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
+     "法律声明末尾加 +18，无单独 18+ 句"
     ]
    ],
    "blocks": [],
@@ -6365,7 +6365,7 @@ window.BETROIA_DATA = {
     ],
     [
      "文案调整",
-     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，删除「低于门槛仍算一笔」；2027-01-01 05:18（墨西哥时间）线下活动内容删除了法律声明前的 18+ 提示；2027-01-01 07:24（系统活动 59）和 07:35（线下活动）起，西语、英语均在法律声明前统一加 18+ 说明，法律声明原文不变"
+     "活动说明和线下活动内容（西语、英语）已调整：加上只能在 Betroia APP 领取，删除「低于门槛仍算一笔」；2027-01-01 05:18 线下活动内容删除了法律声明前的 18+ 提示；此后西语、英语均改为法律声明末尾加 +18，无单独 18+ 句"
     ],
     [
      "法律声明",
@@ -6373,7 +6373,7 @@ window.BETROIA_DATA = {
     ],
     [
      "18+ 说明",
-     "2027-01-01 起，西语、英语均在法律声明前统一加 18+ 说明（07:24–07:35 墨西哥时间）；西语：Solo para mayores de 18 años. Juega de manera responsable. El propósito principal es el entretenimiento, la diversión y el esparcimiento.；英语：18+ only. Please play responsibly. Gambling is intended primarily for entertainment and recreation.；法律声明原文不变"
+     "法律声明末尾加 +18，无单独 18+ 句"
     ],
     [
      "账变 ID",
@@ -6588,6 +6588,128 @@ window.BETROIA_DATA = {
   }
  ],
  "log": [
+  {
+   "id": "L91",
+   "d": "2027-01-01",
+   "tm": "22:52",
+   "tag": "更新",
+   "acts": [
+    "signin7"
+   ],
+   "extra": [],
+   "lines": [
+    "系统活动 47「新人7日签到测试」配置的活动说明（西语、英语）删除第 4 条规则后、AVISO LEGAL / LEGAL NOTICE 声明框前的空规则框"
+   ],
+   "note": "第 4 条规则「Cada cuenta, dirección IP y dispositivo solo puede participar una vez.」保留，其余内容不变；该配置保持关闭",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "系统活动 47「新人7日签到测试」第 4 条规则与声明框之间（西语、英语）",
+        "a": "有一个空规则框",
+        "b": "空规则框已删除"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L90",
+   "d": "2027-01-01",
+   "tm": "22:48",
+   "tag": "更新",
+   "acts": [
+    "jackpot27q1"
+   ],
+   "extra": [],
+   "lines": [
+    "线下活动 TaDa Jackpot Q1（排序 3）的活动内容（西语、英语）删除最后一段与前文重复的「📋 Reglas de la Promoción / 📋 Promotion Rules」01–04",
+    "删除后顺序为：参与方式 01–03 → 奖池 → 门槛表 → 参与游戏 → 奖金发放 → AVISO LEGAL / LEGAL NOTICE"
+   ],
+   "note": "法律声明及末尾 +18、奖池和门槛表不变，线下活动仍开启",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "TaDa Jackpot Q1（排序 3）活动内容末尾（西语、英语）",
+        "a": "奖金发放后有「📋 Reglas de la Promoción / 📋 Promotion Rules」01–04，内容与前文重复",
+        "b": "已删除，奖金发放后直接接 AVISO LEGAL / LEGAL NOTICE"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
+  {
+   "id": "L89",
+   "d": "2027-01-01",
+   "tm": "09:51",
+   "tag": "更新",
+   "acts": [
+    "app",
+    "signin7",
+    "signin7v2",
+    "newloss",
+    "wheel",
+    "gacha",
+    "dailyloss",
+    "vipup",
+    "vipday",
+    "vipweek",
+    "vipmonth",
+    "vipsport",
+    "ny2027deposit",
+    "firstdep",
+    "cycle7",
+    "agent",
+    "invite",
+    "chest",
+    "nyfireworks",
+    "jackpot27q1",
+    "sportsdaily",
+    "sportscombo",
+    "earlypayout"
+   ],
+   "extra": [],
+   "lines": [
+    "40 个配置的活动说明或活动内容（西语、英语）法律声明统一改为 AVISO LEGAL / LEGAL NOTICE 声明框，各活动使用自己最新的 2027 法律声明原文，声明末尾加「 +18」，删除单独的 18+ 整句或框",
+    "系统活动开启（13 个配置）：94、26、47（默认配置和「新人7日签到测试」）、5、20、16、31、27、42、25、76、59",
+    "系统活动关闭：13、3、28",
+    "代理活动：603、604、605",
+    "线下活动开启（17 条）：排序 1、2、3、11、12、21、22、30、31、32、33、34、50、51、52、53、60",
+    "线下活动关闭：排序 10、11、20",
+    "优惠活动 317 2026元旦烟花（开启）"
+   ],
+   "note": "各活动开关不变；系统活动 80 和 2026圣诞点灯未改动",
+   "tables": [],
+   "view": {
+    "groups": [
+     {
+      "c": "文案",
+      "items": [
+       {
+        "k": "40 个配置法律声明（西语、英语）",
+        "a": "法律声明前有单独 18+ 说明，或声明框样式不统一",
+        "b": "统一 AVISO LEGAL / LEGAL NOTICE 声明框，各活动使用自己最新的 2027 法律声明原文，末尾加「 +18」，无单独 18+ 句"
+       }
+      ]
+     }
+    ]
+   },
+   "backendOp": "Evan",
+   "larkOp": "—"
+  },
   {
    "id": "L88",
    "d": "2027-01-01",
